@@ -1,493 +1,423 @@
-0645\u0641\u0643 \u0648\u0627\u0644\u0645\u0641\u062A\u0627\u062D \u0641\u064A \u062F\u0631\u0633 \xAB\u0641\u0643 \u0648\u062A\u0631\u0643\u064A\u0628 \u0645\u
-0648\u062A\u0648\u0631\xBB."})]})}var Tu=[{id:"bulb",name:"\u0644\u0645\u0628\u0629",rated:2,color:"#facc15",stock:3,run:"\u0628\u062A\u0646\u0648\u0631"},{id:"
-led",name:"LED",rated:2,color:"#ef4444",stock:3,run:"\u0628\u062A\u0646\u0648\u0631"},{id:"motor",name:"\u0645\u062D\u0631\u0643 DC",rated:6,color:"#60a5fa",sto
-ck:2,run:"\u0628\u064A\u0644\u0641"},{id:"buzzer",name:"\u062C\u0631\u0633 (Buzzer)",rated:5,color:"#a78bfa",stock:2,run:"\u0628\u064A\u0631\u0646\u0651"},{id:"
-fan",name:"\u0645\u0631\u0648\u062D\u0629",rated:12,color:"#34d399",stock:2,run:"\u0628\u062A\u0644\u0641"},{id:"cap",name:"\u0645\u0643\u062B\u0641",rated:16,c
-olor:"#fbbf24",stock:2,run:"\u0628\u064A\u0634\u062D\u0646"}];function fv(){let[t,l]=(0,Z.useState)("bulb"),[e,a]=(0,Z.useState)("2"),[n,i]=(0,Z.useState)(!1),[
-u,c]=(0,Z.useState)({}),[o,r]=(0,Z.useState)({}),[h,p]=(0,Z.useState)(Object.fromEntries(Tu.map(w=>[w.id,w.stock]))),[s,b]=(0,Z.useState)({}),x=Tu.find(w=>w.id=
-==t),T=!!u[t],R=!!o[t],d=u[t]==="boom",f=Number(e),y=f/x.rated,S=n&&f>x.rated?(f-x.rated)/.02:0,A=n&&f>x.rated,G=!A&&f>x.rated*1.25;G&&!T&&!R&&setTimeout(()=>{c
-(w=>({...w,[t]:y>=3?"boom":"smoke"})),y>=3&&zu()},400);let H=!T&&!R&&!G,U=A?1:Mu(y,0,1),Y=R?"\u0645\u0643\u0627\u0646 \u0627\u0644\u0642\u0637\u0639\u0629 \u064
-1\u0627\u0636\u064A. \u0631\u0643\u0651\u0628 \u0648\u0627\u062D\u062F\u0629 \u0645\u0646 \u0627\u0644\u0645\u062E\u0632\u0646.":d?`${x.name} \u0627\u0646\u0641
-\u062C\u0631\u062A \u{1F4A5}\u{1F4A5} (\u0643\u0627\u0631\u062A\u0648\u0646\u060C \u0645\u0634 \u062D\u0642\u064A\u0642\u064A). \u0644\u064A\u0647\u061F \u0627\
-u0644\u0641\u0648\u0644\u062A (${f}V) \u0623\u0643\u062A\u0631 \u0645\u0646 \u0663 \u0623\u0636\u0639\u0627\u0641 \u0627\u0644\u0645\u0642\u0631\u0631 (${x.rate
-d}V)\u060C \u0648\u0627\u0644\u062F\u0627\u064A\u0631\u0629 \u0645\u0642\u0641\u0648\u0644\u0629\u060C \u0641\u0627\u0644\u062A\u064A\u0627\u0631 \u0648\u0627\u
-0644\u062D\u0631\u0627\u0631\u0629 \u0632\u0627\u062F\u0648\u0627 \u0641\u062C\u0623\u0629 \u0648\u0627\u0644\u0642\u0637\u0639\u0629 \u0627\u062A\u0641\u062C\u
-0631\u062A. \u0634\u064A\u0644\u0647\u0627 \u0648\u0627\u0631\u0645\u0647\u0627 \u0641\u064A \u0627\u0644\u0633\u0644\u0629\u060C \u0648\u0631\u0643\u0651\u0628
- \u062C\u062F\u064A\u062F\u0629\u060C \u0648\u0642\u0644\u0651\u0644 \u0627\u0644\u0641\u0648\u0644\u062A \u0623\u0648 \u0636\u064A\u0641 \u0645\u0642\u0627\u06
-48\u0645\u0629 \u062D\u0645\u0627\u064A\u0629.`:T?`${x.name} \u0627\u062D\u062A\u0631\u0642\u062A \u{1F4A5} \u0644\u064A\u0647\u061F \u0627\u0644\u0641\u0648\u0
-644\u062A (${f}V) \u0623\u0639\u0644\u0649 \u0645\u0646 \u0627\u0644\u0645\u0642\u0631\u0631 \u0644\u064A\u0647\u0627 (${x.rated}V)\u060C \u0648\u0627\u0644\u06
-2F\u0627\u064A\u0631\u0629 \u0645\u0642\u0641\u0648\u0644\u0629 \u0641\u0627\u0644\u062A\u064A\u0627\u0631 \u0645\u0634\u064A \u0641\u064A\u0647\u0627 \u0632\u0
-64A\u0627\u062F\u0629 \u0648\u0633\u062E\u0651\u0646\u0647\u0627 \u0648\u0637\u0644\u0639 \u062F\u062E\u0627\u0646. \u0627\u0644\u062D\u0644: \u0634\u064A\u0644
-\u0647\u0627 \u0648\u0631\u0645\u064A\u0647\u0627 \u0641\u064A \u0627\u0644\u0633\u0644\u0629\u060C \u0631\u0643\u0651\u0628 \u062C\u062F\u064A\u062F\u0629\u060
-C \u0648\u0642\u0644\u0651\u0644 \u0627\u0644\u0641\u0648\u0644\u062A \u0623\u0648 \u0636\u064A\u0641 \u0645\u0642\u0627\u0648\u0645\u0629 \u062D\u0645\u0627\u0
-64A\u0629.`:A?`\u0627\u0644\u0645\u0642\u0627\u0648\u0645\u0629 ${Math.round(S)} \u0623\u0648\u0645 \u0628\u062A\u0627\u062E\u062F \u0627\u0644\u0641\u0648\u064
-4\u062A \u0627\u0644\u0632\u064A\u0627\u062F\u0629\u060C \u0641\u0627\u0644\u0640${x.name} \u0634\u063A\u0627\u0644\u0629 \u0622\u0645\u0646\u0629.`:G?"\u062E\u
-0637\u0631! \u0627\u0644\u0641\u0648\u0644\u062A \u0623\u0639\u0644\u0649 \u0645\u0646 \u0627\u0644\u0645\u0642\u0631\u0631 \u0628\u0643\u062A\u064A\u0631... \u
-0627\u0644\u0642\u0637\u0639\u0629 \u0647\u062A\u062D\u062A\u0631\u0642.":y>1.02?"\u0627\u0644\u0641\u0648\u0644\u062A \u0623\u0639\u0644\u0649 \u0634\u0648\u06
-4A\u0629 \u0645\u0646 \u0627\u0644\u0645\u0642\u0631\u0631. \u0634\u063A\u0627\u0644\u0629 \u0628\u0633 \u0639\u0645\u0631\u0647\u0627 \u0647\u064A\u0642\u0644.
-":y<.5?`\u0627\u0644\u0641\u0648\u0644\u062A \u0642\u0644\u064A\u0644 (\u0623\u0642\u0644 \u0645\u0646 \u0646\u0635 \u0627\u0644\u0645\u0642\u0631\u0631). ${x.n
-ame} \u0645\u0634 \u0647\u062A\u0634\u062A\u063A\u0644 \u0643\u0648\u064A\u0633.`:`\u0627\u0644\u0641\u0648\u0644\u062A \u0645\u0646\u0627\u0633\u0628. ${x.name
-} ${x.run} \u0639\u0627\u062F\u064A.`;return(0,m.jsxs)("div",{className:"lab-panel"+(d&&!R?" lab-shake":""),children:[(0,m.jsx)(Jt,{label:"\u0627\u0644\u0642\u0
-637\u0639\u0629 (\u0627\u0644\u0645\u0642\u0631\u0631 \u0644\u064A\u0647\u0627)",options:Tu.map(w=>({value:w.id,label:`${w.name} ${w.rated}V`})),value:t,onChang
-e:l}),(0,m.jsxs)("svg",{viewBox:"0 0 260 130",className:"lab-svg",role:"img","aria-label":`${x.name} \u0645\u062A\u0648\u0635\u0644\u0629 \u0628\u0628\u0637\u06
-27\u0631\u064A\u0629`,children:[(0,m.jsx)("rect",{x:"20",y:"40",width:"40",height:"60",rx:"4",fill:"#f4efec",stroke:"#251f21"}),(0,m.jsxs)("text",{x:"40",y:"75"
-,textAnchor:"middle",fontSize:"12",children:[f,"V"]}),(0,m.jsx)("path",{d:"M60,55 H120 M60,85 H120 M200,70 H230 V110 H40 V100",fill:"none",stroke:"#585254",stro
-keWidth:"2"}),A&&(0,m.jsxs)(m.Fragment,{children:[(0,m.jsx)("rect",{x:"120",y:"45",width:"40",height:"20",fill:"#fff",stroke:"#251f21"}),(0,m.jsxs)("text",{x:"1
-40",y:"59",textAnchor:"middle",fontSize:"9",children:[Math.round(S),"\u03A9"]})]}),!R&&(0,m.jsx)("circle",{cx:"170",cy:"70",r:"24",fill:T?"#251f21":x.color,opac
-ity:T?1:.15+.85*U,stroke:"#251f21",strokeWidth:"2"}),!R&&!T&&U>.3&&(0,m.jsx)("circle",{cx:"170",cy:"70",r:"36",fill:x.color,opacity:.25*U}),R&&(0,m.jsx)("text",
-{x:"170",y:"74",textAnchor:"middle",fontSize:"10",fill:"#585254",children:"\u0641\u0627\u0636\u064A"}),T&&!R&&!d&&(0,m.jsx)(Nu,{x:170,y:42}),d&&!R&&(0,m.jsx)(Au
-,{x:170,y:70,size:50})]}),(0,m.jsx)(Jt,{label:"\u062C\u0647\u062F \u0627\u0644\u0628\u0637\u0627\u0631\u064A\u0629",options:["1.5","2","5","9","12","24","48"].m
-ap(w=>({value:w,label:w+" \u0641\u0648\u0644\u062A"})),value:e,onChange:a}),(0,m.jsxs)("div",{className:"lab-btns",children:[(0,m.jsxs)("button",{type:"button",
-className:"lab-opt "+(n?"is-right":""),onClick:()=>i(w=>!w),children:["\u0645\u0642\u0627\u0648\u0645\u0629 \u062D\u0645\u0627\u064A\u0629: ",n?"\u0645\u0648\u0
-62C\u0648\u062F\u0629":"\u0645\u0641\u064A\u0634"]}),!R&&(0,m.jsxs)("button",{type:"button",className:"lab-opt",onClick:()=>{r(w=>({...w,[t]:!0})),T?(b(w=>({...
-w,[t]:(w[t]||0)+1})),c(w=>({...w,[t]:!1}))):p(w=>({...w,[t]:w[t]+1}))},children:["\u0634\u064A\u0644 ",x.name,T?" (\u0644\u0644\u0633\u0644\u0629)":" (\u0644\u0
-644\u0645\u062E\u0632\u0646)"]}),R&&(0,m.jsxs)("button",{type:"button",className:"lab-opt",disabled:h[t]<1,onClick:()=>{p(w=>({...w,[t]:w[t]-1})),r(w=>({...w,[t
-]:!1})),c(w=>({...w,[t]:!1}))},children:["\u0631\u0643\u0651\u0628 ",x.name," \u062C\u062F\u064A\u062F\u0629"]})]}),(0,m.jsx)("p",{className:"lab-verdict "+(T?"
-is-burnt":G?"is-short":H&&y>=.5?"is-lit":""),role:"status",children:Y}),(0,m.jsx)("div",{className:"lab-result",children:(0,m.jsxs)("span",{className:"lab-stock
-",children:["\u0627\u0644\u0645\u062E\u0632\u0646: ",Tu.map(w=>`${w.name} ${h[w.id]}`).join(" \xB7 "),(0,m.jsx)("br",{}),"\u0627\u0644\u0633\u0644\u0629 (\u0645
-\u062D\u0631\u0648\u0642): ",Tu.filter(w=>s[w.id]).map(w=>`${w.name} ${s[w.id]}`).join(" \xB7 ")||"\u0641\u0627\u0636\u064A\u0629"]})}),(0,m.jsx)("p",{className
-:"lab-note",children:"\u0627\u0644\u0642\u0627\u0639\u062F\u0629 \u0627\u0644\u0645\u0628\u0633\u0651\u0637\u0629 \u0647\u0646\u0627: \u0623\u064A \u0642\u0637\
-u0639\u0629 \u0628\u062A\u062D\u062A\u0631\u0642 (\u062F\u062E\u0627\u0646) \u0644\u0648 \u0627\u0644\u0641\u0648\u0644\u062A \u0639\u0644\u064A\u0647\u0627 \u0
-623\u0639\u0644\u0649 \u0645\u0646 \u0661\u066B\u0662\u0665 \u0636\u0639\u0641 \u0627\u0644\u0645\u0642\u0631\u0631 \u0645\u0646 \u063A\u064A\u0631 \u0645\u0642
-\u0627\u0648\u0645\u0629 \u062D\u0645\u0627\u064A\u0629\u060C \u0648\u0644\u0648 \u0632\u0627\u062F \u0639\u0646 \u0663 \u0623\u0636\u0639\u0627\u0641 \u0628\u0
-62A\u0646\u0641\u062C\u0631 \u0628\u062A\u0623\u062B\u064A\u0631 \u0643\u0627\u0631\u062A\u0648\u0646\u064A. \u0627\u0644\u0645\u0642\u0627\u0648\u0645\u0629 \u
-0628\u062A\u062A\u062D\u0633\u0628 \u0644\u062A\u064A\u0627\u0631 \u0662\u0660 \u0645\u0644\u0644\u064A \u0623\u0645\u0628\u064A\u0631 (\u0645\u0646\u0627\u0633
-\u0628\u0629 \u0644\u0644\u0645\u0628\u0629/LED\u060C \u0645\u0634 \u0644\u0645\u062D\u0631\u0643 \u0623\u0648 \u0645\u0631\u0648\u062D\u0629 \u0628\u062A\u062D
-\u062A\u0627\u062C \u062A\u064A\u0627\u0631 \u0623\u0643\u0628\u0631). \u0627\u0644\u0642\u0637\u0639 \u0627\u0644\u062D\u0642\u064A\u0642\u064A\u0629 \u0628\u0
-62A\u062E\u062A\u0644\u0641\u060C \u0648\u062F\u0647 \u062A\u0642\u0631\u064A\u0628 \u062A\u0639\u0644\u064A\u0645\u064A."})]})}var Zs=[{n:"\u0627\u0644\u0633\u
-062D\u0628 (Intake)",t:"\u0627\u0644\u0645\u0643\u0628\u0633 \u0628\u064A\u0646\u0632\u0644 \u0648\u0635\u0645\u0627\u0645 \u0627\u0644\u0633\u062D\u0628 \u0645
-\u0641\u062A\u0648\u062D\u060C \u0641\u0628\u064A\u062F\u062E\u0644 \u062E\u0644\u064A\u0637 \u0647\u0648\u0627 \u0648\u0628\u0646\u0632\u064A\u0646."},{n:"\u06
-27\u0644\u0636\u063A\u0637 (Compression)",t:"\u0627\u0644\u0635\u0645\u0627\u0645\u0627\u062A \u0645\u0642\u0641\u0648\u0644\u0629 \u0648\u0627\u0644\u0645\u064
-3\u0628\u0633 \u0628\u064A\u0637\u0644\u0639 \u0648\u064A\u0636\u063A\u0637 \u0627\u0644\u062E\u0644\u064A\u0637."},{n:"\u0627\u0644\u0627\u062D\u062A\u0631\u06
-27\u0642 / \u0627\u0644\u0642\u062F\u0631\u0629 (Power)",t:"\u0634\u0645\u0639\u0629 \u0627\u0644\u0625\u0634\u0639\u0627\u0644 \u0628\u062A\u0648\u0644\u0651\u
-0639 \u0627\u0644\u062E\u0644\u064A\u0637 \u0641\u064A\u0646\u0641\u062C\u0631 \u0648\u064A\u062F\u0641\u0639 \u0627\u0644\u0645\u0643\u0628\u0633 \u0644\u062A\
-u062D\u062A. \u062F\u0647 \u0627\u0644\u0634\u0648\u0637 \u0627\u0644\u0644\u064A \u0628\u064A\u062F\u0651\u064A \u0642\u0648\u0629."},{n:"\u0627\u0644\u0639\u0
-627\u062F\u0645 (Exhaust)",t:"\u0627\u0644\u0645\u0643\u0628\u0633 \u0628\u064A\u0637\u0644\u0639 \u0648\u0635\u0645\u0627\u0645 \u0627\u0644\u0639\u0627\u062F\
-u0645 \u0645\u0641\u062A\u0648\u062D \u0641\u0628\u064A\u0637\u0631\u062F \u0627\u0644\u063A\u0627\u0632\u0627\u062A."}];function sv(){let[t,l]=(0,Z.useState)(0
-),e=[95,35,95,35];return(0,m.jsxs)("div",{className:"lab-panel",children:[(0,m.jsxs)("svg",{viewBox:"0 0 200 140",className:"lab-svg",role:"img","aria-label":"\
-u0645\u0643\u0628\u0633 \u0641\u064A \u0627\u0633\u0637\u0648\u0627\u0646\u0629 \u0645\u0648\u062A\u0648\u0631",children:[(0,m.jsx)("rect",{x:"70",y:"20",width:
-"60",height:"105",fill:"#f4efec",stroke:"#251f21",strokeWidth:"2"}),t===2&&(0,m.jsx)("rect",{x:"72",y:"22",width:"56",height:"30",fill:"#f59e0b",opacity:"0.7"})
-,(0,m.jsx)("rect",{x:"72",y:e[t]-10+20,width:"56",height:"14",fill:"#a8a29e",stroke:"#251f21",style:{transition:"all .4s"}}),(0,m.jsx)("line",{x1:"100",y1:e[t]+
-24,x2:"100",y2:"135",stroke:"#251f21",strokeWidth:"3"}),(0,m.jsx)("text",{x:"100",y:"14",textAnchor:"middle",fontSize:"10",fill:"#585254",children:"\u0634\u0645
-\u0639\u0629"})]}),(0,m.jsx)(Jt,{label:"\u0627\u0644\u0634\u0648\u0637",options:Zs.map((n,i)=>({value:String(i),label:String(i+1)})),value:String(t),onChange:n=
->l(Number(n))}),(0,m.jsxs)("div",{className:"lab-result",children:[(0,m.jsx)("b",{children:Zs[t].n}),(0,m.jsx)("br",{}),Zs[t].t]}),(0,m.jsx)("p",{className:"lab
--note",children:"\u062F\u0647 \u0631\u0633\u0645 \u062A\u0648\u0636\u064A\u062D\u064A \u0644\u0645\u0648\u062A\u0648\u0631 \u0628\u0646\u0632\u064A\u0646 \u0631
-\u0628\u0627\u0639\u064A \u0627\u0644\u0623\u0634\u0648\u0627\u0637\u060C \u0645\u0634 \u0645\u062D\u0627\u0643\u0627\u0629 \u062D\u0642\u064A\u0642\u064A\u0629
- \u0644\u0639\u0631\u0628\u064A\u0629. \u0648\u0641\u0643 \u0648\u062A\u0631\u0643\u064A\u0628 \u0627\u0644\u0645\u0648\u062A\u0648\u0631 \u0627\u0644\u062D\u06
-42\u064A\u0642\u064A \u0645\u062D\u062A\u0627\u062C \u0639\u062F\u0651\u0629 \u0648\u062A\u062F\u0631\u064A\u0628 \u0639\u0645\u0644\u064A."})]})}var Eu=[{id:"p
-ower",name:"\u0627\u0641\u0635\u0644 \u0627\u0644\u0643\u0647\u0631\u0628\u0627 (\u0627\u0644\u0641\u064A\u0634\u0629)",tool:"hand",detail:"\u0623\u0648\u0644 \
-u062E\u0637\u0648\u0629 \u062F\u0627\u064A\u0645\u064B\u0627."},{id:"screws",name:"\u0645\u0633\u0627\u0645\u064A\u0631 \u0627\u0644\u063A\u0637\u0627\u0621",to
-ol:"screw",detail:"\u0664 \u0645\u0633\u0627\u0645\u064A\u0631 \u0628\u062A\u062A\u0641\u0643 \u0628\u0645\u0641\u0643."},{id:"cover",name:"\u0627\u0644\u063A\u
-0637\u0627\u0621",tool:"hand",detail:"\u0628\u064A\u062A\u0634\u0627\u0644 \u0628\u0627\u0644\u064A\u062F \u0628\u0639\u062F \u0627\u0644\u0645\u0633\u0627\u064
-5\u064A\u0631."},{id:"nut",name:"\u0635\u0627\u0645\u0648\u0644\u0629 \u0627\u0644\u0645\u062D\u0648\u0631",tool:"wrench",detail:"\u0628\u062A\u062A\u0641\u0643
- \u0628\u0645\u0641\u062A\u0627\u062D \u0631\u0628\u0637."},{id:"rotor",name:"\u0627\u0644\u062F\u0648\u0651\u0627\u0631 (Rotor)",tool:"hand",detail:"\u0628\u06
-4A\u062A\u0634\u0627\u0644 \u0628\u0627\u0644\u064A\u062F \u0628\u0639\u062F \u0627\u0644\u0635\u0627\u0645\u0648\u0644\u0629."}],Oo=[{id:"hand",name:"\u0625\u0
-64A\u062F"},{id:"screw",name:"\u0645\u0641\u0643"},{id:"wrench",name:"\u0645\u0641\u062A\u0627\u062D \u0631\u0628\u0637"},{id:"cutter",name:"\u0642\u0635\u0651\
-u0627\u0635\u0629"}];function dv(){let[t,l]=(0,Z.useState)([]),[e,a]=(0,Z.useState)("hand"),[n,i]=(0,Z.useState)("\u0627\u0628\u062F\u0623: \u0627\u062E\u062A\u
-0627\u0631 \u0623\u062F\u0627\u0629\u060C \u0648\u0628\u0639\u062F\u064A\u0646 \u0627\u0636\u063A\u0637 \u0639\u0644\u0649 \u0627\u0644\u062C\u0632\u0621 \u0627
-\u0644\u0644\u064A \u0639\u0627\u064A\u0632 \u062A\u0641\u0643\u0651\u0647."),[u,c]=(0,Z.useState)(!1),o=Eu.filter(x=>!t.includes(x.id)),r=o[0],h=x=>{if(x.id!==
-"power"&&!t.includes("power")){c(!0),zu(),i("\u26A1 \u0635\u062F\u0645\u0629 (\u0643\u0627\u0631\u062A\u0648\u0646)! \u062D\u0627\u0648\u0644\u062A \u062A\u0641
-\u0643 \u0648\u0627\u0644\u0643\u0647\u0631\u0628\u0627 \u0644\u0633\u0647 \u0645\u0648\u0635\u0651\u0644\u0629. \u0641\u064A \u0627\u0644\u062D\u0642\u064A\u06
-42\u064A \u062F\u0647 \u062E\u0637\u0631 \u0639\u0644\u0649 \u062D\u064A\u0627\u062A\u0643. \u0627\u0641\u0635\u0644 \u0627\u0644\u0643\u0647\u0631\u0628\u0627 
-\u0627\u0644\u0623\u0648\u0644.");return}if(x.id!==r.id){i(`\u0645\u064A\u0646\u0641\u0639\u0634 \u062A\u0641\u0643 "${x.name}" \u062F\u0644\u0648\u0642\u062A\u
-064A. \u0644\u0627\u0632\u0645 \u062A\u0641\u0643 "${r.name}" \u0627\u0644\u0623\u0648\u0644 (\u0627\u0644\u062A\u0631\u062A\u064A\u0628 \u0645\u0647\u0645).`);
-return}if(e!==x.tool){let T=Oo.find(R=>R.id===x.tool).name;i(`\u0627\u0644\u0623\u062F\u0627\u0629 \u063A\u0644\u0637. "${x.name}" \u0645\u062D\u062A\u0627\u062
-C\u0629: ${T}. \u0627\u0644\u0623\u062F\u0627\u0629 \u0627\u0644\u0645\u062E\u062A\u0627\u0631\u0629: ${Oo.find(R=>R.id===e).name}.`);return}l(T=>[...T,x.id]),c
-(!1),i(`\u062A\u0645\u0627\u0645\u060C \u0641\u0643\u0651\u064A\u062A "${x.name}".`)},p=x=>{let T=t[t.length-1];if(x!==T){i("\u0627\u0644\u062A\u0631\u0643\u064
-A\u0628 \u0628\u0627\u0644\u0639\u0643\u0633: \u0631\u0643\u0651\u0628 \u0622\u062E\u0631 \u062C\u0632\u0621 \u0627\u062A\u0641\u0643 \u0627\u0644\u0623\u0648\u
-0644.");return}let R=Eu.find(d=>d.id===x);if(e!==R.tool){i(`\u0644\u062A\u0631\u0643\u064A\u0628 "${R.name}" \u0645\u062D\u062A\u0627\u062C: ${Oo.find(d=>d.id==
-=R.tool).name}.`);return}l(d=>d.slice(0,-1)),i(`\u0631\u0643\u0651\u0628\u062A "${R.name}".`)},s=x=>!t.includes(x),b=t.length===Eu.length;return(0,m.jsxs)("div"
-,{className:"lab-panel"+(u?" lab-shake":""),children:[(0,m.jsxs)("svg",{viewBox:"0 0 300 170",className:"lab-svg",role:"img","aria-label":"\u0645\u0648\u062A\u0
-648\u0631 \u0635\u063A\u064A\u0631 \u0628\u063A\u0637\u0627\u0621 \u0648\u0645\u0633\u0627\u0645\u064A\u0631 \u0648\u0635\u0627\u0645\u0648\u0644\u0629",childre
-n:[(0,m.jsx)("rect",{x:"40",y:"110",width:"220",height:"40",rx:"6",fill:"#d6d3d1",stroke:"#251f21",strokeWidth:"2"}),s("rotor")&&(0,m.jsx)("circle",{cx:"150",cy
-:"80",r:"32",fill:"#93c5fd",stroke:"#251f21",strokeWidth:"2"}),s("nut")&&(0,m.jsx)("polygon",{points:"150,66 162,73 162,87 150,94 138,87 138,73",fill:"#9ca3af",
-stroke:"#251f21",strokeWidth:"2"}),s("cover")&&(0,m.jsx)("rect",{x:"85",y:"40",width:"130",height:"70",rx:"10",fill:"#fca5a5",stroke:"#251f21",strokeWidth:"2"})
-,s("screws")&&[[95,50],[205,50],[95,100],[205,100]].map((x,T)=>s("cover")&&(0,m.jsx)("circle",{cx:x[0],cy:x[1],r:"5",fill:"#6b7280",stroke:"#251f21"},T)),(0,m.j
-sx)("text",{x:"150",y:"165",textAnchor:"middle",fontSize:"10",fill:"#585254",children:s("power")?"\u0627\u0644\u0643\u0647\u0631\u0628\u0627: \u0645\u0648\u0635
-\u0651\u0644\u0629 \u26A1":"\u0627\u0644\u0643\u0647\u0631\u0628\u0627: \u0645\u0641\u0635\u0648\u0644\u0629 \u2714"}),u&&(0,m.jsx)(Au,{x:150,y:80,size:46})]}),
-(0,m.jsx)("div",{className:"lab-label",children:"\u0627\u062E\u062A\u0627\u0631 \u0627\u0644\u0623\u062F\u0627\u0629"}),(0,m.jsx)("div",{className:"lab-btns",ch
-ildren:Oo.map(x=>(0,m.jsx)("button",{type:"button",className:"lab-opt "+(e===x.id?"is-right":""),onClick:()=>a(x.id),children:x.name},x.id))}),(0,m.jsx)("div",{
-className:"lab-label",children:"\u0639\u0644\u0649 \u0627\u0644\u062C\u0647\u0627\u0632 (\u0627\u0636\u063A\u0637 \u0644\u0644\u0641\u0643)"}),(0,m.jsxs)("div",
-{className:"lab-btns",children:[o.slice().reverse().map(x=>(0,m.jsx)("button",{type:"button",className:"lab-opt",onClick:()=>h(x),children:x.name},x.id)),o.leng
-th===0&&(0,m.jsx)("span",{className:"lab-stock",children:"\u0643\u0644\u0647 \u0627\u062A\u0641\u0643"})]}),(0,m.jsx)("div",{className:"lab-label",children:"\u0
-641\u064A \u0627\u0644\u0635\u064A\u0646\u064A\u0629 (\u0627\u0636\u063A\u0637 \u0644\u0644\u062A\u0631\u0643\u064A\u0628 \u0628\u0627\u0644\u0639\u0643\u0633)"
-}),(0,m.jsxs)("div",{className:"lab-btns",children:[t.slice().reverse().map(x=>(0,m.jsx)("button",{type:"button",className:"lab-opt",onClick:()=>p(x),children:E
-u.find(T=>T.id===x).name},x)),t.length===0&&(0,m.jsx)("span",{className:"lab-stock",children:"\u0641\u0627\u0636\u064A\u0629"})]}),(0,m.jsxs)("p",{className:"la
-b-verdict "+(u?"is-burnt":b?"is-lit":""),role:"status",children:[n,b&&t.length===Eu.length?" \u0643\u062F\u0647 \u0641\u0643\u0651\u064A\u062A\u0647 \u0643\u064
-4\u0647. \u062F\u0644\u0648\u0642\u062A\u064A \u0631\u0643\u0651\u0628\u0647 \u0628\u0627\u0644\u0639\u0643\u0633.":"",t.length===0&&!u&&n.startsWith("\u062A\u0
-645\u0627\u0645\u060C \u0631\u0643\u0651\u0628\u062A")?" \u0631\u062C\u0639 \u0627\u0644\u062C\u0647\u0627\u0632 \u0643\u0627\u0645\u0644 \u2714":""]}),(0,m.jsx
-)("p",{className:"lab-note",children:"\u062F\u064A \u0644\u0639\u0628\u0629 \u062A\u0631\u062A\u064A\u0628 \u0648\u0623\u062F\u0648\u0627\u062A: \u0628\u062A\u0
-62A\u0639\u0644\u0645 \u062A\u0641\u0635\u0644 \u0627\u0644\u0643\u0647\u0631\u0628\u0627 \u0627\u0644\u0623\u0648\u0644\u060C \u0648\u062A\u062E\u062A\u0627\u0
-631 \u0627\u0644\u0623\u062F\u0627\u0629 \u0627\u0644\u0635\u062D\u060C \u0648\u062A\u0641\u0643 \u0648\u062A\u0631\u0643\u0651\u0628 \u0628\u0627\u0644\u062A\u
-0631\u062A\u064A\u0628. \u062C\u0647\u0627\u0632 \u062A\u0639\u0644\u064A\u0645\u064A \u0645\u0628\u0633\u0651\u0637\u060C \u0645\u0634 \u0645\u0648\u062F\u064A
-\u0644 \u0644\u062C\u0647\u0627\u0632 \u062D\u0642\u064A\u0642\u064A."})]})}var Ih=[{id:"lamp",name:"\u0644\u0645\u0628\u0629 LED",w:10},{id:"fan",name:"\u0645\
-u0631\u0648\u062D\u0629",w:60},{id:"fridge",name:"\u062A\u0644\u0627\u062C\u0629",w:150},{id:"wash",name:"\u063A\u0633\u0627\u0644\u0629",w:500},{id:"iron",name
-:"\u0645\u0643\u0648\u0627\u0629",w:1200},{id:"heater",name:"\u0633\u062E\u0627\u0646",w:2e3}];function mv(){let[t,l]=(0,Z.useState)({lamp:!0}),[e,a]=(0,Z.useSt
-ate)("16"),n=220,i=Ih.filter(o=>t[o.id]).reduce((o,r)=>o+r.w,0),u=i/n,c=u>Number(e);return(0,m.jsxs)("div",{className:"lab-panel",children:[(0,m.jsx)("div",{cla
-ssName:"lab-label",children:"\u0634\u063A\u0651\u0644 \u0627\u0644\u0623\u062C\u0647\u0632\u0629 (\u0639\u0644\u0649 \u062F\u0627\u064A\u0631\u0629 \u0648\u0627
-\u062D\u062F\u0629 220 \u0641\u0648\u0644\u062A)"}),(0,m.jsx)("div",{className:"lab-btns",children:Ih.map(o=>(0,m.jsxs)("button",{type:"button",className:"lab-o
-pt "+(t[o.id]?"is-right":""),onClick:()=>l(r=>({...r,[o.id]:!r[o.id]})),children:[o.name," ",(0,m.jsxs)("bdi",{children:[o.w,"W"]})]},o.id))}),(0,m.jsx)(Jt,{lab
-el:"\u0642\u0627\u0637\u0639 \u0627\u0644\u062D\u0645\u0627\u064A\u0629 (\u0623\u0645\u0628\u064A\u0631)",options:["6","10","16","20","32"].map(o=>({value:o,lab
-el:o+"A"})),value:e,onChange:a}),(0,m.jsxs)("svg",{viewBox:"0 0 260 90",className:"lab-svg",role:"img","aria-label":"\u0642\u0627\u0637\u0639 \u062D\u0645\u0627
-\u064A\u0629",children:[(0,m.jsx)("rect",{x:"90",y:"10",width:"80",height:"70",rx:"8",fill:"#f4efec",stroke:"#251f21",strokeWidth:"2"}),(0,m.jsx)("rect",{x:"120
-",y:c?50:20,width:"20",height:"25",rx:"3",fill:c?"#ef4444":"#16a34a",stroke:"#251f21"}),(0,m.jsxs)("text",{x:"130",y:"74",textAnchor:"middle",fontSize:"10",chil
-dren:[c?"\u0641\u0635\u0644":"\u0634\u063A\u0651\u0627\u0644"," ",e,"A"]})]}),(0,m.jsx)("div",{className:"lab-result",dir:"ltr",children:(0,m.jsxs)("div",{child
-ren:["P = ",(0,m.jsxs)("b",{children:[i," W"]})," \xB7 I = P / V = ",i," / ",n," = ",(0,m.jsxs)("b",{children:[Wt(u,1)," A"]})]})}),(0,m.jsx)("p",{className:"la
-b-verdict "+(c?"is-burnt":"is-lit"),role:"status",children:c?`\u0627\u0644\u0642\u0627\u0637\u0639 \u0641\u0635\u0644! \u0627\u0644\u062A\u064A\u0627\u0631 (${W
-t(u,1)}A) \u0623\u0639\u0644\u0649 \u0645\u0646 \u0642\u062F\u0631\u0629 \u0627\u0644\u0642\u0627\u0637\u0639 (${e}A). \u062F\u0647 \u0634\u063A\u0644\u0647: \u
-0628\u064A\u0641\u0635\u0644 \u0642\u0628\u0644 \u0645\u0627 \u0627\u0644\u0623\u0633\u0644\u0627\u0643 \u062A\u0633\u062E\u0646 \u0648\u062A\u0648\u0644\u0651\
-u0639. \u0642\u0644\u0651\u0644 \u0627\u0644\u0623\u062D\u0645\u0627\u0644.`:`\u0627\u0644\u062A\u064A\u0627\u0631 ${Wt(u,1)}A \u062A\u062D\u062A \u062D\u062F \
-u0627\u0644\u0642\u0627\u0637\u0639 ${e}A. \u062A\u0645\u0627\u0645.`}),(0,m.jsx)("p",{className:"lab-note",children:'\u0645\u0644\u062D\u0648\u0638\u0629 \u062
-3\u0645\u0627\u0646: \u0645\u0627 \u062A\u0643\u0628\u0651\u0631\u0634 \u0627\u0644\u0642\u0627\u0637\u0639 \u0639\u0634\u0627\u0646 "\u0645\u0627 \u064A\u0641\
-u0635\u0644\u0634". \u0627\u0644\u0642\u0627\u0637\u0639 \u0644\u0627\u0632\u0645 \u064A\u062A\u0646\u0627\u0633\u0628 \u0645\u0639 \u0633\u0645\u0643 \u0627\u0
-644\u0633\u0644\u0643. \u062A\u0631\u0643\u064A\u0628 \u0627\u0644\u0643\u0647\u0631\u0628\u0627 \u0627\u0644\u062D\u0642\u064A\u0642\u064A\u0629 \u0628\u064A\u
-062A\u0639\u0645\u0644 \u0628\u0645\u0639\u0631\u0641\u0629 \u0643\u0647\u0631\u0628\u0627\u0626\u064A \u0645\u0624\u0647\u0644. \u0627\u0644\u0642\u064A\u0645 
-\u0647\u0646\u0627 \u0644\u0644\u062A\u0639\u0644\u064A\u0645.'})]})}function yv(){let[t,l]=(0,Z.useState)(12),[e,a]=(0,Z.useState)(36),[n,i]=(0,Z.useState)(300
-),[u,c]=(0,Z.useState)(2),o=n*t/e,r=u*e/t,h=8+t*1.2,p=8+e*1.2,s=Mu(8e3/n,.2,8),b=Mu(8e3/o,.2,40),x=20+h,T=x+h+p+2,R=T+p+20;return(0,m.jsxs)("div",{className:"la
-b-panel",children:[(0,m.jsxs)("svg",{viewBox:`0 0 ${R} 150`,className:"lab-svg",role:"img","aria-label":"\u062A\u0631\u0633\u064A\u0646 \u0645\u062A\u0639\u0634
-\u0642\u064A\u0646",children:[(0,m.jsxs)("g",{children:[(0,m.jsx)("circle",{cx:x,cy:"75",r:h,fill:"#bfdbfe",stroke:"#251f21",strokeWidth:"4",strokeDasharray:"4 
-3"}),(0,m.jsx)("line",{x1:x,y1:75-h+6,x2:x,y2:"75",stroke:"#251f21",strokeWidth:"3",children:(0,m.jsx)("animateTransform",{attributeName:"transform",type:"rotat
-e",from:`0 ${x} 75`,to:`360 ${x} 75`,dur:s+"s",repeatCount:"indefinite"})})]}),(0,m.jsxs)("g",{children:[(0,m.jsx)("circle",{cx:T,cy:"75",r:p,fill:"#fecaca",str
-oke:"#251f21",strokeWidth:"4",strokeDasharray:"4 3"}),(0,m.jsx)("line",{x1:T,y1:75-p+6,x2:T,y2:"75",stroke:"#251f21",strokeWidth:"3",children:(0,m.jsx)("animate
-Transform",{attributeName:"transform",type:"rotate",from:`360 ${T} 75`,to:`0 ${T} 75`,dur:b+"s",repeatCount:"indefinite"})})]})]}),(0,m.jsx)(jl,{label:"\u0623\u
-0633\u0646\u0627\u0646 \u062A\u0631\u0633 \u0627\u0644\u062F\u062E\u0644 (\u0627\u0644\u0623\u0632\u0631\u0642)",min:8,max:40,value:t,onChange:l,describe:d=>`${
-d} \u0633\u0646`}),(0,m.jsx)(jl,{label:"\u0623\u0633\u0646\u0627\u0646 \u062A\u0631\u0633 \u0627\u0644\u062E\u0631\u062C (\u0627\u0644\u0623\u062D\u0645\u0631)"
-,min:8,max:60,value:e,onChange:a,describe:d=>`${d} \u0633\u0646`}),(0,m.jsx)(jl,{label:"\u0633\u0631\u0639\u0629 \u0627\u0644\u062F\u062E\u0644",min:60,max:1200
-,value:n,onChange:i,describe:d=>`${d} \u0644\u0641\u0629 \u0641\u064A \u0627\u0644\u062F\u0642\u064A\u0642\u0629`}),(0,m.jsx)(jl,{label:"\u0639\u0632\u0645 \u06
-27\u0644\u062F\u062E\u0644",min:1,max:10,value:u,onChange:c,describe:d=>`${d} \u0646\u064A\u0648\u062A\u0646.\u0645\u062A\u0631`}),(0,m.jsxs)("div",{className:"
-lab-result",dir:"ltr",children:[(0,m.jsxs)("div",{children:["ratio = N2 / N1 = ",e," / ",t," = ",(0,m.jsx)("b",{children:Wt(e/t,2)})]}),(0,m.jsxs)("div",{childr
-en:["speed out = ",n," \xD7 ",t,"/",e," = ",(0,m.jsxs)("b",{children:[Wt(o,0)," rpm"]})]}),(0,m.jsxs)("div",{children:["torque out = ",u," \xD7 ",e,"/",t," = ",
-(0,m.jsxs)("b",{children:[Wt(r,1)," N\xB7m"]})," (\u0645\u0646 \u063A\u064A\u0631 \u0641\u0642\u062F)"]})]}),(0,m.jsx)("p",{className:"lab-note",children:"\u062
-7\u0644\u062A\u0631\u0633 \u0627\u0644\u0623\u0643\u0628\u0631 \u0628\u064A\u0628\u0637\u0651\u0623 \u0627\u0644\u0633\u0631\u0639\u0629 \u0648\u064A\u0632\u064
-8\u0651\u062F \u0627\u0644\u0639\u0632\u0645\u060C \u0648\u0627\u0644\u0639\u0643\u0633 \u0635\u062D\u064A\u062D. \u0627\u0644\u062D\u0633\u0627\u0628 \u0645\u0
-62B\u0627\u0644\u064A \u0648\u0645\u0646 \u063A\u064A\u0631 \u0627\u062D\u062A\u0643\u0627\u0643 \u0623\u0648 \u0641\u0642\u062F."})]})}var g=Dt(nl()),Ks=["#111
-111","#7c3f00","#dc2626","#f97316","#facc15","#16a34a","#2563eb","#7c3aed","#9ca3af","#ffffff"];function _p(t){let l=Math.max(0,Math.floor(Math.log10(Math.max(1
-,t)))-1),e=Math.round(t/10**l);return[Ks[Math.floor(e/10)%10],Ks[e%10],Ks[Math.min(9,l)],"#d4a017"]}function Js(){return(0,g.jsxs)("defs",{children:[(0,g.jsxs)(
-"linearGradient",{id:"gMetal",x1:"0",y1:"0",x2:"0",y2:"1",children:[(0,g.jsx)("stop",{offset:"0",stopColor:"#f5f5f4"}),(0,g.jsx)("stop",{offset:"0.45",stopColor
-:"#a8a29e"}),(0,g.jsx)("stop",{offset:"1",stopColor:"#57534e"})]}),(0,g.jsxs)("linearGradient",{id:"gCopper",x1:"0",y1:"0",x2:"0",y2:"1",children:[(0,g.jsx)("st
-op",{offset:"0",stopColor:"#fcd9a8"}),(0,g.jsx)("stop",{offset:"0.5",stopColor:"#d08a3c"}),(0,g.jsx)("stop",{offset:"1",stopColor:"#7c4a14"})]}),(0,g.jsxs)("lin
-earGradient",{id:"gBlack",x1:"0",y1:"0",x2:"0",y2:"1",children:[(0,g.jsx)("stop",{offset:"0",stopColor:"#57534e"}),(0,g.jsx)("stop",{offset:"0.5",stopColor:"#1c
-1917"}),(0,g.jsx)("stop",{offset:"1",stopColor:"#0c0a09"})]}),(0,g.jsxs)("linearGradient",{id:"gBeige",x1:"0",y1:"0",x2:"0",y2:"1",children:[(0,g.jsx)("stop",{o
-ffset:"0",stopColor:"#f7e6c4"}),(0,g.jsx)("stop",{offset:"0.5",stopColor:"#e2c58f"}),(0,g.jsx)("stop",{offset:"1",stopColor:"#b8935a"})]}),(0,g.jsxs)("linearGra
-dient",{id:"gBlue",x1:"0",y1:"0",x2:"0",y2:"1",children:[(0,g.jsx)("stop",{offset:"0",stopColor:"#60a5fa"}),(0,g.jsx)("stop",{offset:"1",stopColor:"#1d4ed8"})]}
-),(0,g.jsxs)("linearGradient",{id:"gPcb",x1:"0",y1:"0",x2:"1",y2:"1",children:[(0,g.jsx)("stop",{offset:"0",stopColor:"#0e7490"}),(0,g.jsx)("stop",{offset:"1",s
-topColor:"#0a4f66"})]}),(0,g.jsxs)("linearGradient",{id:"gGreen",x1:"0",y1:"0",x2:"1",y2:"1",children:[(0,g.jsx)("stop",{offset:"0",stopColor:"#15803d"}),(0,g.j
-sx)("stop",{offset:"1",stopColor:"#14532d"})]}),(0,g.jsxs)("radialGradient",{id:"gGlass",cx:"0.35",cy:"0.3",r:"0.8",children:[(0,g.jsx)("stop",{offset:"0",stopC
-olor:"#ffffff",stopOpacity:"0.95"}),(0,g.jsx)("stop",{offset:"0.5",stopColor:"#e5f3ff",stopOpacity:"0.55"}),(0,g.jsx)("stop",{offset:"1",stopColor:"#bcd7ea",sto
-pOpacity:"0.55"})]}),(0,g.jsxs)("radialGradient",{id:"gRedLed",cx:"0.35",cy:"0.3",r:"0.9",children:[(0,g.jsx)("stop",{offset:"0",stopColor:"#fecaca"}),(0,g.jsx)
-("stop",{offset:"0.6",stopColor:"#ef4444"}),(0,g.jsx)("stop",{offset:"1",stopColor:"#991b1b"})]}),(0,g.jsxs)("radialGradient",{id:"gDome",cx:"0.4",cy:"0.3",r:"0
-.85",children:[(0,g.jsx)("stop",{offset:"0",stopColor:"#ffffff"}),(0,g.jsx)("stop",{offset:"1",stopColor:"#d6d3d1"})]})]})}var Sl={stroke:"#cbd5e1",strokeWidth:
-2.4,strokeLinecap:"round"},P={stroke:"#1c1917",strokeWidth:1.2};function Ws({p:t,v:l,i:e,on:a,dead:n,angle:i}){let u=t.type,c=!!n;switch(u){case"battery":return
-(0,g.jsxs)("g",{children:[(0,g.jsx)("path",{d:"M-30 0 H-24 M20 0 H30",...Sl}),(0,g.jsx)("rect",{x:"-22",y:"-12",width:"42",height:"24",rx:"4",fill:"url(#gBlack)
-",...P}),(0,g.jsx)("rect",{x:"-22",y:"-12",width:"14",height:"24",rx:"4",fill:"url(#gCopper)",...P}),(0,g.jsx)("rect",{x:"-26",y:"-5",width:"5",height:"10",rx:"
-1.5",fill:"url(#gMetal)",...P}),(0,g.jsx)("rect",{x:"-8",y:"-12",width:"3",height:"24",fill:"#facc15"}),(0,g.jsxs)("text",{x:"6",y:"-1",textAnchor:"middle",font
-Size:"8",fontWeight:"bold",fill:"#facc15",style:{direction:"ltr"},children:[t.v??5,"V"]}),(0,g.jsx)("text",{x:"-15",y:"4",textAnchor:"middle",fontSize:"11",font
-Weight:"bold",fill:"#3b1d06",children:"+"}),(0,g.jsx)("rect",{x:"-22",y:"-12",width:"42",height:"7",rx:"3",fill:"#fff",opacity:"0.12"}),c&&(0,g.jsx)("rect",{x:"
--22",y:"-12",width:"42",height:"24",rx:"4",fill:"#000",opacity:"0.55"})]});case"resistor":{let o=_p(t.r??220);return(0,g.jsxs)("g",{children:[(0,g.jsx)("path",{
-d:"M-30 0 H-20 M20 0 H30",...Sl}),(0,g.jsx)("path",{d:"M-17 -6 Q-21 -6 -21 -9 Q-21 -10 -18 -10 H18 Q21 -10 21 -9 Q21 -6 17 -6 V6 Q21 6 21 9 Q21 10 18 10 H-18 Q-
-21 10 -21 9 Q-21 6 -17 6 Z",fill:c?"#44403c":"url(#gBeige)",...P}),!c&&o.map((r,h)=>(0,g.jsx)("rect",{x:-13+h*7.5+(h===3?3:0),y:"-8.2",width:"3.4",height:"16.4"
-,fill:r},h)),(0,g.jsx)("rect",{x:"-18",y:"-8",width:"36",height:"4",rx:"2",fill:"#fff",opacity:"0.25"})]})}case"led":{let o=a?Math.min(1,Math.abs(e)/.02):0;retu
-rn(0,g.jsxs)("g",{children:[a&&(0,g.jsx)("circle",{cx:"0",cy:"-10",r:"26",fill:"#ef4444",opacity:.18+.3*o}),(0,g.jsx)("path",{d:"M-30 0 H-5 V-4 M30 0 H5 V-4",..
-.Sl}),(0,g.jsx)("path",{d:"M-5 -4 V1",...Sl}),(0,g.jsx)("path",{d:"M-10 -2 V-10 A10 10 0 0 1 10 -10 V-2 Z",fill:c?"#292524":"url(#gRedLed)",fillOpacity:c||a?1:.
-75,...P}),(0,g.jsx)("rect",{x:"-12",y:"-3",width:"24",height:"4",rx:"1.5",fill:c?"#44403c":"#fca5a5",...P}),!c&&(0,g.jsx)("ellipse",{cx:"-4",cy:"-15",rx:"3",ry:
-"4.5",fill:"#fff",opacity:a?.8:.5}),a&&!c&&(0,g.jsx)("circle",{cx:"0",cy:"-10",r:"7",fill:"#fff",opacity:.5*o}),(0,g.jsx)("path",{d:"M-9 -2 V-9",stroke:"#7f1d1d
-",strokeWidth:"0.8",opacity:"0.5"})]})}case"bulb":{let o=t.v??3,r=c?0:Math.min(1.3,Math.abs(l)/o);return(0,g.jsxs)("g",{children:[r>.25&&(0,g.jsx)("circle",{cx:
-"0",cy:"-6",r:"30",fill:"#facc15",opacity:Math.min(.45,.3*r)}),(0,g.jsx)("path",{d:"M-30 0 H-6 M30 0 H6",...Sl}),(0,g.jsx)("path",{d:"M-10 -2 L-10 3 H10 V-2 Z",
-fill:"url(#gMetal)",...P}),(0,g.jsx)("rect",{x:"-10",y:"3",width:"20",height:"9",rx:"1",fill:"url(#gMetal)",...P}),[5,8].map(h=>(0,g.jsx)("line",{x1:"-10",x2:"1
-0",y1:h,y2:h,stroke:"#44403c",strokeWidth:"0.8"},h)),(0,g.jsx)("rect",{x:"-3",y:"12",width:"6",height:"3",rx:"1",fill:"#44403c"}),(0,g.jsx)("path",{d:"M-10 -2 C
--18 -8 -15 -22 0 -22 C15 -22 18 -8 10 -2 Z",fill:r>.1?"#fde68a":"url(#gGlass)",fillOpacity:r>.1?.35+.5*Math.min(1,r):1,...P}),(0,g.jsx)("path",{d:"M-4 -3 V-11 M
-4 -3 V-11",stroke:"#78716c",strokeWidth:"0.9"}),(0,g.jsx)("path",{d:"M-4 -11 Q-2 -15 0 -11 Q2 -15 4 -11",fill:"none",stroke:c?"#1c1917":r>.1?"#f97316":"#57534e"
-,strokeWidth:r>.1?1.8:1}),c&&(0,g.jsx)("path",{d:"M-14 -8 C-8 -20 8 -20 14 -8",fill:"#000",opacity:"0.5"})]})}case"motor":{let o=c?0:Math.min(1.5,Math.abs(l)/6)
-;return(0,g.jsxs)("g",{children:[(0,g.jsx)("path",{d:"M-30 -4 H-22 M-30 4 H-22",...Sl}),(0,g.jsx)("rect",{x:"-22",y:"-12",width:"34",height:"24",rx:"3",fill:c?"
-#44403c":"url(#gMetal)",...P}),(0,g.jsx)("rect",{x:"-22",y:"-12",width:"6",height:"24",rx:"2",fill:"url(#gBlack)",...P}),(0,g.jsx)("rect",{x:"12",y:"-8",width:"
-5",height:"16",rx:"1.5",fill:"url(#gBlack)",...P}),(0,g.jsx)("rect",{x:"17",y:"-1.6",width:"9",height:"3.2",fill:"url(#gMetal)",...P}),(0,g.jsxs)("g",{transform
-:"translate(26 0)",children:[o>.1?(0,g.jsxs)("g",{children:[(0,g.jsx)("animateTransform",{attributeName:"transform",type:"rotate",from:"0",to:"360",dur:(.5/o).t
-oFixed(2)+"s",repeatCount:"indefinite"}),(0,g.jsx)("ellipse",{cx:"0",cy:"-5",rx:"2.5",ry:"6",fill:"#ef4444",opacity:"0.85"}),(0,g.jsx)("ellipse",{cx:"0",cy:"5",
-rx:"2.5",ry:"6",fill:"#ef4444",opacity:"0.85"})]}):(0,g.jsxs)("g",{children:[(0,g.jsx)("ellipse",{cx:"0",cy:"-5",rx:"2.5",ry:"6",fill:"#ef4444"}),(0,g.jsx)("ell
-ipse",{cx:"0",cy:"5",rx:"2.5",ry:"6",fill:"#ef4444"})]}),(0,g.jsx)("circle",{r:"2",fill:"#1c1917"})]}),(0,g.jsx)("text",{x:"-3",y:"4",textAnchor:"middle",fontSi
-ze:"9",fontWeight:"bold",fill:"#292524",opacity:"0.7",children:"M"}),(0,g.jsx)("rect",{x:"-16",y:"-12",width:"26",height:"5",rx:"2",fill:"#fff",opacity:"0.35"})
-]})}case"buzzer":{let o=!c&&Math.abs(l)>=2;return(0,g.jsxs)("g",{children:[(0,g.jsx)("path",{d:"M-30 0 H-12 M30 0 H12",...Sl}),(0,g.jsx)("circle",{cx:"0",cy:"0"
-,r:"15",fill:c?"#44403c":"url(#gBlack)",...P}),(0,g.jsx)("circle",{cx:"0",cy:"0",r:"3",fill:"#0c0a09",stroke:"#57534e"}),(0,g.jsx)("circle",{cx:"0",cy:"0",r:"9"
-,fill:"none",stroke:"#44403c",strokeWidth:"0.8"}),(0,g.jsx)("text",{x:"-9",y:"-6",fontSize:"8",fontWeight:"bold",fill:"#e7e5e4",children:"+"}),(0,g.jsx)("path",
-{d:"M-9 -9 A12 12 0 0 1 4 -12",stroke:"#fff",opacity:"0.18",strokeWidth:"3",fill:"none"}),o&&[0,1].map(r=>(0,g.jsx)("path",{d:`M${18+r*6} ${-8-r*3} Q${24+r*6} 0
- ${18+r*6} ${8+r*3}`,fill:"none",stroke:"#7c3aed",strokeWidth:"2",strokeLinecap:"round",children:(0,g.jsx)("animate",{attributeName:"opacity",values:"1;0.15;1",
-dur:"0.4s",repeatCount:"indefinite"})},r))]})}case"switch":return(0,g.jsxs)("g",{children:[(0,g.jsx)("path",{d:"M-30 0 H-16 M30 0 H16",...Sl}),(0,g.jsx)("rect",
-{x:"-18",y:"-9",width:"36",height:"18",rx:"3",fill:"url(#gBlack)",...P}),(0,g.jsx)("rect",{x:"-14",y:"-6",width:"28",height:"12",rx:"2",fill:"#292524"}),(0,g.js
-x)("circle",{cx:"-11",cy:"0",r:"2.6",fill:"url(#gCopper)"}),(0,g.jsx)("circle",{cx:"11",cy:"0",r:"2.6",fill:"url(#gCopper)"}),(0,g.jsxs)("g",{style:{transition:
-"all 0.12s"},children:[(0,g.jsx)("line",{x1:"-11",y1:"0",x2:"11",y2:t.closed?0:-13,stroke:"url(#gMetal)",strokeWidth:"3.4",strokeLinecap:"round"}),(0,g.jsx)("li
-ne",{x1:"-11",y1:"0",x2:"11",y2:t.closed?0:-13,stroke:"#78716c",strokeWidth:"0.8"})]}),(0,g.jsx)("circle",{cx:"13",cy:"-13",r:"0"}),(0,g.jsx)("circle",{cx:"0",c
-y:"7.5",r:"1.8",fill:t.closed?"#22c55e":"#ef4444"})]});case"cap":return(0,g.jsxs)("g",{children:[(0,g.jsx)("path",{d:"M-30 0 H-8 M30 0 H8",...Sl}),(0,g.jsx)("re
-ct",{x:"-10",y:"-20",width:"20",height:"26",rx:"3",fill:c?"#44403c":"url(#gBlue)",...P}),(0,g.jsx)("rect",{x:"-10",y:"-20",width:"20",height:"5",rx:"2",fill:"ur
-l(#gMetal)",...P}),(0,g.jsx)("rect",{x:"-10",y:"-15",width:"7",height:"21",fill:"#e5e7eb",opacity:"0.9"}),[-12,-6,0].map(o=>(0,g.jsx)("text",{x:"-6.5",y:o+3,tex
-tAnchor:"middle",fontSize:"7",fontWeight:"bold",fill:"#111",children:"\u2212"},o)),(0,g.jsx)("text",{x:"4",y:"-4",textAnchor:"middle",fontSize:"6",fill:"#fff",c
-hildren:"16V"}),(0,g.jsx)("text",{x:"4",y:"3",textAnchor:"middle",fontSize:"6",fill:"#fff",children:"100\xB5"})]});case"pot":{let o=((t.s??.5)-.5)*270;return(0,
-g.jsxs)("g",{children:[(0,g.jsx)("path",{d:"M-30 0 H-18 M30 0 H18 M0 32 V20",...Sl}),(0,g.jsx)("rect",{x:"-20",y:"-16",width:"40",height:"38",rx:"4",fill:c?"#44
-403c":"url(#gBlue)",...P}),(0,g.jsx)("circle",{cx:"0",cy:"3",r:"12",fill:"url(#gCopper)",...P}),(0,g.jsx)("g",{transform:`rotate(${o.toFixed(0)} 0 3)`,children:
-(0,g.jsx)("rect",{x:"-9",y:"1.5",width:"18",height:"3",rx:"1",fill:"#3b1d06"})}),(0,g.jsx)("circle",{cx:"0",cy:"3",r:"2",fill:"#78350f"}),(0,g.jsx)("rect",{x:"-
-17",y:"-14",width:"34",height:"4",rx:"2",fill:"#fff",opacity:"0.2"})]})}case"arduino":{let o=c;return(0,g.jsxs)("g",{children:[(0,g.jsx)("rect",{x:"-46",y:"-86"
-,width:"92",height:"172",rx:"7",fill:o?"#292524":"url(#gPcb)",stroke:"#0c3a4a",strokeWidth:"1.5"}),(0,g.jsx)("rect",{x:"-38",y:"-90",width:"30",height:"34",rx:"
-2",fill:"url(#gMetal)",...P}),(0,g.jsx)("rect",{x:"-33",y:"-84",width:"20",height:"20",fill:"#d6d3d1"}),(0,g.jsx)("rect",{x:"10",y:"-90",width:"28",height:"30",
-rx:"2",fill:"url(#gBlack)",...P}),(0,g.jsx)("circle",{cx:"24",cy:"-72",r:"5",fill:"#0c0a09",stroke:"#57534e"}),(0,g.jsx)("rect",{x:"-16",y:"-10",width:"32",heig
-ht:"64",rx:"2",fill:"url(#gBlack)",...P}),Array.from({length:14}).map((r,h)=>(0,g.jsxs)("g",{children:[(0,g.jsx)("rect",{x:"-20",y:-7+h*4.4,width:"4",height:"1.
-8",fill:"#d6d3d1"}),(0,g.jsx)("rect",{x:"16",y:-7+h*4.4,width:"4",height:"1.8",fill:"#d6d3d1"})]},h)),(0,g.jsx)("text",{x:"0",y:"22",textAnchor:"middle",fontSiz
-e:"6",fill:"#d6d3d1",transform:"rotate(-90 0 22)",style:{direction:"ltr"},children:"ATMEGA328P"}),(0,g.jsx)("circle",{cx:"-26",cy:"-46",r:"5",fill:"#dc2626",str
-oke:"#7f1d1d"}),(0,g.jsx)("rect",{x:"14",y:"-50",width:"14",height:"6",rx:"3",fill:"url(#gMetal)",...P}),(0,g.jsx)("rect",{x:"-36",y:"-36",width:"10",height:"10
-",fill:"url(#gBlack)"}),(0,g.jsx)("rect",{x:"-35",y:"60",width:"14",height:"7",fill:"url(#gBlack)"}),(0,g.jsx)("circle",{cx:"30",cy:"-30",r:"2.4",fill:o?"#444":
-"#22c55e"}),(0,g.jsx)("text",{x:"30",y:"-24",textAnchor:"middle",fontSize:"4",fill:"#fff",children:"ON"}),(0,g.jsx)("circle",{cx:"30",cy:"-14",r:"2.4",fill:o?"#
-444":"#facc15"}),(0,g.jsx)("text",{x:"30",y:"-8",textAnchor:"middle",fontSize:"4",fill:"#fff",children:"L"}),(0,g.jsx)("rect",{x:"-52",y:"-78",width:"9",height:
-"86",rx:"1",fill:"url(#gBlack)"}),(0,g.jsx)("rect",{x:"43",y:"-78",width:"9",height:"158",rx:"1",fill:"url(#gBlack)"}),(0,g.jsx)("text",{x:"0",y:"74",textAnchor
-:"middle",fontSize:"11",fontWeight:"bold",fill:"#fff",opacity:o?.4:.95,style:{direction:"ltr"},children:"ARDUINO"}),(0,g.jsx)("text",{x:"0",y:"83",textAnchor:"m
-iddle",fontSize:"6",fill:"#fff",opacity:"0.8",style:{direction:"ltr"},children:"UNO R3"}),o&&(0,g.jsx)("rect",{x:"-46",y:"-86",width:"92",height:"172",rx:"7",fi
-ll:"#000",opacity:"0.35"})]})}case"servo":{let o=i??0,r=o*Math.PI/180,h=12,p=-4;return(0,g.jsxs)("g",{children:[[[-26,"#dc2626"],[0,"#78350f"],[26,"#f97316"]].m
-ap(([s,b],x)=>(0,g.jsxs)("g",{children:[(0,g.jsx)("path",{d:`M${s*.5} 16 C${s*.5} 26 ${s} 26 ${s} 34`,stroke:b,strokeWidth:"3",fill:"none",strokeLinecap:"round"
-}),(0,g.jsx)("rect",{x:s-3.5,y:"31",width:"7",height:"7",rx:"1",fill:"#1c1917"})]},x)),(0,g.jsx)("rect",{x:"-34",y:"-3",width:"68",height:"5",rx:"1.5",fill:c?"#
-292524":"#1e40af",...P}),(0,g.jsx)("circle",{cx:"-30",cy:"-0.5",r:"1.4",fill:"#e5e7eb"}),(0,g.jsx)("circle",{cx:"30",cy:"-0.5",r:"1.4",fill:"#e5e7eb"}),(0,g.jsx
-)("rect",{x:"-24",y:"-14",width:"48",height:"30",rx:"3",fill:c?"#44403c":"url(#gBlue)",...P}),(0,g.jsx)("rect",{x:"-24",y:"-14",width:"48",height:"8",rx:"3",fil
-l:"#fff",opacity:"0.18"}),(0,g.jsx)("circle",{cx:h,cy:p-10,r:"7.5",fill:c?"#44403c":"#1d4ed8",...P}),(0,g.jsx)("text",{x:"-8",y:"8",textAnchor:"middle",fontSize
-:"7",fontWeight:"bold",fill:"#dbeafe",style:{direction:"ltr"},children:"SG90"}),(0,g.jsxs)("g",{transform:`translate(${h} ${p-10})`,style:{transition:"all 0.12s
- linear"},children:[(0,g.jsxs)("g",{transform:`rotate(${180-o})`,children:[(0,g.jsx)("rect",{x:"-3",y:"-2.6",width:"30",height:"5.2",rx:"2.6",fill:"#f5f5f4",...
-P}),(0,g.jsx)("circle",{cx:"22",cy:"0",r:"1",fill:"#a8a29e"}),(0,g.jsx)("circle",{cx:"16",cy:"0",r:"1",fill:"#a8a29e"})]}),(0,g.jsx)("circle",{r:"3.6",fill:"#e7
-e5e4",...P})]}),void 0]})}case"temp":return(0,g.jsxs)("g",{children:[[-26,0,26].map((o,r)=>(0,g.jsx)("path",{d:`M${o*.45} 8 L${o} 34`,...Sl},r)),(0,g.jsx)("path
-",{d:"M-15 8 V-4 A15 15 0 0 1 15 -4 V8 Z",fill:c?"#44403c":"url(#gBlack)",...P}),(0,g.jsx)("text",{x:"0",y:"1",textAnchor:"middle",fontSize:"6.5",fontWeight:"bo
-ld",fill:"#e7e5e4",style:{direction:"ltr"},children:"TMP36"}),(0,g.jsx)("path",{d:"M-12 -10 A11 11 0 0 1 -2 -16",stroke:"#fff",opacity:"0.2",strokeWidth:"3",fil
-l:"none"}),(0,g.jsxs)("text",{x:"0",y:"-24",textAnchor:"middle",fontSize:"11",fill:"#9a3412",fontWeight:"bold",style:{direction:"ltr"},children:[t.s??25,"\xB0C"
-]})]});case"dist":{let o=!!a;return(0,g.jsxs)("g",{children:[[-33,-11,11,33].map((r,h)=>(0,g.jsxs)("g",{children:[(0,g.jsx)("path",{d:`M${r} 24 V34`,...Sl}),(0,
-g.jsx)("rect",{x:r-3,y:"22",width:"6",height:"5",fill:"#1c1917"})]},h)),(0,g.jsx)("rect",{x:"-42",y:"-24",width:"84",height:"48",rx:"3",fill:c?"#44403c":"url(#g
-Blue)",...P}),[-20,20].map((r,h)=>(0,g.jsxs)("g",{children:[(0,g.jsx)("circle",{cx:r,cy:"-3",r:"14",fill:"url(#gMetal)",...P}),(0,g.jsx)("circle",{cx:r,cy:"-3",
-r:"10",fill:"#292524"}),(0,g.jsx)("circle",{cx:r,cy:"-3",r:"7",fill:"none",stroke:"#78716c",strokeWidth:"0.8"}),(0,g.jsx)("circle",{cx:r,cy:"-3",r:"3.5",fill:"n
-one",stroke:"#78716c",strokeWidth:"0.8"})]},h)),(0,g.jsx)("rect",{x:"-7",y:"-9",width:"14",height:"6",rx:"3",fill:"url(#gMetal)",...P}),(0,g.jsx)("text",{x:"0",
-y:"16",textAnchor:"middle",fontSize:"7",fontWeight:"bold",fill:"#e0f2fe",style:{direction:"ltr"},children:"HC-SR04"}),(0,g.jsx)("circle",{cx:"-36",cy:"-18",r:"1
-.6",fill:o?"#22c55e":"#365314"}),(0,g.jsxs)("text",{x:"0",y:"-30",textAnchor:"middle",fontSize:"9",fill:"#075985",fontWeight:"bold",style:{direction:"ltr"},chil
-dren:[t.s??100," cm"]})]})}case"pir":{let o=!!t.s;return(0,g.jsxs)("g",{children:[[-26,0,26].map((r,h)=>(0,g.jsxs)("g",{children:[(0,g.jsx)("path",{d:`M${r} 24 
-V34`,...Sl}),(0,g.jsx)("rect",{x:r-3,y:"22",width:"6",height:"5",fill:"#1c1917"})]},h)),(0,g.jsx)("rect",{x:"-32",y:"-24",width:"64",height:"48",rx:"3",fill:c?"
-#44403c":"url(#gGreen)",...P}),(0,g.jsx)("circle",{cx:"0",cy:"-4",r:"17",fill:"url(#gDome)",...P}),[0,1,2,3,4,5].map(r=>(0,g.jsx)("path",{d:`M${-14+r*5.6} -17 Q
-${-14+r*5.6+1} -4 ${-14+r*5.6} 8`,fill:"none",stroke:"#a8a29e",strokeWidth:"0.7"},r)),o&&(0,g.jsx)("circle",{cx:"0",cy:"-4",r:"17",fill:"#ef4444",opacity:"0.4",
-children:(0,g.jsx)("animate",{attributeName:"opacity",values:"0.15;0.5;0.15",dur:"0.6s",repeatCount:"indefinite"})}),(0,g.jsx)("circle",{cx:"-24",cy:"16",r:"3.4
-",fill:"#f97316",...P}),(0,g.jsx)("circle",{cx:"24",cy:"16",r:"3.4",fill:"#f97316",...P}),(0,g.jsx)("text",{x:"0",y:"19",textAnchor:"middle",fontSize:"6",fill:"
-#dcfce7",style:{direction:"ltr"},children:"HC-SR501"})]})}case"ir":{let o=!!t.s;return(0,g.jsxs)("g",{children:[[-26,0,26].map((r,h)=>(0,g.jsxs)("g",{children:[
-(0,g.jsx)("path",{d:`M${r} 24 V34`,...Sl}),(0,g.jsx)("rect",{x:r-3,y:"22",width:"6",height:"5",fill:"#1c1917"})]},h)),(0,g.jsx)("rect",{x:"-32",y:"-24",width:"6
-4",height:"48",rx:"3",fill:c?"#44403c":"url(#gBlue)",...P}),(0,g.jsx)("ellipse",{cx:"-14",cy:"-8",rx:"6",ry:"8",fill:"#f1f5f9",fillOpacity:"0.85",...P}),(0,g.js
-x)("ellipse",{cx:"14",cy:"-8",rx:"6",ry:"8",fill:"#1c1917",...P}),(0,g.jsx)("ellipse",{cx:"14",cy:"-10",rx:"2",ry:"3",fill:"#fff",opacity:"0.3"}),(0,g.jsx)("rec
-t",{x:"-8",y:"6",width:"16",height:"12",rx:"1.5",fill:"#0ea5e9",...P}),(0,g.jsx)("circle",{cx:"0",cy:"12",r:"3.6",fill:"#fcd34d"}),(0,g.jsx)("circle",{cx:"-24",
-cy:"18",r:"2",fill:o?"#22c55e":"#365314"}),o&&(0,g.jsx)("path",{d:"M-14 -22 V-30 M14 -22 V-30",stroke:"#ef4444",strokeWidth:"2",strokeDasharray:"3 2"})]})}}}var
- Rp={battery:"-32 -18 64 36",resistor:"-32 -14 64 28",led:"-32 -32 64 38",bulb:"-32 -28 64 48",motor:"-32 -16 64 32",buzzer:"-32 -20 64 40",switch:"-32 -18 64 3
-6",cap:"-32 -24 64 36",pot:"-32 -18 64 52",arduino:"-60 -94 120 190",servo:"-40 -22 80 66",temp:"-34 -36 68 72",dist:"-46 -42 92 84",pir:"-36 -28 72 68",ir:"-36
- -34 72 74"};function $s({t}){let l={id:"icon",type:t,x:0,y:0,rot:0,v:t==="battery"?5:t==="bulb"?3:void 0,r:t==="resistor"?220:void 0,s:t==="temp"?25:t==="dist"
-?100:t==="pot"?.5:0,closed:!1},e=t==="led"||t==="bulb"||t==="dist";return(0,g.jsxs)("svg",{viewBox:Rp[t],width:t==="arduino"?40:62,height:t==="arduino"?62:44,"a
-ria-hidden":"true",style:{direction:"ltr"},children:[(0,g.jsx)(Js,{}),(0,g.jsx)(Ws,{p:l,v:0,i:0,on:e?!1:void 0})]})}var M=Dt(nl()),Ee={battery:"\u0628\u0637\u06
-27\u0631\u064A\u0629",resistor:"\u0645\u0642\u0627\u0648\u0645\u0629",led:"LED",bulb:"\u0644\u0645\u0628\u0629",motor:"\u0645\u062D\u0631\u0643",buzzer:"\u062C\
-u0631\u0633",switch:"\u0645\u0641\u062A\u0627\u062D",cap:"\u0645\u0643\u062B\u0641",pot:"\u0628\u0648\u062A\u0646\u0634\u064A\u0648\u0645\u062A\u0631",arduino:"
-\u0623\u0631\u062F\u0648\u064A\u0646\u0648",servo:"\u0633\u064A\u0631\u0641\u0648",temp:"\u062D\u0633\u0627\u0633 \u062D\u0631\u0627\u0631\u0629",dist:"\u062D\u
-0633\u0627\u0633 \u0645\u0633\u0627\u0641\u0629",pir:"\u062D\u0633\u0627\u0633 \u062D\u0631\u0643\u0629",ir:"\u062D\u0633\u0627\u0633 \u0639\u0627\u0626\u0642"}
-,hv=["battery","resistor","led","bulb","motor","buzzer","switch","cap","pot"],Fs={battery:"\u0628\u0637\u0627\u0631\u064A\u0629 battery cell \u0641\u0648\u0644\
-u062A \u0645\u0635\u062F\u0631",resistor:"\u0645\u0642\u0627\u0648\u0645\u0629 resistor \u0627\u0648\u0645 ohm",led:"\u0644\u064A\u062F led \u062F\u0627\u064A\u
-0648\u062F diode \u0636\u0648\u0621",bulb:"\u0644\u0645\u0628\u0629 bulb lamp \u0636\u0648\u0621",motor:"\u0645\u0648\u062A\u0648\u0631 \u0645\u062D\u0631\u0643
- motor",buzzer:"\u062C\u0631\u0633 \u0628\u0627\u0632\u0631 buzzer \u0635\u0648\u062A",switch:"\u0645\u0641\u062A\u0627\u062D switch \u0632\u0631\u0627\u0631",c
-ap:"\u0645\u0643\u062B\u0641 capacitor condenser",pot:"\u0628\u0648\u062A\u0646\u0634\u064A\u0648\u0645\u062A\u0631 potentiometer \u0645\u0642\u0627\u0648\u0645
-\u0629 \u0645\u062A\u063A\u064A\u0631\u0629",arduino:"\u0627\u0631\u062F\u0648\u064A\u0646\u0648 arduino \u0627\u0648\u062A\u0648 board \u0644\u0648\u062D\u0629
-",servo:"\u0633\u064A\u0631\u0641\u0648 servo",temp:"\u062D\u0631\u0627\u0631\u0629 temperature tmp36 \u062D\u0633\u0627\u0633",dist:"\u0645\u0633\u0627\u0641\u
-0629 distance ultrasonic hc-sr04 \u062D\u0633\u0627\u0633",pir:"\u062D\u0631\u0643\u0629 motion pir \u062D\u0633\u0627\u0633",ir:"\u0639\u0627\u0626\u0642 ir in
-frared \u062D\u0633\u0627\u0633"},vv=["arduino","servo","temp","dist","pir","ir"],un=(t,l=2)=>(Math.round(t*10**l)/10**l).toString(),xv=t=>(t>=1e3?t/1e3+"k":Str
-ing(t))+"\u03A9",Co={parts:[],wires:[],n:1};function nt(t,l,e,a,n=0){let i={id:l,type:t,x:e,y:a,rot:n};return t==="battery"&&(i.v=5),t==="bulb"&&(i.v=3),t==="re
-sistor"&&(i.r=220),t==="switch"&&(i.closed=!1),t==="temp"&&(i.s=25),t==="dist"&&(i.s=100),(t==="pir"||t==="ir")&&(i.s=0),t==="pot"&&(i.s=.5),i}var fi=(t,l,e,a)=
->({...nt("battery",t,l,e,1),v:a}),Ro=`// \u0628\u0646 13 \u0648\u0635\u0651\u0644\u062A\u0647 \u0639\u0644\u0649 \u0645\u0642\u0627\u0648\u0645\u0629 \u0648LED@
-@NL@@void setup() {@@NL@@  pinMode(13, OUTPUT);@@NL@@}@@NL@@void loop() {@@NL@@  digitalWrite(13, HIGH);@@NL@@  delay(500);@@NL@@  digitalWrite(13, LOW);@@NL@@ 
- delay(500);@@NL@@}`,gv=[{id:"led",name:"LED \u0628\u0645\u0642\u0627\u0648\u0645\u0629 (\u0622\u0645\u0646\u0629)",note:"",parts:[fi("p1",50,230,5),nt("resisto
-r","p2",180,100),nt("led","p3",310,230,1)],wires:[["p1:0","p2:0"],["p2:1","p3:0"],["p3:1","p1:1"]]},{id:"noR",name:"LED \u0645\u0646 \u063A\u064A\u0631 \u0645\u
-0642\u0627\u0648\u0645\u0629 (\u0628\u0648\u0648\u0645)",note:"",parts:[fi("p1",70,230,9),nt("led","p2",290,230,1)],wires:[["p1:0","p2:0"],["p2:1","p1:1"]]},{id
-:"short",name:"\u0642\u0635\u0631 \u0639\u0644\u0649 \u0627\u0644\u0628\u0637\u0627\u0631\u064A\u0629 (\u0628\u0648\u0648\u0645)",note:"",parts:[fi("p1",90,230,
-5)],wires:[["p1:0","p1:1"]]},{id:"bulb",name:"\u0644\u0645\u0628\u0629 \u0628\u0645\u0641\u062A\u0627\u062D",note:"",parts:[fi("p1",50,230,3),nt("switch","p2",1
-80,100),nt("bulb","p3",310,230,1)],wires:[["p1:0","p2:0"],["p2:1","p3:0"],["p3:1","p1:1"]]},{id:"motor",name:"\u0645\u062D\u0631\u0643 \u0628\u0645\u0641\u062A\
-u0627\u062D",note:"",parts:[fi("p1",50,230,5),nt("switch","p2",180,100),nt("motor","p3",310,230,1)],wires:[["p1:0","p2:0"],["p2:1","p3:0"],["p3:1","p1:1"]]},{id
-:"two",name:"\u0644\u0645\u0628\u062A\u064A\u0646 \u0639\u0644\u0649 \u0627\u0644\u062A\u0648\u0627\u0632\u064A (\u0665 \u0641\u0648\u0644\u062A: \u0627\u062D\u
-062A\u0631\u0642\u0648\u0627)",note:"",parts:[fi("p1",40,240,5),nt("bulb","p2",180,140,1),nt("bulb","p3",300,140,1)],wires:[["p1:0","p2:0"],["p2:0","p3:0"],["p2
-:1","p3:1"],["p3:1","p1:1"]]},{id:"a-blink",name:"\u0623\u0631\u062F\u0648\u064A\u0646\u0648: \u0648\u0645\u064A\u0636 LED",note:"",code:Ro,parts:[nt("arduino",
-"p1",100,250),nt("resistor","p2",230,320),nt("led","p3",300,380,1)],wires:[["p1:11","p2:0"],["p2:1","p3:0"],["p3:1","p1:1"]]},{id:"a-burn",name:"\u0623\u0631\u0
-62F\u0648\u064A\u0646\u0648: LED \u0645\u0646 \u063A\u064A\u0631 \u0645\u0642\u0627\u0648\u0645\u0629 (\u0627\u0644\u0628\u0646 \u0628\u064A\u062D\u062A\u0631\u
-0642)",note:"",code:Ro,parts:[nt("arduino","p1",100,250),nt("led","p3",260,380,1)],wires:[["p1:11","p3:0"],["p3:1","p1:1"]]},{id:"a-servo",name:"\u0623\u0631\u0
-62F\u0648\u064A\u0646\u0648: \u0633\u064A\u0631\u0641\u0648 \u0628\u064A\u0645\u0633\u062D",note:"",code:`#include <Servo.h>@@NL@@Servo s;@@NL@@void setup() {@@
-NL@@  s.attach(9);@@NL@@}@@NL@@void loop() {@@NL@@  for (int a = 0; a <= 180; a += 10) {@@NL@@    s.write(a);@@NL@@    delay(60);@@NL@@  }@@NL@@  for (int a = 1
-80; a >= 0; a -= 10) {@@NL@@    s.write(a);@@NL@@    delay(60);@@NL@@  }@@NL@@}`,parts:[nt("arduino","p1",100,250),nt("servo","p2",270,330)],wires:[["p1:0","p2:
-0"],["p1:1","p2:1"],["p1:8","p2:2"]]},{id:"a-dist",name:"\u0623\u0631\u062F\u0648\u064A\u0646\u0648: \u062D\u0633\u0627\u0633 \u0645\u0633\u0627\u0641\u0629 \u0
-628\u064A\u0646\u0648\u0651\u0631 LED",note:"",code:`// \u062D\u0633\u0627\u0633 \u0645\u0633\u0627\u0641\u0629: TRIG \u0639\u0644\u0649 10 \u0648ECHO \u0639\u0
-644\u0649 11@@NL@@void setup() {@@NL@@  pinMode(10, OUTPUT);@@NL@@  pinMode(11, INPUT);@@NL@@  pinMode(13, OUTPUT);@@NL@@  Serial.begin(9600);@@NL@@}@@NL@@void 
-loop() {@@NL@@  digitalWrite(10, HIGH);@@NL@@  delayMicroseconds(10);@@NL@@  digitalWrite(10, LOW);@@NL@@  long t = pulseIn(11, HIGH);@@NL@@  long cm = t / 58;@
-@NL@@  Serial.print("\u0627\u0644\u0645\u0633\u0627\u0641\u0629 \u0633\u0645: ");@@NL@@  Serial.println(cm);@@NL@@  if (cm > 0 && cm < 20) {@@NL@@    digitalWri
-te(13, HIGH);@@NL@@  } else {@@NL@@    digitalWrite(13, LOW);@@NL@@  }@@NL@@  delay(200);@@NL@@}`,parts:[nt("arduino","p1",100,250),nt("dist","p2",270,330),nt("
-resistor","p3",250,440),nt("led","p4",320,440,1)],wires:[["p1:0","p2:0"],["p1:9","p2:1"],["p1:10","p2:2"],["p1:1","p2:3"],["p1:11","p3:0"],["p3:1","p4:0"],["p4:
-1","p1:1"]]},{id:"a-temp",name:"\u0623\u0631\u062F\u0648\u064A\u0646\u0648: \u062D\u0633\u0627\u0633 \u062D\u0631\u0627\u0631\u0629",note:"",code:`// \u062D\u06
-33\u0627\u0633 \u062D\u0631\u0627\u0631\u0629 \u0639\u0644\u0649 A0 (\u0660\u066B\u0665 \u0641\u0648\u0644\u062A + \u0660\u066B\u0660\u0661 \u0641\u0648\u0644\u
-062A \u0644\u0643\u0644 \u062F\u0631\u062C\u0629)@@NL@@void setup() {@@NL@@  pinMode(13, OUTPUT);@@NL@@  Serial.begin(9600);@@NL@@}@@NL@@void loop() {@@NL@@  in
-t raw = analogRead(A0);@@NL@@  float volts = raw * 5.0 / 1023.0;@@NL@@  float c = (volts - 0.5) * 100.0;@@NL@@  Serial.print("\u0627\u0644\u062D\u0631\u0627\u06
-31\u0629: ");@@NL@@  Serial.println(c);@@NL@@  if (c > 35) {@@NL@@    digitalWrite(13, HIGH);@@NL@@  } else {@@NL@@    digitalWrite(13, LOW);@@NL@@  }@@NL@@  de
-lay(300);@@NL@@}`,parts:[nt("arduino","p1",100,250),nt("temp","p2",270,330),nt("resistor","p3",250,440),nt("led","p4",320,440,1)],wires:[["p1:0","p2:0"],["p1:2"
-,"p2:1"],["p1:1","p2:2"],["p1:11","p3:0"],["p3:1","p4:0"],["p4:1","p1:1"]]},{id:"a-pir",name:"\u0623\u0631\u062F\u0648\u064A\u0646\u0648: \u062D\u0633\u0627\u06
-33 \u062D\u0631\u0643\u0629 \u0628\u064A\u0634\u063A\u0651\u0644 \u0627\u0644\u062C\u0631\u0633",note:"",code:`// \u062D\u0633\u0627\u0633 \u0627\u0644\u062D\u0
-631\u0643\u0629 \u0639\u0644\u0649 \u0628\u0646 2\u060C \u0648\u0627\u0644\u062C\u0631\u0633 \u0639\u0644\u0649 \u0628\u0646 13@@NL@@void setup() {@@NL@@  pinMo
-de(2, INPUT);@@NL@@  pinMode(13, OUTPUT);@@NL@@}@@NL@@void loop() {@@NL@@  if (digitalRead(2) == HIGH) {@@NL@@    digitalWrite(13, HIGH);@@NL@@  } else {@@NL@@ 
-   digitalWrite(13, LOW);@@NL@@  }@@NL@@  delay(50);@@NL@@}`,parts:[nt("arduino","p1",100,250),nt("pir","p2",270,330),nt("buzzer","p3",270,440)],wires:[["p1:0",
-"p2:0"],["p1:4","p2:1"],["p1:1","p2:2"],["p1:11","p3:0"],["p3:1","p1:1"]]},{id:"a-ir",name:"\u0623\u0631\u062F\u0648\u064A\u0646\u0648: \u062D\u0633\u0627\u0633
- \u0639\u0627\u0626\u0642",note:"",code:`// \u062D\u0633\u0627\u0633 \u0627\u0644\u0639\u0627\u0626\u0642 \u0628\u064A\u062F\u0651\u064A LOW \u0644\u0645\u0627 
-\u064A\u0634\u0648\u0641 \u062D\u0627\u062C\u0629 \u0642\u062F\u0627\u0645\u0647@@NL@@void setup() {@@NL@@  pinMode(3, INPUT);@@NL@@  pinMode(13, OUTPUT);@@NL@@
-}@@NL@@void loop() {@@NL@@  if (digitalRead(3) == LOW) {@@NL@@    digitalWrite(13, HIGH);@@NL@@  } else {@@NL@@    digitalWrite(13, LOW);@@NL@@  }@@NL@@  delay(
-50);@@NL@@}`,parts:[nt("arduino","p1",100,250),nt("ir","p2",270,330),nt("resistor","p3",250,440),nt("led","p4",320,440,1)],wires:[["p1:0","p2:0"],["p1:5","p2:1"
-],["p1:1","p2:2"],["p1:11","p3:0"],["p3:1","p4:0"],["p4:1","p1:1"]]},{id:"a-btn",name:"\u0623\u0631\u062F\u0648\u064A\u0646\u0648: \u0632\u0631\u0627\u0631 \u06
-28\u064A\u0634\u063A\u0651\u0644 LED",note:"",code:`// \u0627\u0644\u0632\u0631\u0627\u0631 \u0628\u064A\u0646 \u0628\u0646 2 \u0648\u0627\u0644\u0623\u0631\u06
-36\u064A\u060C INPUT_PULLUP \u0628\u064A\u0631\u0641\u0639 \u0627\u0644\u0628\u0646 \u0644\u0640 5 \u0641\u0648\u0644\u062A \u0644\u0648\u062D\u062F\u0647@@NL@@
-void setup() {@@NL@@  pinMode(2, INPUT_PULLUP);@@NL@@  pinMode(13, OUTPUT);@@NL@@}@@NL@@void loop() {@@NL@@  if (digitalRead(2) == LOW) {@@NL@@    digitalWrite(
-13, HIGH);@@NL@@  } else {@@NL@@    digitalWrite(13, LOW);@@NL@@  }@@NL@@  delay(20);@@NL@@}`,parts:[nt("arduino","p1",100,250),nt("switch","p2",260,250),nt("re
-sistor","p3",230,440),nt("led","p4",310,440,1)],wires:[["p1:4","p2:0"],["p2:1","p1:1"],["p1:11","p3:0"],["p3:1","p4:0"],["p4:1","p1:1"]]}],Ne=(t,l)=>t.parts.fil
-ter(e=>e.type===l&&!t.dead[e.id]),bv=(t,l)=>Ne(t,"switch").some(e=>Math.abs(t.res[e.id].i)>1e-4&&Math.abs(t.res[e.id].i-t.res[l].i)<1e-4),Is=t=>Ne(t,"led").find
-(l=>Math.abs(t.res[l.id].i)>.002),pv=[{id:"m1",name:"\u0645\u0647\u0645\u0629 \u0661: \u0646\u0648\u0651\u0631 LED \u0628\u0623\u0645\u0627\u0646",goal:"\u0648\
-u0635\u0651\u0644 \u0628\u0637\u0627\u0631\u064A\u0629 \u0648\u0645\u0642\u0627\u0648\u0645\u0629 \u0648LED \u0628\u062D\u064A\u062B \u062A\u0646\u0648\u0631 \u
-0645\u0646 \u063A\u064A\u0631 \u0645\u0627 \u062A\u062D\u062A\u0631\u0642.",crit:["LED \u0645\u0646\u0648\u0651\u0631\u0629","\u062A\u064A\u0627\u0631 \u0622\u0
-645\u0646 (\u0665 \u0644\u0640 \u0662\u0665 \u0645\u0644\u0644\u064A \u0623\u0645\u0628\u064A\u0631) \u0648\u0645\u0646 \u063A\u064A\u0631 \u0623\u064A \u0642\u
-0637\u0639\u0629 \u062A\u062D\u062A\u0631\u0642","\u0648\u0627\u0644\u0645\u0641\u062A\u0627\u062D \u0645\u062A\u062D\u0643\u0645 \u0641\u064A\u0647\u0627"],che
-ck:t=>{let l=Ne(t,"led")[0],e=l?Math.abs(t.res[l.id].i)*1e3:0,a=e>=2,n=a&&e>=5&&e<=25&&t.burned===0;return[a,n,n&&bv(t,l.id)]}},{id:"m2",name:"\u0645\u0647\u064
-5\u0629 \u0662: \u0644\u0641\u0651 \u0627\u0644\u0645\u062D\u0631\u0643",goal:"\u062E\u0644\u0651\u064A \u0627\u0644\u0645\u062D\u0631\u0643 \u064A\u0644\u0641 
-\u0639\u0644\u0649 \u0641\u0648\u0644\u062A \u0645\u0646\u0627\u0633\u0628.",crit:["\u0627\u0644\u0645\u062D\u0631\u0643 \u0648\u0627\u062E\u062F \u0663 \u0641\
-u0648\u0644\u062A \u0623\u0648 \u0623\u0643\u062A\u0631","\u0645\u0646 \u0664\u066B\u0665 \u0644\u0640 \u0667\u066B\u0665 \u0641\u0648\u0644\u062A \u0648\u0645\
-u0646 \u063A\u064A\u0631 \u062D\u0631\u0642","\u0648\u0645\u0639\u0627\u0647 LED \u0645\u0646\u0648\u0651\u0631\u0629 \u0628\u0623\u0645\u0627\u0646"],check:t=>
-{let l=Ne(t,"motor")[0],e=l?Math.abs(t.res[l.id].vd):0,a=e>=3,n=a&&e>=4.5&&e<=7.5&&t.burned===0,i=Ne(t,"led")[0],u=i?Math.abs(t.res[i.id].i)*1e3:0;return[a,n,n&
-&u>=5&&u<=25]}},{id:"m3",name:"\u0645\u0647\u0645\u0629 \u0663: \u062C\u0631\u0633 \u0625\u0646\u0630\u0627\u0631",goal:"\u062E\u0644\u0651\u064A \u0627\u0644\u
-062C\u0631\u0633 \u064A\u0631\u0646\u0651.",crit:["\u0627\u0644\u062C\u0631\u0633 \u0628\u064A\u0631\u0646\u0651 (\u0662 \u0641\u0648\u0644\u062A \u0623\u0648 \
-u0623\u0643\u062A\u0631)","\u0645\u0646 \u0663\u066B\u0665 \u0644\u0640 \u0666 \u0641\u0648\u0644\u062A \u0648\u0645\u0646 \u063A\u064A\u0631 \u062D\u0631\u0642
-","\u0648\u0627\u0644\u0645\u0641\u062A\u0627\u062D \u0628\u064A\u0634\u063A\u0651\u0644\u0647"],check:t=>{let l=Ne(t,"buzzer")[0],e=l?Math.abs(t.res[l.id].vd):
-0,a=e>=2,n=a&&e>=3.5&&e<=6&&t.burned===0;return[a,n,n&&bv(t,l.id)]}},{id:"m4",name:"\u0645\u0647\u0645\u0629 \u0664: \u0644\u0645\u0628\u062A\u064A\u0646",goal:
-"\u0646\u0648\u0651\u0631 \u0644\u0645\u0628\u062A\u064A\u0646 \u0663 \u0641\u0648\u0644\u062A \u0628\u0627\u0644\u0628\u0637\u0627\u0631\u064A\u0629 (\u0645\u0
-645\u0643\u0646 \u062A\u063A\u064A\u0651\u0631 \u0641\u0648\u0644\u062A \u0627\u0644\u0628\u0637\u0627\u0631\u064A\u0629).",crit:["\u0644\u0645\u0628\u062A\u064
-A\u0646 \u0645\u0646\u0648\u0651\u0631\u064A\u0646","\u0645\u0646 \u063A\u064A\u0631 \u062D\u0631\u0642","\u0643\u0644 \u0644\u0645\u0628\u0629 \u0648\u0627\u06
-2E\u062F\u0629 \u0645\u0646 \u0668\u0660\u066A \u0644\u0640 \u0661\u0662\u0660\u066A \u0645\u0646 \u0641\u0648\u0644\u062A\u0647\u0627 \u0627\u0644\u0645\u0642\
-u0631\u0631"],check:t=>{let l=Ne(t,"bulb"),e=l.length>=2&&l.filter(n=>Math.abs(t.res[n.id].vd)>1).length>=2,a=e&&t.burned===0;return[e,a,a&&l.every(n=>{let i=Ma
-th.abs(t.res[n.id].vd)/(n.v??ri.v);return i>=.8&&i<=1.2})]}},{id:"m5",name:"\u0645\u0647\u0645\u0629 \u0665: \u0648\u0645\u064A\u0636 LED \u0628\u0627\u0644\u06
-23\u0631\u062F\u0648\u064A\u0646\u0648",goal:"\u0631\u0643\u0651\u0628 \u0623\u0631\u062F\u0648\u064A\u0646\u0648 \u0648LED \u0648\u0645\u0642\u0627\u0648\u0645
-\u0629 \u0648\u0627\u0643\u062A\u0628 \u0643\u0648\u062F \u064A\u062E\u0644\u0651\u064A \u0627\u0644\u0640 LED \u062A\u0646\u0648\u0651\u0631 \u0648\u062A\u0637
-\u0641\u064A.",crit:["LED \u0645\u0646\u0648\u0651\u0631\u0629 \u0645\u0646 \u0628\u0646 \u0641\u064A \u0627\u0644\u0623\u0631\u062F\u0648\u064A\u0646\u0648","\
-u062A\u064A\u0627\u0631 \u0622\u0645\u0646 (\u0665 \u0644\u0640 \u0662\u0665 \u0645\u0644\u0644\u064A \u0623\u0645\u0628\u064A\u0631) \u0648\u0645\u0646 \u063A\
-u064A\u0631 \u062D\u0631\u0642","\u0627\u0644\u0643\u0648\u062F \u0628\u064A\u062E\u0644\u0651\u064A\u0647\u0627 \u062A\u0646\u0648\u0651\u0631 \u0648\u062A\u06
-37\u0641\u064A \u0663 \u0645\u0631\u0627\u062A"],check:t=>{let l=Is(t),e=Ne(t,"arduino")[0],a=l?Math.abs(t.res[l.id].i)*1e3:0,n=!!l&&!!e,i=n&&a>=5&&a<=25&&t.bur
-ned===0;return[n,i,i&&t.ex.blinks>=3]}},{id:"m6",name:"\u0645\u0647\u0645\u0629 \u0666: \u062D\u0631\u0651\u0643 \u0627\u0644\u0633\u064A\u0631\u0641\u0648",goa
-l:"\u0634\u063A\u0651\u0644 \u0633\u064A\u0631\u0641\u0648 \u0645\u0646 \u0627\u0644\u0623\u0631\u062F\u0648\u064A\u0646\u0648 \u0648\u0627\u0643\u062A\u0628 \u
-0643\u0648\u062F \u064A\u062D\u0631\u0651\u0643\u0647.",crit:["\u0627\u0644\u0633\u064A\u0631\u0641\u0648 \u0648\u0627\u062E\u062F \u0643\u0647\u0631\u0628\u062
-7 (\u0663\u066B\u0665 \u0641\u0648\u0644\u062A \u0623\u0648 \u0623\u0643\u062A\u0631)","\u0627\u0644\u0633\u064A\u0631\u0641\u0648 \u0645\u062A\u0648\u0635\u065
-1\u0644 \u0639\u0644\u0649 \u0628\u0646 \u0625\u0634\u0627\u0631\u0629 \u0648\u0632\u0627\u0648\u064A\u062A\u0647 \u0628\u062A\u062A\u063A\u064A\u0651\u0631","\
-u0648\u0635\u0644 \u0644\u0640 \u0661\u0665\u0660 \u062F\u0631\u062C\u0629 \u0623\u0648 \u0623\u0643\u062A\u0631 \u0645\u0646 \u063A\u064A\u0631 \u062D\u0631\u0
-642"],check:t=>{let l=Ne(t,"servo")[0],e=!!l&&!!t.res[l.id].on,a=e&&t.ex.maxAngle>0&&t.burned===0;return[e,a,a&&t.ex.maxAngle>=150]}},{id:"m7",name:"\u0645\u064
-7\u0645\u0629 \u0667: \u062D\u0633\u0627\u0633 \u0627\u0644\u0645\u0633\u0627\u0641\u0629",goal:"\u0648\u0635\u0651\u0644 \u062D\u0633\u0627\u0633 \u0627\u0644\
-u0645\u0633\u0627\u0641\u0629 \u0628\u0627\u0644\u0623\u0631\u062F\u0648\u064A\u0646\u0648\u060C \u0648\u0627\u0642\u0631\u0623 \u0627\u0644\u0645\u0633\u0627\u
-0641\u0629 \u0628\u0627\u0644\u0643\u0648\u062F\u060C \u0648\u0646\u0648\u0651\u0631 LED \u0644\u0645\u0627 \u062D\u0627\u062C\u0629 \u062A\u0642\u0631\u0628.",
-crit:["\u0627\u0644\u062D\u0633\u0627\u0633 \u0648\u0627\u062E\u062F \u0643\u0647\u0631\u0628\u0627 (\u0664\u066B\u0665 \u0641\u0648\u0644\u062A \u0623\u0648 \u
-0623\u0643\u062A\u0631)","TRIG \u0648ECHO \u0645\u062A\u0648\u0635\u0651\u0644\u064A\u0646 \u0648\u0627\u0644\u0643\u0648\u062F \u0642\u0631\u0623 \u0627\u0644\
-u0645\u0633\u0627\u0641\u0629","LED \u0628\u062A\u0646\u0648\u0631 \u0644\u0645\u0627 \u0627\u0644\u0645\u0633\u0627\u0641\u0629 \u0623\u0642\u0644 \u0645\u0646
- \u0662\u0660 \u0633\u0645\u060C \u0645\u0646 \u063A\u064A\u0631 \u062D\u0631\u0642"],check:t=>{let l=Ne(t,"dist")[0],e=!!l&&!!t.res[l.id].on,a=e&&t.ex.pulseOk,
-n=Is(t);return[e,a,a&&!!n&&(l.s??100)<20&&t.burned===0]}}],Do=520;function _o(t,l){let e=new Set([l]),a=!0;for(;a;){a=!1;for(let[n,i]of t)e.has(n)!==e.has(i)&&(
-e.add(n),e.add(i),a=!0)}return e}function Ou(t){let l={},e=i=>{for(l[i]===void 0&&(l[i]=i);l[i]!==i;)i=l[i];return i};t.wires.forEach(([i,u])=>{l[e(i)]=e(u)});l
-et a={};Object.keys(l).forEach(i=>{i[0]!=="j"&&(a[e(i)]||=[]).push(i)});let n=[];return Object.values(a).forEach(i=>{for(let u=1;u<i.length;u++)n.push([i[0],i[u
-]])}),n}function Sv(){let[t,l,e]=vu("circuit.v1",Co),[a,n,i]=vu("stars.v1",{}),[u,c]=(0,ut.useState)(Ro),[o,r]=(0,ut.useState)(Co),h=(0,ut.useRef)(!1);(0,ut.use
-Effect)(()=>{e.ready&&!h.current&&(h.current=!0,r(t&&t.parts?t:Co))},[e.ready]),(0,ut.useEffect)(()=>{h.current&&l(o)},[o]);let[p,s]=(0,ut.useState)("move"),[b,
-x]=(0,ut.useState)(null),[T,R]=(0,ut.useState)(null),[d,f]=(0,ut.useState)(null),[y,S]=(0,ut.useState)(!1),[A,G]=(0,ut.useState)(""),[H,U]=(0,ut.useState)(null)
-,[Y,w]=(0,ut.useState)(null),[C,B]=(0,ut.useState)({}),[V,q]=(0,ut.useState)({}),[F,J]=(0,ut.useState)(0),[pt,$t]=(0,ut.useState)(null),[Me,j]=(0,ut.useState)([
-]),[,ot]=(0,ut.useReducer)(v=>v+1,0),zt=(0,ut.useRef)(null),wt=(0,ut.useRef)(null),Ql=(0,ut.useRef)(null);Ql.current||(Ql.current=new gu);let ct=Ql.current,Xl=(
-0,ut.useRef)(0);ct.notify=()=>{Xl.current||(Xl.current=requestAnimationFrame(()=>{Xl.current=0,ot()}))},(0,ut.useEffect)(()=>()=>{ct.stop()},[]);let ml=(0,ut.us
-eRef)({blinks:0,maxAngle:0,pulseOk:!1,trigOk:!1}),_a=(0,ut.useRef)({}),ze=(0,ut.useRef)(!1),jt=Jh(o.parts,Ou(o),C,{mode:ct.mode,out:ct.out}),Cu=(0,ut.useRef)(jt
-);Cu.current=jt;let Du=(0,ut.useRef)(o);Du.current=o;let si=(0,ut.useRef)(C);si.current=C;let l0=o.parts.find(v=>v.type==="arduino"&&!C[v.id]);ct.env={dread:v=>
-{let N=Du.current.parts.find(L=>L.type==="arduino"&&!si.current[L.id]),_=Mo(v);if(!N||_<0)return 0;let D=Cu.current.nets;return(D[N.id+":"+_]??0)-(D[N.id+":1"]?
-?0)>2.5?1:0},aread:v=>{let N=Du.current.parts.find(k=>k.type==="arduino"&&!si.current[k.id]),_=Mo(v);if(!N||_<0)return 0;let D=Cu.current.nets,L=(D[N.id+":"+_]?
-?0)-(D[N.id+":1"]??0);return Math.max(0,Math.min(1023,Math.round(L/5*1023)))},pulse:v=>{let N=Du.current,_=N.parts.find(k=>k.type==="arduino"&&!si.current[k.id]
-),D=Mo(v);if(!_||D<0)return 0;let L=_o(Ou(N),_.id+":"+D);for(let k of N.parts){if(k.type!=="dist"||si.current[k.id]||!Cu.current.res[k.id]?.on||!L.has(k.id+":2"
-))continue;let I=_o(Ou(N),k.id+":1");if(Da.some((Gt,ie)=>Gt.pin!==void 0&&ct.mode[Gt.pin]==="OUTPUT"&&I.has(_.id+":"+ie)))return ml.current.pulseOk=!0,Math.roun
-d(Math.max(2,Math.min(400,k.s??100))*58)}return 0}};let _u=o.parts.filter(v=>!C[v.id]&&zo(v,jt.res[v.id])!=="ok"),Ov=_u.map(v=>v.id+zo(v,jt.res[v.id])).join(","
-);(0,ut.useEffect)(()=>{if(!_u.length)return;let v=setTimeout(()=>{let N={},_={},D=[];_u.forEach(L=>{let k=zo(L,jt.res[L.id]);N[L.id]=k,k==="boom"&&(_[L.id]=!0)
-,D.push(`${Ee[L.type]}: ${Wh(L,jt.res[L.id],k)}`),L.type==="arduino"&&ct.stop()}),B(L=>({...L,...N})),J(L=>L+_u.length),j(L=>[...D,...L].slice(0,4)),Object.keys
-(_).length&&(q(L=>({...L,..._})),zu(),setTimeout(()=>q(L=>{let k={...L};return Object.keys(_).forEach(I=>delete k[I]),k}),3e3))},450);return()=>clearTimeout(v)}
-,[Ov]);let Ru={};o.parts.forEach(v=>{if(v.type!=="servo"||C[v.id])return;let N=l0;if(!N)return;let _=_o(Ou(o),v.id+":2"),D=Da.findIndex((L,k)=>L.pin!==void 0&&_
-.has(N.id+":"+k));Ru[v.id]=D>=0?ct.servos[Da[D].pin]??0:0,jt.res[v.id]?.on&&Ru[v.id]>ml.current.maxAngle&&(ml.current.maxAngle=Ru[v.id])});let e0={parts:o.parts
-,res:jt.res,burned:F,dead:C,ex:ml.current},wo=!!Is(e0);wo!==ze.current&&(wo||ml.current.blinks++,ze.current=wo);let ne=pv.find(v=>v.id===pt),Cv=ne?ne.check(e0):
-[!1,!1,!1],on=[!1,!1,!1];if(ne){let v=_a.current[ne.id]||=[!1,!1,!1];Cv.forEach((N,_)=>{N&&(v[_]=!0)}),on=[...v]}let Ho=on[0]?on[1]?on[2]?3:2:1:0;(0,ut.useEffec
-t)(()=>{ne&&Ho>(a[ne.id]||0)&&i.ready&&n({...a,[ne.id]:Ho})},[Ho,pt]);let a0=()=>{ml.current={blinks:0,maxAngle:0,pulseOk:!1,trigOk:!1},_a.current={},ze.current
-=!1},rn=v=>{let N=zt.current,_=N.getScreenCTM().inverse(),D=N.createSVGPoint();D.x=v.clientX,D.y=v.clientY;let L=D.matrixTransform(_);return{x:L.x,y:L.y}},n0=v=
->r(N=>{let _="p"+N.n,D=N.parts.length,L=v==="arduino";return{...N,n:N.n+1,parts:[...N.parts,nt(v,_,L?100:140+D%3*60,L?250:80+Math.floor(D/3)*60+D%3*8,0)]}}),i0=
-v=>{r(N=>({...N,parts:N.parts.filter(_=>_.id!==v),wires:N.wires.filter(_=>!_[0].startsWith(v+":")&&!_[1].startsWith(v+":"))})),B(N=>{let _={...N};return delete 
-_[v],_}),b===v&&x(null)},Zl=(v,N)=>r(_=>({..._,parts:_.parts.map(D=>D.id===v?{...D,...N}:D)})),u0=()=>{ct.stop(),B({}),q({}),J(0),x(null),R(null),j([]),a0()},Dv
-=v=>{u0(),r({parts:v.parts.map(N=>({...N})),wires:v.wires.map(N=>[...N]),n:20}),s("move"),v.code&&(c(v.code),setTimeout(()=>{ct.run(v.code)},350))},c0=()=>{u0()
-,r({...Co,n:1})},o0=v=>{if(p!=="wire")return;if(!T){R(v);return}if(T===v||T.split(":")[0]===v.split(":")[0]){R(null);return}let N=o.wires.findIndex(_=>_[0]===T&
-&_[1]===v||_[0]===v&&_[1]===T);r(_=>({..._,wires:N>=0?_.wires.filter((D,L)=>L!==N):[..._.wires,[T,v]]})),R(null)},_v=(v,N)=>{if(p==="delete"){i0(N.id);return}if
-(p!=="move")return;try{v.currentTarget.setPointerCapture?.(v.pointerId)}catch{}let _=rn(v);wt.current={id:N.id,sx:_.x,sy:_.y,px:N.x,py:N.y,moved:!1}},di=o.joint
-s||{},Uu=v=>{let[N,_]=v.split(":");if(N[0]==="j")return di[N]||null;let D=o.parts.find(L=>L.id===N);return D?Ze(D,Number(_)):null},Ip=v=>{let N="j"+o.n;return r
-(_=>({..._,n:_.n+1,joints:{..._.joints||{},[N]:{x:Math.round(v.x),y:Math.round(v.y)}}})),N+":0"},Rv=(v,N)=>{let _=rn(v);if(p==="delete"){r(D=>({...D,wires:D.wir
-es.filter((L,k)=>k!==N)})),f(null);return}if(p==="wire"){let D=o.wires[N],L="j"+o.n,k=L+":0";r(I=>{let ft=I.wires.filter((Gt,ie)=>ie!==N);return ft.push([D[0],k
-],[k,D[1]]),T&&ft.push([T,k]),{...I,n:I.n+1,wires:ft,joints:{...I.joints||{},[L]:{x:Math.round(_.x),y:Math.round(_.y)}}}}),R(T?null:k);return}f(N),x(null),U({x:
-Math.round(_.x),y:Math.round(_.y)})},Uv=()=>{if(d===null||!H)return;let v=d,N=o.wires[v];if(!N)return;let _="j"+o.n,D="j"+(o.n+1);r(L=>({...L,n:L.n+2,wires:[...
-L.wires.filter((k,I)=>I!==v),[N[0],_+":0"],[D+":0",N[1]]],joints:{...L.joints||{},[_]:{x:H.x-10,y:H.y-8},[D]:{x:H.x+10,y:H.y+8}}})),f(null),U(null)},wv=(v,N,_)=
->{let D=null,L=18;return Object.entries(di).forEach(([k,I])=>{let ft=Math.hypot(I.x-v,I.y-N);ft<L&&(L=ft,D=k+":0")}),o.parts.forEach(k=>{k.id!==_&&ee[k.type].fo
-rEach((I,ft)=>{let Gt=Ze(k,ft),ie=Math.hypot(Gt.x-v,Gt.y-N);ie<L&&(L=ie,D=k.id+":"+ft)})}),D},Hv=v=>{if(Y){let k=rn(v);w({...Y,x:k.x,y:k.y});return}let N=wt.cur
-rent;if(!N)return;let _=rn(v),D=_.x-N.sx,L=_.y-N.sy;if(!(!N.moved&&Math.hypot(D,L)<4)){if(N.moved=!0,N.id[0]==="j"){let k=N.id;r(I=>({...I,joints:{...I.joints||
-{},[k]:{x:Math.round(N.px+D),y:Math.round(N.py+L)}}}));return}Zl(N.id,{x:Math.max(30,Math.min(330,Math.round((N.px+D)/4)*4)),y:Math.max(35,Math.min(Do-35,Math.r
-ound((N.py+L)/4)*4))})}},r0=()=>{if(Y){let N=o.wires[Y.i];if(N){let _=N[Y.end===0?1:0],D=wv(Y.x,Y.y,_.split(":")[0]);if(D)D!==_&&r(L=>({...L,wires:L.wires.map((
-k,I)=>I===Y.i?Y.end===0?[D,k[1]]:[k[0],D]:k).filter((k,I,ft)=>k[0]!==k[1]&&ft.findIndex(Gt=>Gt[0]===k[0]&&Gt[1]===k[1]||Gt[0]===k[1]&&Gt[1]===k[0])===I)}));else
-{let L="j"+o.n;r(k=>({...k,n:k.n+1,joints:{...k.joints||{},[L]:{x:Math.round(Y.x),y:Math.round(Y.y)}},wires:k.wires.map((I,ft)=>ft===Y.i?Y.end===0?[L+":0",I[1]]
-:[I[0],L+":0"]:I)}))}}w(null);return}let v=wt.current;if(wt.current=null,!!v&&!(!v.moved&&v.id[0]==="j")&&!v.moved){x(v.id);let N=o.parts.find(_=>_.id===v.id);N
-.type==="switch"&&Zl(N.id,{closed:!N.closed})}},Lv=v=>{if(v[0][0]==="j"||v[1][0]==="j"){let ft=Uu(v[0]),Gt=Uu(v[1]);if(!ft||!Gt)return null;let ie=Kl=>[..._o(Ou
-(o),Kl)].find(Jl=>Jl[0]!=="j")??Kl;return{d:`M${ft.x},${ft.y} L${Gt.x},${Gt.y}`,cur:Math.abs(jt.nets[ie(v[0])]??0)>.05}}let N=v.map(ft=>{let[Gt,ie]=ft.split(":"
-),Kl=Number(ie),Jl=o.parts.find(Hu=>Hu.id===Gt);if(!Jl)return null;let Wl=Ze(Jl,Kl),kv=ee[Jl.type].length>2,wu={x:Wl.x,y:Wl.y},f0=!1;if(kv){let Hu=Wl.x-Jl.x,s0=
-Wl.y-Jl.y;Jl.type==="arduino"?wu={x:Wl.x+(Kl<4?-1:1)*(12+(Kl<4?6*Kl:4*(Kl-4))),y:Wl.y}:Math.abs(s0)>=Math.abs(Hu)?(f0=!0,wu={x:Wl.x,y:Wl.y+Math.sign(s0||1)*(14+
-7*Kl)}):wu={x:Wl.x+Math.sign(Hu||1)*(14+7*Kl),y:Wl.y}}return{pos:Wl,o:wu,vert:f0,ard:Jl.type==="arduino",cx:Jl.x,cy:Jl.y,k:Kl}}),[_,D]=N;if(!_||!D)return null;D
-.ard&&!_.ard&&([_,D]=[D,_]);let L=_.vert&&D.vert?{x:D.o.x,y:_.o.y}:{x:_.o.x,y:D.o.y},k=[_.pos,_.o,L,D.o,D.pos];if(_.ard&&_.k<4&&D.pos.x>_.cx){let ft=Math.max(D.
-o.y,_.cy+100+6*_.k);k=[_.pos,_.o,{x:_.o.x,y:ft},{x:D.o.x,y:ft},D.o,D.pos]}return{d:k.map((ft,Gt)=>(Gt?"L":"M")+ft.x+","+ft.y).join(" "),cur:Math.abs(jt.nets[v[0
-]]??0)>.05}},Bv=(()=>{let v=[],N=o.parts;if(!N.length)return['\u0627\u0644\u0637\u0627\u0648\u0644\u0629 \u0641\u0627\u0636\u064A\u0629. \u062F\u0648\u0633 \u06
-39\u0644\u0649 "\uFF0B \u0636\u064A\u0641 \u0642\u0637\u0639\u0629" \u0648\u0627\u0628\u062F\u0623 \u0628\u0628\u0637\u0627\u0631\u064A\u0629 \u0648\u0645\u0642
-\u0627\u0648\u0645\u0629 \u0648 LED\u060C \u0623\u0648 \u062C\u0631\u0651\u0628 \u0645\u062B\u0627\u0644 \u062C\u0627\u0647\u0632.'];N.some(D=>D.type==="battery
-"||D.type==="arduino")||v.push("\u0645\u0641\u064A\u0634 \u0645\u0635\u062F\u0631 \u0643\u0647\u0631\u0628\u0627. \u0636\u064A\u0641 \u0628\u0637\u0627\u0631\u0
-64A\u0629 (\u0623\u0648 \u0623\u0631\u062F\u0648\u064A\u0646\u0648) \u0648\u0625\u0644\u0627 \u0645\u0641\u064A\u0634 \u062D\u0627\u062C\u0629 \u0647\u062A\u063
-4\u062A\u063A\u0644.");let _=new Set;if(o.wires.forEach(D=>{_.add(D[0]),_.add(D[1])}),N.forEach(D=>{if(D.type==="arduino")return;let L=ee[D.type].length,k=ee[D.
-type].map((I,ft)=>_.has(D.id+":"+ft));k.some(Boolean)?k.some(I=>!I)&&L===2&&v.push("\u0637\u0631\u0641 \u0645\u0646 "+Ee[D.type]+" \u0633\u0627\u064A\u0628 \u06
-45\u0646 \u063A\u064A\u0631 \u0633\u0644\u0643\u060C \u0641\u0627\u0644\u062F\u0627\u064A\u0631\u0629 \u0645\u0641\u062A\u0648\u062D\u0629 \u0648\u0645\u0641\u0
-64A\u0634 \u062A\u064A\u0627\u0631 \u0647\u064A\u0639\u062F\u0651\u064A."):v.push(Ee[D.type]+' \u0645\u0634 \u0645\u0648\u0635\u0651\u0644\u0629 \u0628\u0623\u0
-64A \u062D\u0627\u062C\u0629. \u0648\u0635\u0651\u0644\u0647\u0627 \u0628\u0633\u0644\u0643 \u0645\u0646 \u0648\u0636\u0639 "\u0648\u0635\u0651\u0644 \u0623\u06
-33\u0644\u0627\u0643".')}),Object.keys(di).length){let D=Object.keys(di).filter(L=>o.wires.filter(k=>k[0]===L+":0"||k[1]===L+":0").length===1);D.length&&v.push(
-"\u0641\u064A\u0647 "+D.length+" \u0637\u0631\u0641 \u0633\u0644\u0643 \u0633\u0627\u064A\u0628 (\u0627\u0644\u0646\u0642\u0637 \u0627\u0644\u062E\u0636\u0631\u
-0627). \u0648\u0635\u0651\u0644\u0647 \u0628\u062D\u0627\u062C\u0629 \u0644\u0648 \u0639\u0627\u064A\u0632 \u0627\u0644\u062F\u0627\u064A\u0631\u0629 \u062A\u06
-43\u0645\u0644.")}return N.forEach(D=>{let L=jt.res[D.id];if(!L)return;if(C[D.id]){v.push(Ee[D.type]+" \u0628\u0627\u0638\u062A. \u0627\u0645\u0633\u062D\u0647\
-u0627 \u0648\u0631\u0643\u0651\u0628 \u0648\u0627\u062D\u062F\u0629 \u062C\u062F\u064A\u062F\u0629\u060C \u0628\u0639\u062F \u0645\u0627 \u062A\u0635\u0644\u065
-1\u062D \u0627\u0644\u0633\u0628\u0628.");return}let I=Math.abs(L.i)*1e3;if(D.type==="switch"&&!D.closed&&v.push("\u0627\u0644\u0645\u0641\u062A\u0627\u062D \u0
-645\u0641\u062A\u0648\u062D. \u062F\u0648\u0633 \u0639\u0644\u064A\u0647 \u0639\u0634\u0627\u0646 \u064A\u0642\u0641\u0644 \u0648\u0627\u0644\u062A\u064A\u0627\
-u0631 \u064A\u0639\u062F\u0651\u064A."),D.type==="led"&&(I>25?v.push("\u0627\u0644\u0640 LED \u0628\u064A\u0627\u062E\u062F "+Math.round(I)+" \u0645\u0644\u0644
-\u064A \u0623\u0645\u0628\u064A\u0631 \u0648\u062F\u0647 \u0643\u062A\u064A\u0631. \u062D\u0637 \u0645\u0642\u0627\u0648\u0645\u0629 220 \u0623\u0648 330 \u0623
-\u0648\u0645 \u0639\u0644\u0649 \u0627\u0644\u062A\u0648\u0627\u0644\u064A \u0645\u0639\u0627\u0647."):I>3?v.push("\u0627\u0644\u0640 LED \u0634\u063A\u0651\u06
-27\u0644\u0629 \u0648\u0628\u062A\u0627\u062E\u062F "+Math.round(I)+" \u0645\u0644\u0644\u064A \u0623\u0645\u0628\u064A\u0631. \u062F\u0647 \u062A\u0645\u0627\u
-0645 \u0648\u0622\u0645\u0646."):_.has(D.id+":0")&&_.has(D.id+":1")&&v.push("\u0627\u0644\u0640 LED \u0645\u0634 \u0645\u0646\u0648\u0651\u0631\u0629. \u0634\u0
-648\u0641: \u0627\u0644\u0628\u0637\u0627\u0631\u064A\u0629 \u0645\u0648\u0635\u0651\u0644\u0629\u061F \u0627\u0644\u0645\u0641\u062A\u0627\u062D \u0645\u0642\u
-0641\u0648\u0644\u061F \u0648\u0643\u0645\u0627\u0646 \u0627\u062A\u062C\u0627\u0647 \u0627\u0644\u0640 LED (\u0627\u0644\u0637\u0631\u0641 A \u0644\u0627\u0632
-\u0645 \u064A\u0648\u0635\u0644 \u0644\u0644\u0645\u0648\u062C\u0628).")),D.type==="bulb"&&Math.abs(L.vd)>.2){let ft=D.v??3;Math.abs(L.vd)<ft*.6&&v.push("\u0627
-\u0644\u0644\u0645\u0628\u0629 \u062C\u0627\u064A\u0627\u0647\u0627 "+Math.abs(L.vd).toFixed(1)+" \u0641\u0648\u0644\u062A \u0628\u0633 \u0645\u0646 "+ft+" \u06
-41\u0648\u0644\u062A \u0627\u0644\u0645\u0642\u0631\u0631\u064A\u0646\u060C \u0641\u0647\u062A\u0628\u0642\u0649 \u0636\u0639\u064A\u0641\u0629. \u0632\u0648\u0
-651\u062F \u0641\u0648\u0644\u062A \u0627\u0644\u0628\u0637\u0627\u0631\u064A\u0629 \u0623\u0648 \u0634\u064A\u0644 \u0645\u0642\u0627\u0648\u0645\u0629.")}D.ty
-pe==="resistor"&&L.p>.2&&v.push("\u0627\u0644\u0645\u0642\u0627\u0648\u0645\u0629 \u0628\u062A\u0633\u062E\u0646 ("+L.p.toFixed(2)+" \u0648\u0627\u062A\u060C \u
-062D\u062F\u0647\u0627 \u0631\u0628\u0639 \u0648\u0627\u062A). \u0643\u0628\u0651\u0631 \u0642\u064A\u0645\u062A\u0647\u0627 \u0623\u0648 \u0642\u0644\u0644 \u0
-627\u0644\u0641\u0648\u0644\u062A."),D.type==="battery"&&Math.abs(L.i)>1&&v.push("\u0627\u0644\u0628\u0637\u0627\u0631\u064A\u0629 \u0628\u062A\u062F\u0651\u064
-A "+Math.abs(L.i).toFixed(1)+" \u0623\u0645\u0628\u064A\u0631 \u0648\u062F\u0647 \u062A\u0642\u064A\u0644. \u0634\u0648\u0641 \u0644\u0648 \u0641\u064A\u0647 \u
-0642\u0635\u0631 (\u0633\u0644\u0643 \u0628\u064A\u0646 \u0627\u0644\u0645\u0648\u062C\u0628 \u0648\u0627\u0644\u0633\u0627\u0644\u0628)."),D.type==="arduino"&&
-!ct.running&&v.push('\u0627\u0644\u0623\u0631\u062F\u0648\u064A\u0646\u0648 \u0645\u0648\u062C\u0648\u062F \u0628\u0633 \u0627\u0644\u0643\u0648\u062F \u0645\u0
-634 \u0634\u063A\u0651\u0627\u0644. \u0646\u0632\u0651\u0644 \u0644\u062A\u062D\u062A \u0648\u0627\u0636\u063A\u0637 "\u062A\u0634\u063A\u064A\u0644 \u0627\u064
-4\u0643\u0648\u062F".')}),v.length||v.push("\u0627\u0644\u062F\u0627\u064A\u0631\u0629 \u0633\u0644\u064A\u0645\u0629 \u0648\u0645\u0641\u064A\u0634 \u0645\u063
-4\u0643\u0644\u0629 \u0638\u0627\u0647\u0631\u0629. \u062C\u0631\u0651\u0628 \u062A\u063A\u064A\u0651\u0631 \u0642\u064A\u0645\u0629 (\u0641\u0648\u0644\u062A \
-u0623\u0648 \u0645\u0642\u0627\u0648\u0645\u0629) \u0648\u0634\u0648\u0641 \u0627\u0644\u062A\u064A\u0627\u0631 \u0628\u064A\u062A\u063A\u064A\u0651\u0631 \u062
-5\u0632\u0627\u064A."),v.slice(0,6)})(),W=o.parts.find(v=>v.id===b),Ae=W?jt.res[W.id]:null,Gv=ct.lines.slice(-14).join(`@@NL@@`)+(ct.partial?(ct.lines.length?`@
-@NL@@`:"")+ct.partial:""),qv=o.parts.some(v=>v.type==="arduino");return(0,M.jsxs)("div",{className:"lab-panel",children:[(0,M.jsx)("button",{type:"button",class
-Name:"lab-menu-btn","aria-expanded":y,onClick:()=>S(v=>!v),children:y?"\u2715 \u0627\u0642\u0641\u0644 \u0627\u0644\u0642\u0627\u064A\u0645\u0629":"\uFF0B \u063
-6\u064A\u0641 \u0642\u0637\u0639\u0629"}),y&&(0,M.jsxs)("div",{className:"lab-menu",children:[(0,M.jsx)("input",{className:"file-input",type:"search",placeholde
-r:"\u062F\u0648\u0651\u0631 \u0639\u0644\u0649 \u0642\u0637\u0639\u0629 (\u0645\u062B\u0644\u0627\u064B: \u0645\u0642\u0627\u0648\u0645\u0629\u060C led\u060C \u
-0645\u0648\u062A\u0648\u0631)",value:A,onChange:v=>G(v.target.value),"aria-label":"\u0628\u062D\u062B \u0639\u0646 \u0642\u0637\u0639\u0629"}),(()=>{let v=_=>!A
-.trim()||(Ee[_]+" "+Fs[_]).toLowerCase().includes(A.trim().toLowerCase());return[...hv,...vv].every(_=>!v(_))?(0,M.jsx)("p",{className:"lab-hint",children:"\u06
-45\u0641\u064A\u0634 \u0642\u0637\u0639\u0629 \u0628\u0627\u0644\u0627\u0633\u0645 \u062F\u0647 \u0644\u0633\u0647. \u0627\u0644\u0642\u0637\u0639 \u0627\u0644\
-u0645\u0648\u062C\u0648\u062F\u0629: \u0628\u0637\u0627\u0631\u064A\u0629\u060C \u0645\u0642\u0627\u0648\u0645\u0629\u060C LED\u060C \u0644\u0645\u0628\u0629\u0
-60C \u0645\u0648\u062A\u0648\u0631\u060C \u062C\u0631\u0633\u060C \u0645\u0641\u062A\u0627\u062D\u060C \u0645\u0643\u062B\u0641\u060C \u0628\u0648\u062A\u0646\u
-0634\u064A\u0648\u0645\u062A\u0631\u060C \u0623\u0631\u062F\u0648\u064A\u0646\u0648\u060C \u0633\u064A\u0631\u0641\u0648\u060C \u0648\u062D\u0633\u0627\u0633\u0
-627\u062A."}):null})(),(0,M.jsx)("div",{className:"lab-label",children:"\u0642\u0637\u0639 \u0643\u0647\u0631\u0628\u0627 (\u0627\u0636\u063A\u0637 \u0639\u0644
-\u0649 \u0627\u0644\u0643\u0627\u0631\u062A \u0639\u0634\u0627\u0646 \u062A\u0636\u064A\u0641\u0647\u0627)"}),(0,M.jsx)("div",{className:"lab-cards",children:hv
-.filter(v=>!A.trim()||(Ee[v]+" "+Fs[v]).toLowerCase().includes(A.trim().toLowerCase())).map(v=>(0,M.jsxs)("button",{type:"button",className:"lab-card",onClick:(
-)=>{n0(v),S(!1)},children:[(0,M.jsx)($s,{t:v}),(0,M.jsx)("span",{children:Ee[v]})]},v))}),(0,M.jsx)("div",{className:"lab-label",children:"\u0623\u0631\u062F\u0
-648\u064A\u0646\u0648 \u0648\u062D\u0633\u0627\u0633\u0627\u062A"}),(0,M.jsx)("div",{className:"lab-cards",children:vv.filter(v=>!A.trim()||(Ee[v]+" "+Fs[v]).to
-LowerCase().includes(A.trim().toLowerCase())).map(v=>(0,M.jsxs)("button",{type:"button",className:"lab-card",onClick:()=>{n0(v),S(!1)},children:[(0,M.jsx)($s,{t
-:v}),(0,M.jsx)("span",{children:Ee[v]})]},v))})]}),(0,M.jsxs)("div",{className:"lab-btns",children:[[["move","\u062D\u0631\u0651\u0643 / \u0627\u062E\u062A\u062
-7\u0631"],["wire","\u0648\u0635\u0651\u0644 \u0623\u0633\u0644\u0627\u0643"],["delete","\u0627\u0645\u0633\u
+=>(0,J.jsxs)("div",{className:"lab-result",children:[(0,J.jsx)("b",{children:h.n}),(0,J.jsx)("br",{}),h.what,(0,J.jsx)("br",{}),(0,J.jsxs)("span",{className:"la
+b-hint",children:["التوصيل: ",h.wire]})]},h.n))]})}var Wl=Tt(_l()),it=Tt(kt()),Ph=()=>{let[t,e]=(0,Wl.useState)(location.hash.slice(1)||"/");return(0,Wl.useEffe
+ct)(()=>{let l=()=>{e(location.hash.slice(1)||"/"),window.scrollTo(0,0)};return addEventListener("hashchange",l),()=>removeEventListener("hashchange",l)},[]),t}
+;function tg({children:t}){let e=Ph(),l=Wl.default.Children.toArray(t).flat(),a=l.find(n=>n.props.path===e)||l.find(n=>n.props.path==="/");return a?a.props.elem
+ent:null}function gi(t){return null}function $l({to:t,children:e,...l}){return(0,it.jsx)("a",{href:"#"+t,...l,children:e})}function Il({to:t,end:e,children:l}){
+let a=Ph(),n=e?a===t:a.startsWith(t);return(0,it.jsx)("a",{href:"#"+t,className:n?"is-active":"","aria-current":n?"page":void 0,children:l})}function eg({childr
+en:t,lang:e,dir:l}){return(0,it.jsx)("main",{className:"file-card",lang:e,dir:l,children:t})}function lg({title:t,fact:e,intro:l}){return(0,it.jsxs)("header",{c
+lassName:"file-header",children:[(0,it.jsx)("h1",{children:t}),e&&(0,it.jsx)("div",{className:"file-fact",children:e}),l&&(0,it.jsx)("p",{className:"file-intro"
+,children:l})]})}function Fl({label:t,heading:e,children:l}){return(0,it.jsxs)("section",{className:"file-group",children:[t&&(e?(0,it.jsx)("h2",{children:t}):(
+0,it.jsx)("div",{className:"lab-label",children:t})),l]})}function vt({children:t}){return(0,it.jsx)("p",{className:"file-p",children:t})}function Rr({title:t,t
+one:e,children:l}){return(0,it.jsxs)("aside",{className:"file-callout tone-"+e,children:[(0,it.jsx)("b",{children:t}),(0,it.jsx)("div",{children:l})]})}function
+ ag({children:t}){return(0,it.jsx)("footer",{className:"file-closing",children:t})}function Fs({children:t}){return(0,it.jsx)("div",{className:"file-rows",child
+ren:t})}function Ps({number:t,name:e,detail:l,value:a,valueKnown:n}){return(0,it.jsxs)("div",{className:"file-row",children:[t!==void 0&&(0,it.jsx)("span",{clas
+sName:"file-num",children:t}),(0,it.jsxs)("span",{className:"file-rowmain",children:[(0,it.jsx)("b",{children:e}),l&&(0,it.jsx)("small",{children:l})]}),a!==voi
+d 0&&(0,it.jsx)("span",{className:"file-val "+(n?"known":""),children:a})]})}function vi({variant:t="primary",children:e,className:l="",...a}){return(0,it.jsx)(
+"button",{type:"button",className:"file-button "+l,"data-variant":t,...a,children:e})}function Ft({label:t,options:e,value:l,onChange:a}){return(0,it.jsxs)("div
+",{className:"lab-choice",children:[(0,it.jsx)("div",{className:"lab-label",children:t}),(0,it.jsx)("div",{className:"lab-btns",children:e.map(n=>(0,it.jsx)("bu
+tton",{type:"button",className:"lab-opt "+(n.value===l?"is-right":""),onClick:()=>a(n.value),children:n.label},n.value))})]})}function Ze({label:t,min:e,max:l,v
+alue:a,onChange:n,describe:i,step:u=1}){return(0,it.jsxs)("label",{className:"lab-slider",children:[(0,it.jsxs)("span",{className:"lab-label",children:[t,": ",(
+0,it.jsx)("b",{children:i?i(a):a})]}),(0,it.jsx)("input",{type:"range",min:e,max:l,step:u,value:a,onChange:c=>n(Number(c.target.value))})]})}function ng({label:
+t,value:e,onChange:l}){return(0,it.jsxs)("label",{className:"lab-slider",children:[(0,it.jsx)("span",{className:"lab-label",children:t}),(0,it.jsx)("input",{cla
+ssName:"file-input",value:e,onChange:a=>l(a.target.value)})]})}function Eu(t,e){let[l,a]=(0,Wl.useState)(()=>{try{let i=localStorage.getItem("elab:"+t);return i
+?JSON.parse(i):e}catch{return e}}),n=(0,Wl.useCallback)(i=>a(u=>{let c=typeof i=="function"?i(u):i;try{localStorage.setItem("elab:"+t,JSON.stringify(c))}catch{}
+return c}),[t]);return[l,n,"ready"]}var Dl=Tt(_l());var Q=Tt(kt()),dn={stop:!0},ig=t=>typeof t=="number"&&!Number.isInteger(t)?t.toFixed(2):String(t),Mu=class{o
+ut={};mode={};btn=!1;pot=512;log=[];lines=[];partial="";running=!1;stopped=!1;error="";t0=0;pending=[];notify=()=>{};tick=0;servo=0;strikes=0;strikeTimes=[];ser
+vos={};env=null;now(){return performance.now()-this.t0}reset(){this.out={},this.mode={},this.log=[],this.lines=[],this.partial="",this.error="",this.stopped=!1,
+this.t0=performance.now(),this.tick=0,this.servo=0,this.strikes=0,this.strikeTimes=[],this.servos={}}stop(){this.stopped=!0,this.pending.forEach(e=>e()),this.pe
+nding=[]}pressAt=0;setBtn(e){if(e)this.pressAt=performance.now();else if(this.btn&&performance.now()-this.pressAt<180){let l=180-(performance.now()-this.pressAt
+);setTimeout(()=>{this.btn&&this.setBtn(!1)},l);return}e!==this.btn&&(this.btn=e,this.log.push({t:this.now(),kind:"btn",pin:2,v:e?1:0}),this.notify())}setPot(e)
+{this.pot=e,this.log.push({t:this.now(),kind:"pot",pin:14,v:e}),this.notify()}api(){let e=this,l=()=>{if(e.stopped)throw dn};class a{pin=6;attach(u){l(),this.pi
+n=Number(u)||6}write(u){l();let c=Math.max(0,Math.min(180,Number(u)||0));c>=160&&e.servo<160&&(e.strikes++,e.strikeTimes.push(e.now())),e.servo=c,e.servos[this.
+pin]=c,e.log.push({t:e.now(),kind:"servo",pin:this.pin,v:c}),e.notify()}read(){return e.servo}}return{Servo:a,HIGH:1,LOW:0,OUTPUT:"OUTPUT",INPUT:"INPUT",INPUT_P
+ULLUP:"INPUT_PULLUP",A0:14,A1:15,LED_BUILTIN:13,PI:Math.PI,pinMode:(i,u)=>{l(),e.mode[i]=u,e.notify()},digitalWrite:(i,u)=>{l();let c=u?1:0;e.out[i]=c?255:0,e.l
+og.push({t:e.now(),kind:"write",pin:i,v:c}),e.notify()},analogWrite:(i,u)=>{l();let c=Math.max(0,Math.min(255,Math.round(Number(u)||0)));e.out[i]=c,e.log.push({
+t:e.now(),kind:"pwm",pin:i,v:c}),e.notify()},digitalRead:i=>(l(),e.env?e.env.dread(i):i===2?e.mode[2]==="INPUT_PULLUP"?e.btn?0:1:e.btn?1:0:0),analogRead:i=>(l()
+,e.env?e.env.aread(i):i===14?e.pot:0),pulseIn:async i=>(l(),await new Promise(u=>setTimeout(u,0)),e.env?e.env.pulse(i):0),tone:i=>{l(),e.out[i]=255,e.mode[i]="O
+UTPUT",e.notify()},noTone:i=>{l(),e.out[i]=0,e.notify()},delayMicroseconds:i=>new Promise((u,c)=>{if(e.stopped)return c(dn);setTimeout(u,0)}),delay:i=>new Promi
+se((u,c)=>{if(e.stopped)return c(dn);let r=()=>{e.stopped?c(dn):u()},o=setTimeout(()=>{e.pending=e.pending.filter(h=>h!==g),r()},Math.max(0,Number(i)||0)),g=()=
+>{clearTimeout(o),c(dn)};e.pending.push(g)}),millis:()=>Math.floor(e.now()),random:(i,u)=>u===void 0?Math.floor(Math.random()*i):i+Math.floor(Math.random()*(u-i
+)),map:(i,u,c,r,o)=>Math.trunc((i-u)*(o-r)/(c-u)+r),constrain:(i,u,c)=>Math.min(c,Math.max(u,i)),min:Math.min,max:Math.max,abs:Math.abs,sqrt:Math.sqrt,pow:Math.
+pow,Serial:{begin:()=>{},print:i=>{e.partial+=ig(i),e.notify()},println:(i="")=>{e.lines.push(e.partial+ig(i)),e.partial="",e.lines.length>200&&e.lines.shift(),
+e.notify()}},__tick:async()=>{if(e.tick++,e.stopped)throw dn;e.tick%300===0&&await new Promise(i=>setTimeout(i,0))}}}async run(e){this.reset(),this.running=!0,t
+his.notify();try{let l=Yp(e,this.api());await l.setup?.();let a=performance.now()+9e4;for(;!this.stopped;)if(await l.loop?.(),await new Promise(n=>setTimeout(n,
+0)),performance.now()>a){this.error="وقّفت الكود تلقائي بعد ٩٠ ثانية.";break}}catch(l){l!==dn&&(this.error=l instanceof SyntaxError?"فيه غلطة في كتابة الكود: "+
+l.message:"حصل خطأ وقت التشغيل: "+(l?.message||String(l)))}this.running=!1,this.notify()}},t0="(?:unsigned\\s+)?(?:long|int|byte|float|double|bool|boolean|char|
+short|String)";function qp(t){let e=t.replace(/^\s*#include.*$/gm,"");e=e.replace(/^\s*#define\s+(\w+)\s+(.+)$/gm,"const $1 = $2;");let l=[],a=new RegExp("\\b(?
+:void|"+t0+")\\s+(\\w+)\\s*\\(([^)]*)\\)\\s*\\{","g");e=e.replace(a,(n,i,u)=>{l.push(i);let c=u.split(",").map(r=>r.trim()).filter(Boolean).map(r=>r.replace(new
+ RegExp("^(?:const\\s+)?"+t0+"\\s+"),"").replace(/^&/,""));return"async function "+i+"("+c.join(", ")+") {"}),e=e.replace(/\bServo\s+(\w+)\s*;/g,"let $1 = new S
+ervo();"),e=e.replace(new RegExp("\\b(?:const\\s+)?"+t0+"\\s+(?=[A-Za-z_])","g"),"let "),e=e.replace(/\blet\s+(\w+)\s*;/g,"let $1 = 0;"),e=e.replace(/\b(delay|d
+elayMicroseconds|pulseIn)\s*\(/g,"await $1(");for(let n of l)e=e.replace(new RegExp("(?<!function\\s)\\b"+n+"\\s*\\(","g"),(i,u)=>{let c=e.slice(Math.max(0,u-6)
+,u);return/async function\s*$/.test(e.slice(0,u))||/function\s*$/.test(c)?i:"await "+n+"("});return e=e.replace(/\bwhile\s*\(([^)]*)\)/g,"while ((await __tick()
+, ($1)))"),e}function Yp(t,e){let l=qp(t),a=Object.keys(e),i=new Function(...a,l+`@@NL@@;return { setup: typeof setup === "function" ? setup : null, loop: typeo
+f loop === "function" ? loop : null };`)(...a.map(u=>e[u]));return{setup:i.setup||void 0,loop:i.loop||void 0}}var jp=[{pin:13,label:"13 (L)",color:"#f59e0b"},{p
+in:8,label:"8",color:"#ef4444"},{pin:9,label:"9 ~",color:"#22c55e"},{pin:10,label:"10",color:"#3b82f6"},{pin:11,label:"11",color:"#eab308"}];function Pl({starte
+r:t,checks:e,hint:l,blade:a,solution:n}){let[i,u]=(0,Dl.useState)(t),[,c]=(0,Dl.useReducer)(d=>d+1,0),r=(0,Dl.useRef)(null);r.current||(r.current=new Mu);let o=
+r.current,g=(0,Dl.useRef)(0);o.notify=()=>{g.current||(g.current=requestAnimationFrame(()=>{g.current=0,c()}))},(0,Dl.useEffect)(()=>()=>{o.stop()},[]);let[h,s]
+=(0,Dl.useState)({});e.forEach((d,f)=>{!h[f]&&d.test(o)&&setTimeout(()=>s(y=>({...y,[f]:!0})),0)});let p=()=>{o.running||(s({}),o.run(i))},x=()=>o.stop(),T=o.li
+nes.join(`@@NL@@`)+(o.partial?(o.lines.length?`@@NL@@`:"")+o.partial:""),w=e.length>0&&e.every((d,f)=>h[f]);return(0,Q.jsxs)("div",{className:"lab-sim",children
+:[(0,Q.jsxs)("div",{className:"lab-code",children:[(0,Q.jsx)("div",{className:"lab-label",children:"الكود (C لأردوينو)"}),(0,Q.jsx)("textarea",{dir:"ltr",spellC
+heck:!1,value:i,onChange:d=>u(d.target.value),rows:Math.min(22,Math.max(10,i.split(`@@NL@@`).length+1)),"aria-label":"كود أردوينو"}),(0,Q.jsxs)("div",{className
+:"lab-btns",children:[o.running?(0,Q.jsx)(vi,{variant:"secondary",onClick:x,children:"إيقاف"}):(0,Q.jsx)(vi,{variant:"primary",onClick:p,children:"تشغيل"}),(0,Q
+.jsx)(vi,{variant:"ghost",onClick:()=>{o.stop(),u(t),s({})},children:"رجّع الكود الأصلي"})]}),o.error&&(0,Q.jsx)("div",{className:"lab-error",role:"alert",child
+ren:o.error})]}),(0,Q.jsxs)("div",{className:"lab-board",children:[(0,Q.jsxs)("div",{className:"lab-label",children:["اللوحة (محاكاة)",o.running?" · شغّالة":" ·
+ واقفة"]}),(0,Q.jsxs)("svg",{viewBox:"0 0 300 150",className:"lab-svg",role:"img","aria-label":"لوحة أردوينو وLEDs وزرار",children:[(0,Q.jsx)("rect",{x:"2",y:"2
+",width:"296",height:"146",rx:"10",fill:"#0f766e",opacity:"0.12",stroke:"#0f766e"}),jp.map((d,f)=>{let y=o.mode[d.pin]==="OUTPUT"?(o.out[d.pin]||0)/255:0,S=30+f
+*60;return(0,Q.jsxs)("g",{children:[(0,Q.jsx)("circle",{cx:S,cy:"40",r:"20",fill:d.color,opacity:.12+.88*y}),y>.05&&(0,Q.jsx)("circle",{cx:S,cy:"40",r:"28",fill
+:d.color,opacity:.25*y}),(0,Q.jsx)("circle",{cx:S,cy:"40",r:"20",fill:"none",stroke:"#251f21",strokeWidth:"1.5"}),(0,Q.jsx)("text",{x:S,y:"80",textAnchor:"middl
+e",fontSize:"11",fill:"#251f21",children:d.label}),(0,Q.jsxs)("text",{x:S,y:"93",textAnchor:"middle",fontSize:"9",fill:"#585254",children:[Math.round(y*100),"%"
+]})]},d.pin)}),(0,Q.jsxs)("g",{role:"button",tabIndex:0,"aria-label":"الزرار على بن 2 (اضغط وامسك)",style:{cursor:"pointer",touchAction:"none"},onPointerDown:d=
+>{d.target.setPointerCapture?.(d.pointerId),o.setBtn(!0)},onPointerUp:()=>o.setBtn(!1),onPointerCancel:()=>o.setBtn(!1),onKeyDown:d=>{(d.key===" "||d.key==="Ent
+er")&&!o.btn&&(d.preventDefault(),o.setBtn(!0))},onKeyUp:d=>{(d.key===" "||d.key==="Enter")&&o.setBtn(!1)},children:[(0,Q.jsx)("rect",{x:"20",y:"106",width:"110
+",height:"34",rx:"8",fill:o.btn?"#73a89a":"#eae9ea",stroke:"#251f21"}),(0,Q.jsx)("text",{x:"75",y:"127",textAnchor:"middle",fontSize:"12",fill:"#251f21",childre
+n:o.btn?"الزرار مضغوط":"زرار (بن 2): اضغط"})]})]}),(0,Q.jsxs)("label",{className:"lab-pot",children:[(0,Q.jsxs)("span",{children:["بوتنشيومتر A0: ",(0,Q.jsx)("b
+di",{children:o.pot})]}),(0,Q.jsx)("input",{type:"range",min:0,max:1023,value:o.pot,onChange:d=>o.setPot(Number(d.target.value)),"aria-label":"البوتنشيومتر A0"}
+)]}),(0,Q.jsx)("div",{className:"lab-label",children:"الشاشة التسلسلية (Serial Monitor)"}),(0,Q.jsx)("pre",{className:"lab-serial",dir:"ltr",children:T||"—"})]}
+),a&&(0,Q.jsxs)("div",{className:"lab-blade",children:[(0,Q.jsxs)("div",{className:"lab-label",children:["النصل المتحرك (سيرفو على بن 6) · ضربات: ",(0,Q.jsx)("b
+di",{children:o.strikes})]}),(0,Q.jsxs)("svg",{viewBox:"0 0 300 150",className:"lab-svg",role:"img","aria-label":"ذراع بنصل متحرك بيضرب هدف",children:[(0,Q.jsx)
+("rect",{x:"205",y:"70",width:"50",height:"62",rx:"4",fill:o.servo>=160?"#ef4444":"#eae9ea",stroke:"#251f21"}),(0,Q.jsx)("text",{x:"230",y:"105",textAnchor:"mid
+dle",fontSize:"11",fill:"#251f21",children:"الهدف"}),(0,Q.jsx)("rect",{x:"10",y:"130",width:"280",height:"8",fill:"#585254"}),(0,Q.jsxs)("g",{style:{transform:`
+rotate(${o.servo}deg)`,transformOrigin:"110px 120px",transition:"transform 0.12s linear"},children:[(0,Q.jsx)("rect",{x:"14",y:"116",width:"96",height:"8",rx:"3
+",fill:"#a8a29e",stroke:"#251f21"}),(0,Q.jsx)("polygon",{points:"12,113 12,127 2,120",fill:"#e5e7eb",stroke:"#251f21"})]}),(0,Q.jsx)("circle",{cx:"110",cy:"120"
+,r:"9",fill:"#251f21"}),(0,Q.jsxs)("text",{x:"110",y:"148",textAnchor:"middle",fontSize:"10",fill:"#585254",children:["زاوية: ",Math.round(o.servo),"°"]})]})]})
+,(0,Q.jsxs)("div",{className:"lab-checks",children:[(0,Q.jsxs)("div",{className:"lab-label",children:["التحدّي ",w?"· تمام، خلّصته ✅":""]}),l&&(0,Q.jsx)("p",{cl
+assName:"lab-hint",children:l}),(0,Q.jsx)("ul",{children:e.map((d,f)=>(0,Q.jsxs)("li",{className:h[f]?"is-ok":"",children:[h[f]?"✔ ":"○ ",d.label]},f))}),n&&(0,
+Q.jsxs)("details",{className:"lab-sol",children:[(0,Q.jsx)("summary",{children:"عايز الحل؟ (جرّب الأول)"}),(0,Q.jsx)("pre",{dir:"ltr",children:n})]}),(0,Q.jsx)(
+"p",{className:"lab-note",children:"الفحص بيتعمل على اللي بيحصل فعلاً وقت التشغيل، فشغّل الكود."})]})]})}var rt=Tt(_l());var bi={v:3,r:30},Cu={v:6,r:30},Du={v:5
+,r:330},zu=16,ug=t=>10*(t.v??bi.v),Ha=[{x:-30,y:0,l:""},{x:30,y:0,l:""}],Au=(t,e,l)=>t.map((a,n)=>({x:(n-(t.length-1)/2)*e,y:l,l:a})),ka=[{name:"5V"},{name:"GND
+"},{name:"A0",pin:14},{name:"A1",pin:15},{name:"D2",pin:2},{name:"D3",pin:3},{name:"D5",pin:5},{name:"D6",pin:6},{name:"D9",pin:9},{name:"D10",pin:10},{name:"D1
+1",pin:11},{name:"D13",pin:13}],nl={battery:Ha,resistor:Ha,led:Ha,bulb:Ha,motor:Ha,buzzer:Ha,switch:Ha,cap:Ha,pot:[{x:-30,y:0,l:"1"},{x:0,y:32,l:"W"},{x:30,y:0,
+l:"3"}],arduino:ka.map((t,e)=>e<4?{x:-58,y:-70+e*20,l:t.name}:{x:58,y:-70+(e-4)*20,l:t.name}),servo:Au(["VCC","GND","SIG"],26,38),temp:Au(["VCC","OUT","GND"],26
+,34),dist:Au(["VCC","TRIG","ECHO","GND"],22,36),pir:Au(["VCC","OUT","GND"],26,34),ir:Au(["VCC","OUT","GND"],26,34)},Xp={temp:2.7,dist:4.5,pir:4.5,ir:3.3,servo:3
+.5},wr=t=>ka.findIndex(e=>e.pin===t);function ta(t,e){let l=nl[t.type][e]||{x:0,y:0};return t.rot===0?{x:t.x+l.x,y:t.y+l.y}:{x:t.x-l.y,y:t.y+l.x}}var Qp={mode:{
+},out:{}};function cg(t,e,l,a=Qp){let n={},i=t.filter(f=>!l[f.id]);i.forEach(f=>nl[f.type].forEach((y,S)=>{n[f.id+":"+S]=f.id+":"+S}));let u=f=>(n[f]===void 0&&
+(n[f]=f),n[f]===f?f:n[f]=u(n[f]));e.forEach(([f,y])=>{n[f]!==void 0&&n[y]!==void 0&&(n[u(f)]=u(y))});let c=i.find(f=>f.type==="battery"),r=i.find(f=>f.type==="a
+rduino"),o={};if(t.forEach(f=>{o[f.id]={vd:0,i:0,p:0}}),!c&&!r)return{res:o,ground:!1,nets:{},iterations:0,ok:!0};let g=u(c?c.id+":1":r.id+":1"),h={},s=0;Object
+.keys(n).forEach(f=>{let y=u(f);y!==g&&h[y]===void 0&&(h[y]=s++)});let p=f=>{let y=u(f);return y===g?-1:h[y]},x={},T=0,w=!0,d=new Array(s).fill(0);for(let f=0;f
+<60;f++){T=f+1;let y=Array.from({length:s},()=>new Array(s).fill(0)),S=new Array(s).fill(0),C=(z,k,Y)=>{z>=0&&(y[z][z]+=Y),k>=0&&(y[k][k]+=Y),z>=0&&k>=0&&(y[z][
+k]-=Y,y[k][z]-=Y)},G=(z,k,Y,B)=>{let P=1/B;C(z,k,P),z>=0&&(S[z]+=Y*P),k>=0&&(S[k]-=Y*P)};for(let z=0;z<s;z++)y[z][z]+=1e-9;i.forEach(z=>{let k=nl[z.type].map((P
+,$)=>p(z.id+":"+$)),[Y,B]=k;switch(z.type){case"battery":G(Y,B,z.v??5,.5);break;case"resistor":C(Y,B,1/(z.r??220));break;case"bulb":C(Y,B,1/ug(z));break;case"mo
+tor":C(Y,B,1/Cu.r);break;case"buzzer":C(Y,B,1/Du.r);break;case"switch":C(Y,B,z.closed?1e3:1e-9);break;case"cap":C(Y,B,1e-9);break;case"led":x[z.id]?G(Y,B,2,5):C
+(Y,B,1e-9);break;case"pot":{let P=Math.max(0,Math.min(1,z.s??.5));C(Y,k[1],1/Math.max(1,1e4*P)),C(k[1],k[2],1/Math.max(1,1e4*(1-P)));break}case"arduino":{G(k[0]
+,k[1],5,2),ka.forEach((P,$)=>{if(P.pin===void 0)return;let Nt=a.mode[P.pin];Nt==="OUTPUT"?G(k[$],k[1],(a.out[P.pin]||0)/255*5,25):Nt==="INPUT_PULLUP"&&C(k[$],k[
+0],1/2e4)});break}case"servo":C(Y,B,1/30);break;case"temp":C(Y,k[2],1/1e4),x[z.id]&&G(k[1],k[2],Math.max(0,.5+.01*(z.s??25)),100);break;case"pir":C(Y,k[2],1/5e3
+),x[z.id]&&G(k[1],k[2],z.s?3.3:0,100);break;case"ir":C(Y,k[2],1/1e3),x[z.id]&&G(k[1],k[2],z.s?0:5,100);break;case"dist":C(Y,k[3],1/330);break}});let U=y.map((z,
+k)=>[...z,S[k]]);for(let z=0;z<s;z++){let k=z;for(let Y=z+1;Y<s;Y++)Math.abs(U[Y][z])>Math.abs(U[k][z])&&(k=Y);if(Math.abs(U[k][z])<1e-15){w=!1;continue}[U[z],U
+[k]]=[U[k],U[z]];for(let Y=z+1;Y<s;Y++){let B=U[Y][z]/U[z][z];if(B)for(let P=z;P<=s;P++)U[Y][P]-=B*U[z][P]}}d=new Array(s).fill(0);for(let z=s-1;z>=0;z--){let k
+=U[z][s];for(let Y=z+1;Y<s;Y++)k-=U[z][Y]*d[Y];d[z]=Math.abs(U[z][z])<1e-15?0:k/U[z][z]}let _=z=>{let k=p(z);return k<0?0:d[k]},X=z=>nl[z.type].length-1,L=!1;if
+(i.forEach(z=>{if(z.type==="led"){let k=_(z.id+":0")-_(z.id+":1");x[z.id]?(k-2)/5<0&&(x[z.id]=!1,L=!0):k>2&&(x[z.id]=!0,L=!0)}else if(z.type==="temp"||z.type===
+"pir"||z.type==="ir"||z.type==="dist"||z.type==="servo"){let k=_(z.id+":0")-_(z.id+":"+(z.type==="dist"?3:z.type==="servo"?1:2)),Y=Xp[z.type]??3,B=x[z.id]?k>=Y-
+.3:k>=Y;!!x[z.id]!==B&&(x[z.id]=B,L=!0)}}),!L){i.forEach(k=>{let Y=nl[k.type].map(($,Nt)=>k.id+":"+Nt),B=_(Y[0])-_(Y[1]),P=0;switch(k.type){case"battery":P=(k.v
+??5)/.5-B/.5;break;case"resistor":P=B/(k.r??220);break;case"bulb":P=B/ug(k);break;case"motor":P=B/Cu.r;break;case"buzzer":P=B/Du.r;break;case"switch":P=B*(k.clo
+sed?1e3:1e-9);break;case"cap":P=0;break;case"led":P=x[k.id]?(B-2)/5:0;break;case"pot":{let $=_(Y[0])-_(Y[2]);o[k.id]={vd:$,i:$/1e4,p:Math.abs($*$/1e4)};return}c
+ase"arduino":{let $=_(Y[0])-_(Y[1]),Nt={};ka.forEach((Kt,la)=>{if(Kt.pin===void 0)return;let Ke=_(Y[la])-_(Y[1]),ul=a.mode[Kt.pin];Nt[Kt.pin]={v:Ke,i:ul==="OUTP
+UT"?((a.out[Kt.pin]||0)/255*5-Ke)/25:ul==="INPUT_PULLUP"?(_(Y[0])-_(Y[1])-Ke)/2e4:0}}),o[k.id]={vd:$,i:(5-$)/2,p:Math.abs($*(5-$)/2),pins:Nt};return}case"servo"
+:{let $=_(Y[0])-_(Y[1]);o[k.id]={vd:$,i:$/30,p:Math.abs($*$/30),on:!!x[k.id]};return}case"temp":case"pir":case"ir":{let $=_(Y[0])-_(Y[2]),Nt=k.type==="temp"?1e4
+:k.type==="pir"?5e3:1e3;o[k.id]={vd:$,i:$/Nt,p:Math.abs($*$/Nt),on:!!x[k.id]};return}case"dist":{let $=_(Y[0])-_(Y[3]);o[k.id]={vd:$,i:$/330,p:Math.abs($*$/330)
+,on:!!x[k.id]};return}}o[k.id]={vd:B,i:P,p:Math.abs(B*P)}});let z={};return Object.keys(n).forEach(k=>{z[k]=_(k)}),{res:o,ground:!0,nets:z,iterations:T,ok:w}}}r
+eturn{res:o,ground:!0,nets:{},iterations:T,ok:!1}}function _r(t,e){let l=Math.abs(e.vd),a=Math.abs(e.i);switch(t.type){case"battery":return a>5?"boom":a>2?"smok
+e":"ok";case"resistor":{let n=e.p/.25;return n>8?"boom":n>2?"smoke":"ok"}case"led":return a>.1?"boom":a>.03?"smoke":"ok";case"bulb":{let n=t.v??bi.v;return l>n*
+3?"boom":l>n*1.25?"smoke":"ok"}case"motor":return l>Cu.v*3?"boom":l>Cu.v*1.5?"smoke":"ok";case"buzzer":return l>Du.v*3?"boom":l>Du.v*1.5?"smoke":"ok";case"cap":
+return l>zu*2?"boom":l>zu*1.25||e.vd<-1?"smoke":"ok";case"switch":return a>10?"smoke":"ok";case"pot":return e.p>1?"boom":e.p>.5?"smoke":"ok";case"servo":return 
+e.vd<-1||l>7.5?l>12?"boom":"smoke":"ok";case"temp":case"dist":case"pir":case"ir":return l>12?"boom":l>6.5||e.vd<-.7?"smoke":"ok";case"arduino":{let n=Math.max(0
+,...Object.values(e.pins||{}).map(i=>Math.abs(i.i)));return n>.2||a>1||l>12?"boom":n>.04||a>.5||l>6.5?"smoke":"ok"}}}function rg(t,e,l){let a=(u,c=2)=>(Math.rou
+nd(u*10**c)/10**c).toString(),n=a(Math.abs(e.i)*1e3,0),i=l==="boom"?"وانفجرت (كارتون)":"وطلع منها دخان";switch(t.type){case"battery":return`القصر: التيار اللي ط
+لع من البطارية حوالي ${a(Math.abs(e.i),1)} أمبير لأن مفيش حِمل يحدّه. البطارية سخنت جدًا ${i}.`;case"resistor":return`المقاومة بتبدّد ${a(e.p,2)} وات وهي مقررة 
+ربع وات، فسخنت واحترقت.`;case"led":return`التيار في الـ LED حوالي ${n} مللي أمبير وحدّها الآمن ٣٠. من غير مقاومة تحدّ التيار، الـ LED ${l==="boom"?"اتفجرت":"احت
+رقت"}.`;case"bulb":return`الفولت على اللمبة ${a(Math.abs(e.vd),1)} وهي مقررة ${t.v??bi.v} فولت، فاتحرقت.`;case"motor":return`الفولت على المحرك ${a(Math.abs(e.vd
+),1)} وهو مقرر ${Cu.v} فولت، فسخّن واحترق.`;case"buzzer":return`الفولت على الجرس ${a(Math.abs(e.vd),1)} وهو مقرر ${Du.v} فولت، فاحترق.`;case"cap":return e.vd<-1
+?"المكثف اتوصّل بالعكس (القطبية)، فسخن وطلع دخان.":`الفولت على المكثف ${a(Math.abs(e.vd),1)} وهو مقرر ${zu} فولت، فانتفخ ${l==="boom"?"وانفجر (كارتون)":"وطلع دخ
+ان"}.`;case"switch":return"التيار أعلى من تحمّل المفتاح.";case"pot":return`البوتنشيومتر اتحمّل ${a(e.p,2)} وات، وهو بيستحمل أقل من كده بكتير، فسخن واحترق.`;case
+"servo":return e.vd<-1?"السيرفو اتوصّل بالعكس (VCC وGND مقلوبين)، فاحترق.":`الفولت على السيرفو ${a(Math.abs(e.vd),1)} وهو بيشتغل من ٤٫٨ لـ ٦ فولت، فاحترق.`;case
+"temp":case"dist":case"pir":case"ir":return e.vd<-.7?"الحساس اتوصّل بالعكس (VCC وGND مقلوبين)، فاحترق.":`الفولت على الحساس ${a(Math.abs(e.vd),1)} وهو بيستحمل حو
+الي ٥ فولت (أقصاه ٦)، فاحترق.`;case"arduino":{let u=Object.entries(e.pins||{}).sort((c,r)=>Math.abs(r[1].i)-Math.abs(c[1].i))[0];return u&&Math.abs(u[1].i)>.04?
+`البن ${u[0]==="14"?"A0":u[0]==="15"?"A1":"D"+u[0]} طلّع/استقبل ${a(Math.abs(u[1].i)*1e3,0)} مللي أمبير وأقصى حد للبن الواحد ٤٠. محتاج مقاومة تحدّ التيار. الأرد
+وينو ${l==="boom"?"اتفجر":"اتحرق وطلع دخان"}.`:Math.abs(e.vd)>6.5?`فولت عالي (${a(Math.abs(e.vd),1)}) دخل على بن الـ5V. الأردوينو ${l==="boom"?"اتفجر":"اتحرق"}.
+`:`السحب من بن الـ5V وصل ${a(Math.abs(e.i)*1e3,0)} مللي أمبير وهو بيستحمل حوالي ٥٠٠. الأردوينو ${l==="boom"?"اتفجر":"سخن واحترق"}.`}}}var K=Tt(_l());var m=Tt(kt
+());function wu({x:t,y:e}){return(0,m.jsx)("g",{"aria-hidden":"true",children:[0,1,2].map(l=>(0,m.jsx)("circle",{className:"lab-smoke",style:{animationDelay:l*.
+6+"s"},cx:t+(l-1)*6,cy:e,r:"6",fill:"#9ca3af"},l))})}function Uu(){try{let t=window.AudioContext||window.webkitAudioContext;if(!t)return;let e=new t,l=e.sampleR
+ate*.7,a=e.createBuffer(1,l,e.sampleRate),n=a.getChannelData(0);for(let r=0;r<l;r++)n[r]=(Math.random()*2-1)*Math.pow(1-r/l,2.5);let i=e.createBufferSource();i.
+buffer=a;let u=e.createBiquadFilter();u.type="lowpass",u.frequency.value=600;let c=e.createGain();c.gain.value=.7,i.connect(u),u.connect(c),c.connect(e.destinat
+ion),i.start()}catch{}}function Lu({x:t,y:e,size:l=60}){let a=Array.from({length:24},(n,i)=>{let u=i/24*Math.PI*2,c=i%2?l*.55:l;return`${(t+Math.cos(u)*c).toFix
+ed(1)},${(e+Math.sin(u)*c).toFixed(1)}`}).join(" ");return(0,m.jsxs)("g",{className:"lab-boom",style:{transformOrigin:`${t}px ${e}px`},"aria-hidden":"true",chil
+dren:[(0,m.jsx)("polygon",{points:a,fill:"#f97316",stroke:"#7f1d1d",strokeWidth:"2"}),(0,m.jsx)("circle",{cx:t,cy:e,r:l*.45,fill:"#fde047"}),(0,m.jsx)("text",{x
+:t,y:e+6,textAnchor:"middle",fontSize:l*.32,fontWeight:"700",fill:"#7f1d1d",children:"بووم!"})]})}var _u=(t,e,l)=>Math.min(l,Math.max(e,t)),Pt=(t,e=2)=>(Math.ro
+und(t*10**e)/10**e).toString();function dg({mA:t,children:e}){let l=_u(4-Math.log10(Math.max(t,.01))*1.2,.3,8),a="M30,30 H270 V110 H30 Z";return(0,m.jsxs)("svg"
+,{viewBox:"0 0 300 140",className:"lab-svg",role:"img","aria-label":"دايرة كهربا فيها بطارية ومقاومة والتيار بيمشي",children:[(0,m.jsx)("path",{d:a,fill:"none",
+stroke:"#585254",strokeWidth:"2"}),(0,m.jsx)("rect",{x:"12",y:"55",width:"36",height:"30",fill:"#fff",stroke:"none"}),(0,m.jsx)("line",{x1:"18",y1:"58",x2:"42",
+y2:"58",stroke:"#251f21",strokeWidth:"3"}),(0,m.jsx)("line",{x1:"24",y1:"68",x2:"36",y2:"68",stroke:"#251f21",strokeWidth:"3"}),(0,m.jsx)("line",{x1:"18",y1:"78
+",x2:"42",y2:"78",stroke:"#251f21",strokeWidth:"3"}),(0,m.jsx)("text",{x:"52",y:"72",fontSize:"11",fill:"#585254",children:"بطارية"}),(0,m.jsx)("rect",{x:"115",
+y:"18",width:"70",height:"24",rx:"3",fill:"#fff",stroke:"#251f21",strokeWidth:"2"}),(0,m.jsx)("text",{x:"150",y:"34",textAnchor:"middle",fontSize:"11",fill:"#25
+1f21",children:"مقاومة"}),e,t>.01&&[0,1,2,3,4,5].map(n=>(0,m.jsx)("circle",{r:"4",fill:"#0f766e",children:(0,m.jsx)("animateMotion",{dur:l+"s",begin:-n*l/6+"s",
+repeatCount:"indefinite",path:a})},l+"-"+n))]})}function mg(){let[t,e]=(0,K.useState)(9),[l,a]=(0,K.useState)(330),n=t/l,i=n*1e3,u=t*n;return(0,m.jsxs)("div",{c
+lassName:"lab-panel",children:[(0,m.jsx)(dg,{mA:i}),(0,m.jsx)(Ze,{label:"الفولت V",min:1,max:24,value:t,onChange:e,describe:c=>`${c} فولت`}),(0,m.jsx)(Ze,{label
+:"المقاومة R",min:10,max:2e3,value:l,onChange:a,describe:c=>`${c} أوم`}),(0,m.jsxs)("div",{className:"lab-result",dir:"ltr",children:[(0,m.jsxs)("div",{children
+:["I = V / R = ",t," / ",l," = ",(0,m.jsxs)("b",{children:[Pt(i,i<10?2:0)," mA"]})]}),(0,m.jsxs)("div",{children:["P = V × I = ",(0,m.jsxs)("b",{children:[Pt(u,
+2)," W"]})]})]}),(0,m.jsx)("p",{className:"lab-note",children:u>.25?"تنبيه: المقاومة العادية ربع وات. القدرة هنا أكتر من كده، يعني هتسخن وممكن تتحرق.":"القدرة أ
+قل من ربع وات، المقاومة العادية تستحمل."})]})}var og=[{id:"red",name:"أحمر",vf:2,color:"#ef4444"},{id:"green",name:"أخضر",vf:2.2,color:"#22c55e"},{id:"blue",nam
+e:"أزرق",vf:3.2,color:"#3b82f6"}],Zp=[10,47,100,220,330,1e3,1e4];function yg(){let[t,e]=(0,K.useState)("red"),[l,a]=(0,K.useState)(220),n=og.find(h=>h.id===t),c
+=Math.max(0,(5-n.vf)/l)*1e3,r=c>30,o=r?0:_u(c/20,0,1),g=r?"احترقت 💥 التيار أكتر من حدها (٣٠ مللي أمبير)":c<1?"مش بتنور تقريبًا (التيار ضعيف قوي)":c<=20?"شغّالة 
+وآمنة":"بتنور جامد بس على الحد، الأفضل تكبّر المقاومة";return(0,m.jsxs)("div",{className:"lab-panel",children:[(0,m.jsxs)("svg",{viewBox:"0 0 300 120",className
+:"lab-svg",role:"img","aria-label":"LED متوصلة بمقاومة على ٥ فولت",children:[(0,m.jsx)("circle",{cx:"150",cy:"60",r:"34",fill:r?"#251f21":n.color,opacity:r?1:.1
+2+.88*o}),o>.1&&(0,m.jsx)("circle",{cx:"150",cy:"60",r:"48",fill:n.color,opacity:.25*o}),(0,m.jsx)("circle",{cx:"150",cy:"60",r:"34",fill:"none",stroke:"#251f21
+",strokeWidth:"2"}),(0,m.jsx)("text",{x:"150",y:"112",textAnchor:"middle",fontSize:"12",fill:"#251f21",children:r?"LED محروقة":"LED"})]}),(0,m.jsx)(Ft,{label:"ل
+ون الـ LED",options:og.map(h=>({value:h.id,label:h.name})),value:t,onChange:e}),(0,m.jsx)(Ft,{label:"المقاومة (أوم)",options:Zp.map(h=>({value:String(h),label:S
+tring(h)})),value:String(l),onChange:h=>a(Number(h))}),(0,m.jsx)("div",{className:"lab-result",dir:"ltr",children:(0,m.jsxs)("div",{children:["I = (5V − ",n.vf,
+"V) / ",l,"Ω = ",(0,m.jsxs)("b",{children:[Pt(c,1)," mA"]})]})}),(0,m.jsxs)("p",{className:"lab-note",children:[(0,m.jsx)("b",{children:g}),". (بنفترض مصدر ٥ فو
+لت وجهد الـ LED التقريبي ",n.vf," فولت، والقيم دي تقريبية.)"]})]})}function hg(){let[t,e]=(0,K.useState)("series"),[l,a]=(0,K.useState)(100),[n,i]=(0,K.useState
+)(220),u=9,c=t==="series"?l+n:l*n/(l+n),r=u/c*1e3;return(0,m.jsxs)("div",{className:"lab-panel",children:[(0,m.jsx)(Ft,{label:"طريقة التوصيل",options:[{value:"s
+eries",label:"على التوالي"},{value:"parallel",label:"على التوازي"}],value:t,onChange:e}),(0,m.jsx)(Ze,{label:"R1",min:10,max:1e3,value:l,onChange:a,describe:o=>
+`${o} أوم`}),(0,m.jsx)(Ze,{label:"R2",min:10,max:1e3,value:n,onChange:i,describe:o=>`${o} أوم`}),(0,m.jsx)(dg,{mA:r}),(0,m.jsxs)("div",{className:"lab-result",d
+ir:"ltr",children:[(0,m.jsxs)("div",{children:[t==="series"?`Rt = R1 + R2 = ${l} + ${n}`:`Rt = (R1×R2)/(R1+R2) = (${l}×${n})/(${l+n})`," = ",(0,m.jsxs)("b",{chi
+ldren:[Pt(c,1)," Ω"]})]}),(0,m.jsxs)("div",{children:["I (من بطارية 9V) = 9 / ",Pt(c,1)," = ",(0,m.jsxs)("b",{children:[Pt(r,1)," mA"]})]})]}),(0,m.jsx)("p",{cl
+assName:"lab-note",children:"لاحظ: على التوالي المقاومة الكلية بتزيد، وعلى التوازي بتقل وتبقى أقل من أصغر مقاومة."})]})}function gg(){let[t,e]=(0,K.useState)("A
+"),[l,a]=(0,K.useState)("9600"),n=Array.from(t.replace(/[^\x20-\x7e]/g,"")).slice(0,3),i=14,u=10,c=[],r=20,o=60;c.push(`${u},${r}`),u+=i,c.push(`${u},${r}`);let
+ g=[],h=n.map(x=>{let T=x.charCodeAt(0),w=[0,...Array.from({length:8},(d,f)=>T>>f&1),1];return{ch:x,code:T,bits:w}});h.forEach(x=>{x.bits.forEach((T,w)=>{let d=
+T?r:o;c.push(`${u},${d}`),u+=i,c.push(`${u},${d}`),g.push({x:u-i/2,t:w===0?"S":w===9?"P":String(T)})}),c.push(`${u},${r}`),u+=i,c.push(`${u},${r}`)});let s=Math
+.max(300,u+10),p=1e6/Number(l);return(0,m.jsxs)("div",{className:"lab-panel",children:[(0,m.jsx)(ng,{label:"اكتب حرف أو كلمة قصيرة (لحد ٣ حروف إنجليزي)",value:t
+,onChange:e}),(0,m.jsx)(Ft,{label:"سرعة الإرسال (baud)",options:["9600","57600","115200"].map(x=>({value:x,label:x})),value:l,onChange:a}),(0,m.jsx)("div",{clas
+sName:"lab-scroll",dir:"ltr",children:(0,m.jsxs)("svg",{viewBox:`0 -14 ${s} 90`,width:s,height:"90",role:"img","aria-label":"شكل إشارة UART",children:[(0,m.jsx)
+("polyline",{points:c.join(" "),fill:"none",stroke:"#0f766e",strokeWidth:"2"}),g.map((x,T)=>(0,m.jsx)("text",{x:x.x,y:"76",fontSize:"9",textAnchor:"middle",fill
+:"#585254",children:x.t},T))]})}),(0,m.jsxs)("div",{className:"lab-result",dir:"ltr",children:[h.length===0&&(0,m.jsx)("div",{children:"اكتب حرف"}),h.map((x,T)=
+>(0,m.jsxs)("div",{children:["'",x.ch,"' = ASCII ",x.code," = ",(0,m.jsx)("b",{children:x.code.toString(2).padStart(8,"0")})," (بيتّبعت من اليمين لليسار: أصغر ب
+ت الأول)"]},T)),(0,m.jsxs)("div",{children:["زمن البت الواحد = ",Pt(p,1)," µs ، الإطار الواحد = 10 بت = ",Pt(p*10,0)," µs"]})]}),(0,m.jsx)("p",{className:"lab-n
+ote",children:"S = بت البداية (صفر)، بعدها ٨ بتات بيانات، P = بت النهاية (واحد). الخط بيفضل على واحد وهو فاضي. UART من غير ساعة (clock)، فالطرفين لازم يتفقوا عل
+ى نفس السرعة."})]})}function vg(){let[t,e]=(0,K.useState)(39),[l,a]=(0,K.useState)(165),[n,i]=(0,K.useState)(!1),u=(y,S)=>Array.from({length:S},(C,G)=>y>>S-1-G&
+1),c=[...u(t,7).map(y=>({b:y,t:"A"})),{b:n?1:0,t:n?"R":"W"},{b:0,t:"ACK"},...u(l,8).map(y=>({b:y,t:"D"})),{b:0,t:"ACK"}],r=15,o=45,g=80,h=110,s=16,p=`10,${g} `,
+x=`10,${r} `,T=10+s;p+=`${T},${g} ${T},${h} `,x+=`${T},${r} `,T+=s,x+=`${T},${r} ${T},${o} `,p+=`${T},${h} `;let w=[];c.forEach(y=>{let S=y.b?g:h;p+=`${T},${S} 
+`,T+=s,x+=`${T},${o} ${T},${r} `,p+=`${T},${S} `,T+=s,x+=`${T},${r} ${T},${o} `,p+=`${T},${S} `,w.push({x:T-s,t:y.t==="ACK"?"ACK":String(y.b)})}),p+=`${T},${h} 
+`,x+=`${T},${o} ${T+s},${o} ${T+s},${r} `,p+=`${T+s},${h} ${T+s},${g} ${T+2*s},${g}`,x+=`${T+2*s},${r}`;let d=T+3*s+10,f=y=>"0x"+y.toString(16).toUpperCase().pa
+dStart(2,"0");return(0,m.jsxs)("div",{className:"lab-panel",children:[(0,m.jsx)(Ft,{label:"عنوان الجهاز (7 بت)",options:[39,60,104].map(y=>({value:String(y),lab
+el:f(y)})),value:String(t),onChange:y=>e(Number(y))}),(0,m.jsx)(Ft,{label:"البايت اللي هيتبعت",options:[0,85,165,255].map(y=>({value:String(y),label:f(y)})),val
+ue:String(l),onChange:y=>a(Number(y))}),(0,m.jsx)(Ft,{label:"العملية",options:[{value:"w",label:"كتابة (W)"},{value:"r",label:"قراءة (R)"}],value:n?"r":"w",onCh
+ange:y=>i(y==="r")}),(0,m.jsx)("div",{className:"lab-scroll",dir:"ltr",children:(0,m.jsxs)("svg",{viewBox:`0 0 ${d} 130`,width:d,height:"130",role:"img","aria-l
+abel":"شكل إشارتي SCL وSDA في I2C",children:[(0,m.jsx)("text",{x:"2",y:"10",fontSize:"10",fill:"#585254",children:"SCL (الساعة)"}),(0,m.jsx)("polyline",{points:
+x,fill:"none",stroke:"#585254",strokeWidth:"2"}),(0,m.jsx)("text",{x:"2",y:"75",fontSize:"10",fill:"#585254",children:"SDA (البيانات)"}),(0,m.jsx)("polyline",{p
+oints:p,fill:"none",stroke:"#0f766e",strokeWidth:"2"}),w.map((y,S)=>(0,m.jsx)("text",{x:y.x+s/2,y:"128",fontSize:"8",textAnchor:"middle",fill:"#585254",children
+:y.t},S))]})}),(0,m.jsx)("div",{className:"lab-result",dir:"ltr",children:(0,m.jsxs)("div",{children:["START → ",f(t)," (",u(t,7).join(""),") + ",n?"R(1)":"W(0)
+"," → ACK → ",f(l)," (",u(l,8).join(""),") → ACK → STOP"]})}),(0,m.jsx)("p",{className:"lab-note",children:"سلكين بس: SCL (الساعة) وSDA (البيانات). الماستر (الأ
+ردوينو) بيبدأ، يبعت عنوان الجهاز، والجهاز يرد ACK (بيشد الخط لصفر) لو موجود. البيانات بتتغير والساعة واطية وبتتقرا والساعة عالية. الرسم تعليمي مبسّط وبيسيب تفاص
+يل زي ضبط التوقيت."})]})}function bg(){let[t,e]=(0,K.useState)(2e3),[l,a]=(0,K.useState)(500),[n,i]=(0,K.useState)("80"),u=t/l/(Number(n)/100),[c,r]=(0,K.useSta
+te)(9),g=(c-4.2)/(l/1e3);return(0,m.jsxs)("div",{className:"lab-panel",children:[(0,m.jsx)(Ze,{label:"سعة البطارية",min:500,max:5e3,value:t,onChange:e,describe:
+h=>`${h} مللي أمبير ساعة`}),(0,m.jsx)(Ze,{label:"تيار الشحن",min:100,max:2e3,value:l,onChange:a,describe:h=>`${h} مللي أمبير`}),(0,m.jsx)(Ft,{label:"كفاءة الشحن
+ التقريبية",options:["70","80","90"].map(h=>({value:h,label:h+"٪"})),value:n,onChange:i}),(0,m.jsx)("div",{className:"lab-result",dir:"ltr",children:(0,m.jsxs)(
+"div",{children:["t ≈ Capacity / Current / efficiency = ",t," / ",l," / ",Number(n)/100," = ",(0,m.jsxs)("b",{children:[Pt(u,1)," h"]})]})}),(0,m.jsx)("p",{clas
+sName:"lab-note",children:"ده حساب تقريبي للوقت. تيار الشحن الآمن لبطارية ليثيوم عادةً حوالي نص السعة (٠٫٥C) أو أقل، لكن شوف ورقة بيانات بطاريتك. الشحن الحقيقي 
+لليثيوم بيحتاج دايرة شحن مخصوصة (زي TP4056) بتتحكم في الجهد (٤٫٢ فولت) والتيار، ومينفعش مقاومة لوحدها تعمل الشغلة دي، والحرارة والأمان مهمين جدًا."}),(0,m.jsx)(
+Ze,{label:"جهد مصدر الشحن",min:5,max:12,value:c,onChange:r,describe:h=>`${h} فولت`}),(0,m.jsx)("div",{className:"lab-result",dir:"ltr",children:(0,m.jsxs)("div"
+,{children:["لو بس بنتخيل مقاومة: R = (Vin − 4.2) / I = ",(0,m.jsxs)("b",{children:[Pt(g,1)," Ω"]})," (للتوضيح الرياضي فقط)"]})})]})}var Ur=[{n:"الكبّاس (Compre
+ssor)",t:"بيضغط غاز التبريد فيسخّن ويبقى ضغطه عالي.",c:"#ef4444"},{n:"المكثّف (Condenser)",t:"الغاز الساخن بيرمي حرارته للهوا بره، فيتحول لسائل.",c:"#f59e0b"},{
+n:"صمام التمدد / الكابيلاري",t:"السائل بيعدّي من فتحة ضيقة، فضغطه وحرارته بيقلوا قوي.",c:"#3b82f6"},{n:"المبخّر (Evaporator)",t:"السائل البارد بيسحب حرارة الأوض
+ة ويتحول غاز، وده اللي بيبرّد الهوا. وبعدين يرجع للكبّاس.",c:"#22c55e"}];function pg(){let[t,e]=(0,K.useState)(0);return(0,m.jsxs)("div",{className:"lab-panel",
+children:[(0,m.jsxs)("svg",{viewBox:"0 0 300 150",className:"lab-svg",role:"img","aria-label":"دورة التبريد",children:[Ur.map((l,a)=>{let n=[[150,20],[250,75],[
+150,130],[50,75]][a],i=[[250,75],[150,130],[50,75],[150,20]][a];return(0,m.jsxs)("g",{onClick:()=>e(a),style:{cursor:"pointer"},children:[(0,m.jsx)("line",{x1:n
+[0],y1:n[1],x2:i[0],y2:i[1],stroke:"#585254",strokeWidth:"2",markerEnd:"none"}),(0,m.jsx)("circle",{cx:n[0],cy:n[1],r:t===a?17:13,fill:l.c,opacity:t===a?1:.5,st
+roke:"#251f21"}),(0,m.jsx)("text",{x:n[0],y:n[1]+4,textAnchor:"middle",fontSize:"11",fill:"#fff",children:a+1})]},a)}),(0,m.jsx)("text",{x:"150",y:"80",textAnch
+or:"middle",fontSize:"11",fill:"#585254",children:"اضغط على رقم"})]}),(0,m.jsx)(Ft,{label:"المرحلة",options:Ur.map((l,a)=>({value:String(a),label:String(a+1)}))
+,value:String(t),onChange:l=>e(Number(l))}),(0,m.jsxs)("div",{className:"lab-result",children:[(0,m.jsx)("b",{children:Ur[t].n}),(0,m.jsx)("br",{}),Ur[t].t]}),(
+0,m.jsx)("p",{className:"lab-note",children:"ده شرح مبسّط للدورة وليس محاكاة فيزيائية. شغل التكييف الحقيقي (غاز، ضغوط، كهربا قوية) خطر ولازم تدريب عملي مع فني م
+تمرس."})]})}function xg({items:t}){let[e,l]=(0,K.useState)({});return(0,m.jsx)("div",{className:"lab-quiz",children:t.map((a,n)=>(0,m.jsxs)("div",{className:"la
+b-q",children:[(0,m.jsxs)("div",{className:"lab-qt",children:[n+1,". ",a.q]}),(0,m.jsx)("div",{className:"lab-opts",children:a.options.map((i,u)=>{let r=e[n]===
+u?u===a.answer?"is-right":"is-wrong":"";return(0,m.jsx)("button",{type:"button",className:"lab-opt "+r,onClick:()=>l(o=>({...o,[n]:u})),children:i},u)})}),e[n]!
+==void 0&&(0,m.jsxs)("div",{className:"lab-why",children:[e[n]===a.answer?"صح ✔ ":"مش دقيق. ",a.why]})]},n))})}var il={"B+":{x:40,y:50,label:"+"},"B-":{x:40,y:1
+50,label:"−"},S1:{x:120,y:30,label:""},S2:{x:200,y:30,label:""},R1:{x:120,y:90,label:""},R2:{x:200,y:90,label:""},A:{x:120,y:160,label:"+"},K:{x:200,y:160,label
+:"−"}},Sg=Object.keys(il),Kp=[["B+","S1"],["S2","R1"],["R2","A"],["K","B-"]],Jp=470;function Wp(t,e,l=!1){let a={};Sg.forEach(f=>{a[f]=f});let n=f=>a[f]===f?f:a
+[f]=n(a[f]);t.forEach(([f,y])=>{a[n(f)]=n(y)});let i=f=>n(f),u=[];e&&u.push({from:i("S1"),to:i("S2"),kind:"sw"},{from:i("S2"),to:i("S1"),kind:"sw"}),u.push({fro
+m:i("R1"),to:i("R2"),kind:"res"},{from:i("R2"),to:i("R1"),kind:"res"}),l||u.push({from:i("A"),to:i("K"),kind:"led"},{from:i("K"),to:i("A"),kind:"ledrev"});let c
+=i("B+"),r=i("B-"),o=l?" (الـ LED محروقة: شيلها وركّب واحدة جديدة)":"";if(c===r)return{code:"short",msg:"قصر دايرة! السالب والموجب متوصلين مباشرة بسلك. في الحقي
+قي ده بيسخّن البطارية ويحرقها. فك السلك ده."};let g=[],h=(f,y,S)=>{if(f===r){g.push(S);return}u.forEach(C=>{C.from===f&&!y.has(C.to)&&h(C.to,new Set([...y,C.to]
+),[...S,C])})};h(c,new Set([c]),[]);let s=(f,y)=>f.some(S=>S.kind===y);return g.find(f=>s(f,"led")&&s(f,"res"))?{code:"lit",msg:`اشتغلت! التيار حوالي ${Pt(7/Jp*
+1e3,1)} مللي أمبير، وده آمن للـ LED.`}:g.find(f=>s(f,"led")&&!s(f,"res"))?{code:"burnt",msg:"الـ LED اتحرقت! مفيش مقاومة تحدّ التيار. ركّب المقاومة في المسار."}
+:g.find(f=>!s(f,"res")&&!s(f,"led"))?{code:"short",msg:"قصر دايرة: المسار ده مفيهوش حِمل (مقاومة أو LED) خالص."}:g.find(f=>s(f,"res"))?{code:"resonly",msg:"التي
+ار ماشي في المقاومة بس، وملوش LED. وصّل الـ LED في المسار."}:g.find(f=>s(f,"ledrev"))?{code:"rev",msg:"الـ LED متوصلة بالعكس. الطرف + (الأنود) لازم ناحية موجب ا
+لبطارية."}:!e&&t.length>=3?{code:"open",msg:"الدايرة مفتوحة، مفيش تيار. جرّب تقفل المفتاح (ON) لو الأسلاك كاملة."}:l?{code:"dead",msg:"الـ LED محروقة ومبقتش بتش
+تغل. شيلها وحطها في السلة، وركّب واحدة جديدة من المخزن."}:{code:"open",msg:"الدايرة مفتوحة، مفيش تيار. كمّل الأسلاك: البطارية + ← مفتاح ← مقاومة ← LED ← البطاري
+ة −."}}var fg=[{id:"meter",name:"ملتيميتر",live:!0,t:"بيقيس الفولت والتيار والمقاومة. في الورشة دي اختاره وبعدين اقيس على القطع.",s:"قبل ما تقيس تيار، اتأكد إن 
+الجهاز على الوضع الصح."},{id:"screw",name:"مفك",live:!1,t:"لربط وفك مسامير الكلمات (terminals) وأغطية الأجهزة.",s:"افصل الكهربا قبل ما تفتح أي جهاز."},{id:"wren
+ch",name:"مفتاح ربط",live:!1,t:"للصواميل والوصلات الميكانيكية.",s:"ما تستخدمش عزم زيادة، ممكن تكسر الوصلة."},{id:"cutter",name:"قصّاصة أسلاك",live:!1,t:"لقص وتع
+رية الأسلاك قبل التوصيل.",s:"اقص السلك وهو مفصول عن الكهربا."},{id:"solder",name:"كاوية لحام",live:!1,t:"لتثبيت القطع الإلكترونية على اللوحة.",s:"سخونتها حوالي 
+٣٥٠ درجة، حطها على الحامل دايمًا."},{id:"tape",name:"شريط عازل",live:!1,t:"لعزل الوصلات المكشوفة.",s:"العزل مش بديل عن الوصلة الصح."}],$p=[{n:"بطارية ٩ فولت",on
+:!0},{n:"مفتاح",on:!0},{n:"مقاومة ٤٧٠ أوم",on:!0},{n:"LED أحمر",on:!0},{n:"سيرفو بنصل (في معمل أردوينو)",on:!0},{n:"محرك DC",on:!1},{n:"ريلاي",on:!1},{n:"ترانزس
+تور",on:!1}];function Ng(){let[t,e]=(0,K.useState)([]),[l,a]=(0,K.useState)(null),[n,i]=(0,K.useState)(!0),[u,c]=(0,K.useState)("meter"),[r,o]=(0,K.useState)(""
+),[g,h]=(0,K.useState)(!1),[s,p]=(0,K.useState)(3),[x,T]=(0,K.useState)(0),[w,d]=(0,K.useState)(!1),[f,y]=(0,K.useState)(!1),[S,C]=(0,K.useState)(!1),G=Wp(t,n,g
+||w);G.code==="short"&&!f&&setTimeout(()=>{y(!0),C(!0),Uu(),setTimeout(()=>C(!1),3e3)},300);let U=f?{code:"bdead",msg:"البطارية باظت بعد القصر (انفجار كارتوني).
+ ليه؟ السلك وصّل الموجب بالسالب من غير أي حِمل، فالتيار بقى ضخم وسخّن البطارية وانفجرت. فك الأسلاك وركّب بطارية جديدة، وما تعملش كده في الحقيقي أبدًا."}:G;U.cod
+e==="burnt"&&!g&&!w&&setTimeout(()=>h(!0),0);let _=U.code==="burnt"?{...U,msg:U.msg+" (طلع دخان 💨)"}:U,X=B=>{if(l===null){a(B);return}if(l===B){a(null);return}l
+et P=t.findIndex(([$,Nt])=>$===l&&Nt===B||$===B&&Nt===l);e($=>P>=0?$.filter((Nt,Kt)=>Kt!==P):[...$,[l,B]]),a(null)},L=fg.find(B=>B.id===u),z=_.code==="lit"||_.c
+ode==="resonly"?9-(_.code==="lit"?2:0):0,k=B=>{o(B==="bat"?"البطارية: ٩٫٠ فولت":B==="res"?`على المقاومة: ${Pt(z,1)} فولت`:`على الـ LED: ${_.code==="lit"?"٢٫٠ فو
+لت (تقريبي)":_.code==="burnt"?"٠ فولت (محروقة)":"٠ فولت"}`)},Y=_.code==="lit";return(0,m.jsxs)("div",{className:"lab-panel"+(S?" lab-shake":""),children:[(0,m.j
+sx)("div",{className:"lab-label",children:"قطع الورشة"}),(0,m.jsx)("ul",{className:"lab-chips",children:$p.map(B=>(0,m.jsxs)("li",{className:B.on?"is-live":"",c
+hildren:[B.n,B.on?"":" (قريبًا)"]},B.n))}),(0,m.jsx)("div",{className:"lab-label",children:"على الطاولة: وصّل الأسلاك (اضغط طرفين)"}),(0,m.jsxs)("svg",{viewBox:
+"0 0 260 190",className:"lab-svg",role:"group","aria-label":"طاولة التوصيل",children:[(0,m.jsx)("rect",{x:"1",y:"1",width:"258",height:"188",rx:"8",fill:"#fafaf
+9",stroke:"#eae9ea"}),(0,m.jsx)("rect",{x:"20",y:"40",width:"40",height:"120",rx:"4",fill:f?"#44403c":"#f4efec",stroke:"#251f21"}),S&&(0,m.jsx)(Lu,{x:75,y:100,s
+ize:48}),f&&!S&&(0,m.jsx)(wu,{x:40,y:34}),(0,m.jsx)("text",{x:"40",y:"104",textAnchor:"middle",fontSize:"10",fill:f?"#fff":"#251f21",children:"٩V"}),(0,m.jsx)("
+rect",{x:"130",y:"18",width:"60",height:"24",rx:"3",fill:"#f4efec",stroke:"#251f21"}),(0,m.jsxs)("text",{x:"160",y:"34",textAnchor:"middle",fontSize:"10",childr
+en:["مفتاح ",n?"ON":"OFF"]}),(0,m.jsx)("rect",{x:"130",y:"78",width:"60",height:"24",rx:"3",fill:"#f4efec",stroke:"#251f21"}),(0,m.jsx)("text",{x:"160",y:"94",t
+extAnchor:"middle",fontSize:"10",children:"٤٧٠Ω"}),!w&&(0,m.jsx)("circle",{cx:"160",cy:"160",r:"20",fill:g?"#251f21":"#ef4444",opacity:Y||g?1:.15,stroke:"#251f2
+1"}),w&&(0,m.jsx)("text",{x:"160",y:"164",textAnchor:"middle",fontSize:"10",fill:"#585254",children:"(مكان الـ LED فاضي)"}),g&&!w&&(0,m.jsx)(wu,{x:160,y:138}),Y
+&&(0,m.jsx)("circle",{cx:"160",cy:"160",r:"30",fill:"#ef4444",opacity:"0.25"}),t.map(([B,P],$)=>{let Nt=il[B],Kt=il[P],la=(Nt.x+Kt.x)/2,Ke=(Nt.y+Kt.y)/2,ul=Kt.x
+-Nt.x,j=Kt.y-Nt.y,ot=Math.hypot(ul,j)||1,At=22,ft=la-j/ot*At,cl=Ke+ul/ot*At;return(0,m.jsx)("path",{d:`M${Nt.x},${Nt.y} Q${ft},${cl} ${Kt.x},${Kt.y}`,fill:"none
+",stroke:"#0f766e",strokeWidth:"3",strokeLinecap:"round"},$)}),Sg.map(B=>(0,m.jsxs)("g",{role:"button",tabIndex:0,"aria-label":`طرف ${B}`,style:{cursor:"pointer
+"},onClick:()=>X(B),onKeyDown:P=>{(P.key==="Enter"||P.key===" ")&&(P.preventDefault(),X(B))},children:[(0,m.jsx)("circle",{cx:il[B].x,cy:il[B].y,r:"16",fill:"tr
+ansparent"}),(0,m.jsx)("circle",{cx:il[B].x,cy:il[B].y,r:"7",fill:l===B?"#0f766e":"#fff",stroke:"#251f21",strokeWidth:"2"}),il[B].label&&(0,m.jsx)("text",{x:il[
+B].x,y:il[B].y-11,textAnchor:"middle",fontSize:"11",fill:"#251f21",children:il[B].label})]},B))]}),(0,m.jsxs)("div",{className:"lab-btns",children:[(0,m.jsxs)("
+button",{type:"button",className:"lab-opt",onClick:()=>i(B=>!B),children:["المفتاح: ",n?"شغّال (ON)":"مقفول (OFF)"]}),(0,m.jsx)("button",{type:"button",classNam
+e:"lab-opt",onClick:()=>{e([]),a(null)},children:"امسح الأسلاك"}),(0,m.jsx)("button",{type:"button",className:"lab-opt",onClick:()=>{e(Kp),a(null)},children:"ور
+يني الحل"})]}),f&&(0,m.jsx)("div",{className:"lab-btns",children:(0,m.jsx)("button",{type:"button",className:"lab-opt",onClick:()=>{y(!1),e([]),a(null)},childre
+n:"ركّب بطارية جديدة (وامسح الأسلاك)"})}),(0,m.jsx)("p",{className:"lab-verdict is-"+(f||g&&!w?"burnt":_.code),role:"status",children:g&&!w&&_.code!=="burnt"?"ا
+لـ LED محروقة ومبقتش بتشتغل. شيلها وركّب واحدة جديدة.":_.msg}),(0,m.jsxs)("div",{className:"lab-btns",children:[!w&&(0,m.jsxs)("button",{type:"button",className
+:"lab-opt",onClick:()=>{d(!0),g?(T(B=>B+1),h(!1)):p(B=>B+1)},children:["شيل الـ LED",g?" (ارميها في السلة)":" (رجّعها المخزن)"]}),w&&(0,m.jsx)("button",{type:"b
+utton",className:"lab-opt",disabled:s<1,onClick:()=>{p(B=>B-1),d(!1),h(!1)},children:"ركّب LED من المخزن"}),(0,m.jsxs)("span",{className:"lab-stock",children:["
+المخزن: ",(0,m.jsx)("bdi",{children:s})," LED · السلة: ",(0,m.jsx)("bdi",{children:x})," محروقة"]})]}),(0,m.jsx)("div",{className:"lab-label",children:"العدّة (
+اختار أداة)"}),(0,m.jsx)("div",{className:"lab-btns",children:fg.map(B=>(0,m.jsx)("button",{type:"button",className:"lab-opt "+(u===B.id?"is-right":""),onClick:
+()=>{c(B.id),o("")},children:B.name},B.id))}),(0,m.jsxs)("div",{className:"lab-result",children:[(0,m.jsx)("b",{children:L.name}),": ",L.t,(0,m.jsx)("br",{}),"ت
+نبيه أمان: ",L.s,!L.live&&(0,m.jsxs)(m.Fragment,{children:[(0,m.jsx)("br",{}),(0,m.jsx)("i",{children:"الأداة دي للتعريف بس في النسخة دي، مش بتتفاعل مع الطاولة.
+"})]})]}),u==="meter"&&(0,m.jsxs)("div",{className:"lab-btns",children:[(0,m.jsx)("button",{type:"button",className:"lab-opt",onClick:()=>k("bat"),children:"قيس
+ البطارية"}),(0,m.jsx)("button",{type:"button",className:"lab-opt",onClick:()=>k("res"),children:"قيس المقاومة"}),(0,m.jsx)("button",{type:"button",className:"l
+ab-opt",onClick:()=>k("led"),children:"قيس الـ LED"})]}),u==="meter"&&r&&(0,m.jsx)("div",{className:"lab-result",role:"status",children:(0,m.jsx)("b",{children:
+r})}),(0,m.jsx)("p",{className:"lab-note",children:"المحاكاة هنا منطقية (اتصال وقطبية وقصر)، مش فيزيائية كاملة. الفك والتركيب بالمفك والمفتاح في درس «فك وتركيب 
+موتور»."})]})}var Ou=[{id:"bulb",name:"لمبة",rated:2,color:"#facc15",stock:3,run:"بتنور"},{id:"led",name:"LED",rated:2,color:"#ef4444",stock:3,run:"بتنور"},{id:
+"motor",name:"محرك DC",rated:6,color:"#60a5fa",stock:2,run:"بيلف"},{id:"buzzer",name:"جرس (Buzzer)",rated:5,color:"#a78bfa",stock:2,run:"بيرنّ"},{id:"fan",name:
+"مروحة",rated:12,color:"#34d399",stock:2,run:"بتلف"},{id:"cap",name:"مكثف",rated:16,color:"#fbbf24",stock:2,run:"بيشحن"}];function Tg(){let[t,e]=(0,K.useState)(
+"bulb"),[l,a]=(0,K.useState)("2"),[n,i]=(0,K.useState)(!1),[u,c]=(0,K.useState)({}),[r,o]=(0,K.useState)({}),[g,h]=(0,K.useState)(Object.fromEntries(Ou.map(L=>[
+L.id,L.stock]))),[s,p]=(0,K.useState)({}),x=Ou.find(L=>L.id===t),T=!!u[t],w=!!r[t],d=u[t]==="boom",f=Number(l),y=f/x.rated,S=n&&f>x.rated?(f-x.rated)/.02:0,C=n&
+&f>x.rated,G=!C&&f>x.rated*1.25;G&&!T&&!w&&setTimeout(()=>{c(L=>({...L,[t]:y>=3?"boom":"smoke"})),y>=3&&Uu()},400);let U=!T&&!w&&!G,_=C?1:_u(y,0,1),X=w?"مكان ال
+قطعة فاضي. ركّب واحدة من المخزن.":d?`${x.name} انفجرت 💥💥 (كارتون، مش حقيقي). ليه؟ الفولت (${f}V) أكتر من ٣ أضعاف المقرر (${x.rated}V)، والدايرة مقفولة، فالتيار 
+والحرارة زادوا فجأة والقطعة اتفجرت. شيلها وارمها في السلة، وركّب جديدة، وقلّل الفولت أو ضيف مقاومة حماية.`:T?`${x.name} احترقت 💥 ليه؟ الفولت (${f}V) أعلى من الم
+قرر ليها (${x.rated}V)، والدايرة مقفولة فالتيار مشي فيها زيادة وسخّنها وطلع دخان. الحل: شيلها ورميها في السلة، ركّب جديدة، وقلّل الفولت أو ضيف مقاومة حماية.`:C?
+`المقاومة ${Math.round(S)} أوم بتاخد الفولت الزيادة، فالـ${x.name} شغالة آمنة.`:G?"خطر! الفولت أعلى من المقرر بكتير... القطعة هتحترق.":y>1.02?"الفولت أعلى شوية 
+من المقرر. شغالة بس عمرها هيقل.":y<.5?`الفولت قليل (أقل من نص المقرر). ${x.name} مش هتشتغل كويس.`:`الفولت مناسب. ${x.name} ${x.run} عادي.`;return(0,m.jsxs)("div
+",{className:"lab-panel"+(d&&!w?" lab-shake":""),children:[(0,m.jsx)(Ft,{label:"القطعة (المقرر ليها)",options:Ou.map(L=>({value:L.id,label:`${L.name} ${L.rated}
+V`})),value:t,onChange:e}),(0,m.jsxs)("svg",{viewBox:"0 0 260 130",className:"lab-svg",role:"img","aria-label":`${x.name} متوصلة ببطارية`,children:[(0,m.jsx)("r
+ect",{x:"20",y:"40",width:"40",height:"60",rx:"4",fill:"#f4efec",stroke:"#251f21"}),(0,m.jsxs)("text",{x:"40",y:"75",textAnchor:"middle",fontSize:"12",children:
+[f,"V"]}),(0,m.jsx)("path",{d:"M60,55 H120 M60,85 H120 M200,70 H230 V110 H40 V100",fill:"none",stroke:"#585254",strokeWidth:"2"}),C&&(0,m.jsxs)(m.Fragment,{chil
+dren:[(0,m.jsx)("rect",{x:"120",y:"45",width:"40",height:"20",fill:"#fff",stroke:"#251f21"}),(0,m.jsxs)("text",{x:"140",y:"59",textAnchor:"middle",fontSize:"9",
+children:[Math.round(S),"Ω"]})]}),!w&&(0,m.jsx)("circle",{cx:"170",cy:"70",r:"24",fill:T?"#251f21":x.color,opacity:T?1:.15+.85*_,stroke:"#251f21",strokeWidth:"2
+"}),!w&&!T&&_>.3&&(0,m.jsx)("circle",{cx:"170",cy:"70",r:"36",fill:x.color,opacity:.25*_}),w&&(0,m.jsx)("text",{x:"170",y:"74",textAnchor:"middle",fontSize:"10"
+,fill:"#585254",children:"فاضي"}),T&&!w&&!d&&(0,m.jsx)(wu,{x:170,y:42}),d&&!w&&(0,m.jsx)(Lu,{x:170,y:70,size:50})]}),(0,m.jsx)(Ft,{label:"جهد البطارية",options:
+["1.5","2","5","9","12","24","48"].map(L=>({value:L,label:L+" فولت"})),value:l,onChange:a}),(0,m.jsxs)("div",{className:"lab-btns",children:[(0,m.jsxs)("button"
+,{type:"button",className:"lab-opt "+(n?"is-right":""),onClick:()=>i(L=>!L),children:["مقاومة حماية: ",n?"موجودة":"مفيش"]}),!w&&(0,m.jsxs)("button",{type:"butto
+n",className:"lab-opt",onClick:()=>{o(L=>({...L,[t]:!0})),T?(p(L=>({...L,[t]:(L[t]||0)+1})),c(L=>({...L,[t]:!1}))):h(L=>({...L,[t]:L[t]+1}))},children:["شيل ",x
+.name,T?" (للسلة)":" (للمخزن)"]}),w&&(0,m.jsxs)("button",{type:"button",className:"lab-opt",disabled:g[t]<1,onClick:()=>{h(L=>({...L,[t]:L[t]-1})),o(L=>({...L,[
+t]:!1})),c(L=>({...L,[t]:!1}))},children:["ركّب ",x.name," جديدة"]})]}),(0,m.jsx)("p",{className:"lab-verdict "+(T?"is-burnt":G?"is-short":U&&y>=.5?"is-lit":"")
+,role:"status",children:X}),(0,m.jsx)("div",{className:"lab-result",children:(0,m.jsxs)("span",{className:"lab-stock",children:["المخزن: ",Ou.map(L=>`${L.name} 
+${g[L.id]}`).join(" · "),(0,m.jsx)("br",{}),"السلة (محروق): ",Ou.filter(L=>s[L.id]).map(L=>`${L.name} ${s[L.id]}`).join(" · ")||"فاضية"]})}),(0,m.jsx)("p",{clas
+sName:"lab-note",children:"القاعدة المبسّطة هنا: أي قطعة بتحترق (دخان) لو الفولت عليها أعلى من ١٫٢٥ ضعف المقرر من غير مقاومة حماية، ولو زاد عن ٣ أضعاف بتنفجر بت
+أثير كارتوني. المقاومة بتتحسب لتيار ٢٠ مللي أمبير (مناسبة للمبة/LED، مش لمحرك أو مروحة بتحتاج تيار أكبر). القطع الحقيقية بتختلف، وده تقريب تعليمي."})]})}var e0=
+[{n:"السحب (Intake)",t:"المكبس بينزل وصمام السحب مفتوح، فبيدخل خليط هوا وبنزين."},{n:"الضغط (Compression)",t:"الصمامات مقفولة والمكبس بيطلع ويضغط الخليط."},{n:"
+الاحتراق / القدرة (Power)",t:"شمعة الإشعال بتولّع الخليط فينفجر ويدفع المكبس لتحت. ده الشوط اللي بيدّي قوة."},{n:"العادم (Exhaust)",t:"المكبس بيطلع وصمام العادم
+ مفتوح فبيطرد الغازات."}];function Eg(){let[t,e]=(0,K.useState)(0),l=[95,35,95,35];return(0,m.jsxs)("div",{className:"lab-panel",children:[(0,m.jsxs)("svg",{vie
+wBox:"0 0 200 140",className:"lab-svg",role:"img","aria-label":"مكبس في اسطوانة موتور",children:[(0,m.jsx)("rect",{x:"70",y:"20",width:"60",height:"105",fill:"#
+f4efec",stroke:"#251f21",strokeWidth:"2"}),t===2&&(0,m.jsx)("rect",{x:"72",y:"22",width:"56",height:"30",fill:"#f59e0b",opacity:"0.7"}),(0,m.jsx)("rect",{x:"72"
+,y:l[t]-10+20,width:"56",height:"14",fill:"#a8a29e",stroke:"#251f21",style:{transition:"all .4s"}}),(0,m.jsx)("line",{x1:"100",y1:l[t]+24,x2:"100",y2:"135",stro
+ke:"#251f21",strokeWidth:"3"}),(0,m.jsx)("text",{x:"100",y:"14",textAnchor:"middle",fontSize:"10",fill:"#585254",children:"شمعة"})]}),(0,m.jsx)(Ft,{label:"الشوط
+",options:e0.map((n,i)=>({value:String(i),label:String(i+1)})),value:String(t),onChange:n=>e(Number(n))}),(0,m.jsxs)("div",{className:"lab-result",children:[(0,
+m.jsx)("b",{children:e0[t].n}),(0,m.jsx)("br",{}),e0[t].t]}),(0,m.jsx)("p",{className:"lab-note",children:"ده رسم توضيحي لموتور بنزين رباعي الأشواط، مش محاكاة ح
+قيقية لعربية. وفك وتركيب الموتور الحقيقي محتاج عدّة وتدريب عملي."})]})}var Ru=[{id:"power",name:"افصل الكهربا (الفيشة)",tool:"hand",detail:"أول خطوة دايمًا."},{
+id:"screws",name:"مسامير الغطاء",tool:"screw",detail:"٤ مسامير بتتفك بمفك."},{id:"cover",name:"الغطاء",tool:"hand",detail:"بيتشال باليد بعد المسامير."},{id:"nut
+",name:"صامولة المحور",tool:"wrench",detail:"بتتفك بمفتاح ربط."},{id:"rotor",name:"الدوّار (Rotor)",tool:"hand",detail:"بيتشال باليد بعد الصامولة."}],Lr=[{id:"h
+and",name:"إيد"},{id:"screw",name:"مفك"},{id:"wrench",name:"مفتاح ربط"},{id:"cutter",name:"قصّاصة"}];function Mg(){let[t,e]=(0,K.useState)([]),[l,a]=(0,K.useSta
+te)("hand"),[n,i]=(0,K.useState)("ابدأ: اختار أداة، وبعدين اضغط على الجزء اللي عايز تفكّه."),[u,c]=(0,K.useState)(!1),r=Ru.filter(x=>!t.includes(x.id)),o=r[0],g
+=x=>{if(x.id!=="power"&&!t.includes("power")){c(!0),Uu(),i("⚡ صدمة (كارتون)! حاولت تفك والكهربا لسه موصّلة. في الحقيقي ده خطر على حياتك. افصل الكهربا الأول.");r
+eturn}if(x.id!==o.id){i(`مينفعش تفك "${x.name}" دلوقتي. لازم تفك "${o.name}" الأول (الترتيب مهم).`);return}if(l!==x.tool){let T=Lr.find(w=>w.id===x.tool).name;i
+(`الأداة غلط. "${x.name}" محتاجة: ${T}. الأداة المختارة: ${Lr.find(w=>w.id===l).name}.`);return}e(T=>[...T,x.id]),c(!1),i(`تمام، فكّيت "${x.name}".`)},h=x=>{let
+ T=t[t.length-1];if(x!==T){i("التركيب بالعكس: ركّب آخر جزء اتفك الأول.");return}let w=Ru.find(d=>d.id===x);if(l!==w.tool){i(`لتركيب "${w.name}" محتاج: ${Lr.find
+(d=>d.id===w.tool).name}.`);return}e(d=>d.slice(0,-1)),i(`ركّبت "${w.name}".`)},s=x=>!t.includes(x),p=t.length===Ru.length;return(0,m.jsxs)("div",{className:"la
+b-panel"+(u?" lab-shake":""),children:[(0,m.jsxs)("svg",{viewBox:"0 0 300 170",className:"lab-svg",role:"img","aria-label":"موتور صغير بغطاء ومسامير وصامولة",ch
+ildren:[(0,m.jsx)("rect",{x:"40",y:"110",width:"220",height:"40",rx:"6",fill:"#d6d3d1",stroke:"#251f21",strokeWidth:"2"}),s("rotor")&&(0,m.jsx)("circle",{cx:"15
+0",cy:"80",r:"32",fill:"#93c5fd",stroke:"#251f21",strokeWidth:"2"}),s("nut")&&(0,m.jsx)("polygon",{points:"150,66 162,73 162,87 150,94 138,87 138,73",fill:"#9ca
+3af",stroke:"#251f21",strokeWidth:"2"}),s("cover")&&(0,m.jsx)("rect",{x:"85",y:"40",width:"130",height:"70",rx:"10",fill:"#fca5a5",stroke:"#251f21",strokeWidth:
+"2"}),s("screws")&&[[95,50],[205,50],[95,100],[205,100]].map((x,T)=>s("cover")&&(0,m.jsx)("circle",{cx:x[0],cy:x[1],r:"5",fill:"#6b7280",stroke:"#251f21"},T)),(
+0,m.jsx)("text",{x:"150",y:"165",textAnchor:"middle",fontSize:"10",fill:"#585254",children:s("power")?"الكهربا: موصّلة ⚡":"الكهربا: مفصولة ✔"}),u&&(0,m.jsx)(Lu,
+{x:150,y:80,size:46})]}),(0,m.jsx)("div",{className:"lab-label",children:"اختار الأداة"}),(0,m.jsx)("div",{className:"lab-btns",children:Lr.map(x=>(0,m.jsx)("bu
+tton",{type:"button",className:"lab-opt "+(l===x.id?"is-right":""),onClick:()=>a(x.id),children:x.name},x.id))}),(0,m.jsx)("div",{className:"lab-label",children
+:"على الجهاز (اضغط للفك)"}),(0,m.jsxs)("div",{className:"lab-btns",children:[r.slice().reverse().map(x=>(0,m.jsx)("button",{type:"button",className:"lab-opt",on
+Click:()=>g(x),children:x.name},x.id)),r.length===0&&(0,m.jsx)("span",{className:"lab-stock",children:"كله اتفك"})]}),(0,m.jsx)("div",{className:"lab-label",chi
+ldren:"في الصينية (اضغط للتركيب بالعكس)"}),(0,m.jsxs)("div",{className:"lab-btns",children:[t.slice().reverse().map(x=>(0,m.jsx)("button",{type:"button",classNa
+me:"lab-opt",onClick:()=>h(x),children:Ru.find(T=>T.id===x).name},x)),t.length===0&&(0,m.jsx)("span",{className:"lab-stock",children:"فاضية"})]}),(0,m.jsxs)("p"
+,{className:"lab-verdict "+(u?"is-burnt":p?"is-lit":""),role:"status",children:[n,p&&t.length===Ru.length?" كده فكّيته كله. دلوقتي ركّبه بالعكس.":"",t.length===
+0&&!u&&n.startsWith("تمام، ركّبت")?" رجع الجهاز كامل ✔":""]}),(0,m.jsx)("p",{className:"lab-note",children:"دي لعبة ترتيب وأدوات: بتتعلم تفصل الكهربا الأول، وتخ
+تار الأداة الصح، وتفك وتركّب بالترتيب. جهاز تعليمي مبسّط، مش موديل لجهاز حقيقي."})]})}var sg=[{id:"lamp",name:"لمبة LED",w:10},{id:"fan",name:"مروحة",w:60},{id:
+"fridge",name:"تلاجة",w:150},{id:"wash",name:"غسالة",w:500},{id:"iron",name:"مكواة",w:1200},{id:"heater",name:"سخان",w:2e3}];function Ag(){let[t,e]=(0,K.useStat
+e)({lamp:!0}),[l,a]=(0,K.useState)("16"),n=220,i=sg.filter(r=>t[r.id]).reduce((r,o)=>r+o.w,0),u=i/n,c=u>Number(l);return(0,m.jsxs)("div",{className:"lab-panel",
+children:[(0,m.jsx)("div",{className:"lab-label",children:"شغّل الأجهزة (على دايرة واحدة 220 فولت)"}),(0,m.jsx)("div",{className:"lab-btns",children:sg.map(r=>(
+0,m.jsxs)("button",{type:"button",className:"lab-opt "+(t[r.id]?"is-right":""),onClick:()=>e(o=>({...o,[r.id]:!o[r.id]})),children:[r.name," ",(0,m.jsxs)("bdi",
+{children:[r.w,"W"]})]},r.id))}),(0,m.jsx)(Ft,{label:"قاطع الحماية (أمبير)",options:["6","10","16","20","32"].map(r=>({value:r,label:r+"A"})),value:l,onChange:a
+}),(0,m.jsxs)("svg",{viewBox:"0 0 260 90",className:"lab-svg",role:"img","aria-label":"قاطع حماية",children:[(0,m.jsx)("rect",{x:"90",y:"10",width:"80",height:"
+70",rx:"8",fill:"#f4efec",stroke:"#251f21",strokeWidth:"2"}),(0,m.jsx)("rect",{x:"120",y:c?50:20,width:"20",height:"25",rx:"3",fill:c?"#ef4444":"#16a34a",stroke
+:"#251f21"}),(0,m.jsxs)("text",{x:"130",y:"74",textAnchor:"middle",fontSize:"10",children:[c?"فصل":"شغّال"," ",l,"A"]})]}),(0,m.jsx)("div",{className:"lab-resul
+t",dir:"ltr",children:(0,m.jsxs)("div",{children:["P = ",(0,m.jsxs)("b",{children:[i," W"]})," · I = P / V = ",i," / ",n," = ",(0,m.jsxs)("b",{children:[Pt(u,1)
+," A"]})]})}),(0,m.jsx)("p",{className:"lab-verdict "+(c?"is-burnt":"is-lit"),role:"status",children:c?`القاطع فصل! التيار (${Pt(u,1)}A) أعلى من قدرة القاطع (${
+l}A). ده شغله: بيفصل قبل ما الأسلاك تسخن وتولّع. قلّل الأحمال.`:`التيار ${Pt(u,1)}A تحت حد القاطع ${l}A. تمام.`}),(0,m.jsx)("p",{className:"lab-note",children:'
+ملحوظة أمان: ما تكبّرش القاطع عشان "ما يفصلش". القاطع لازم يتناسب مع سمك السلك. تركيب الكهربا الحقيقية بيتعمل بمعرفة كهربائي مؤهل. القيم هنا للتعليم.'})]})}func
+tion Cg(){let[t,e]=(0,K.useState)(12),[l,a]=(0,K.useState)(36),[n,i]=(0,K.useState)(300),[u,c]=(0,K.useState)(2),r=n*t/l,o=u*l/t,g=8+t*1.2,h=8+l*1.2,s=_u(8e3/n,
+.2,8),p=_u(8e3/r,.2,40),x=20+g,T=x+g+h+2,w=T+h+20;return(0,m.jsxs)("div",{className:"lab-panel",children:[(0,m.jsxs)("svg",{viewBox:`0 0 ${w} 150`,className:"la
+b-svg",role:"img","aria-label":"ترسين متعشقين",children:[(0,m.jsxs)("g",{children:[(0,m.jsx)("circle",{cx:x,cy:"75",r:g,fill:"#bfdbfe",stroke:"#251f21",strokeWi
+dth:"4",strokeDasharray:"4 3"}),(0,m.jsx)("line",{x1:x,y1:75-g+6,x2:x,y2:"75",stroke:"#251f21",strokeWidth:"3",children:(0,m.jsx)("animateTransform",{attributeN
+ame:"transform",type:"rotate",from:`0 ${x} 75`,to:`360 ${x} 75`,dur:s+"s",repeatCount:"indefinite"})})]}),(0,m.jsxs)("g",{children:[(0,m.jsx)("circle",{cx:T,cy:
+"75",r:h,fill:"#fecaca",stroke:"#251f21",strokeWidth:"4",strokeDasharray:"4 3"}),(0,m.jsx)("line",{x1:T,y1:75-h+6,x2:T,y2:"75",stroke:"#251f21",strokeWidth:"3",
+children:(0,m.jsx)("animateTransform",{attributeName:"transform",type:"rotate",from:`360 ${T} 75`,to:`0 ${T} 75`,dur:p+"s",repeatCount:"indefinite"})})]})]}),(0
+,m.jsx)(Ze,{label:"أسنان ترس الدخل (الأزرق)",min:8,max:40,value:t,onChange:e,describe:d=>`${d} سن`}),(0,m.jsx)(Ze,{label:"أسنان ترس الخرج (الأحمر)",min:8,max:60
+,value:l,onChange:a,describe:d=>`${d} سن`}),(0,m.jsx)(Ze,{label:"سرعة الدخل",min:60,max:1200,value:n,onChange:i,describe:d=>`${d} لفة في الدقيقة`}),(0,m.jsx)(Ze
+,{label:"عزم الدخل",min:1,max:10,value:u,onChange:c,describe:d=>`${d} نيوتن.متر`}),(0,m.jsxs)("div",{className:"lab-result",dir:"ltr",children:[(0,m.jsxs)("div"
+,{children:["ratio = N2 / N1 = ",l," / ",t," = ",(0,m.jsx)("b",{children:Pt(l/t,2)})]}),(0,m.jsxs)("div",{children:["speed out = ",n," × ",t,"/",l," = ",(0,m.js
+xs)("b",{children:[Pt(r,0)," rpm"]})]}),(0,m.jsxs)("div",{children:["torque out = ",u," × ",l,"/",t," = ",(0,m.jsxs)("b",{children:[Pt(o,1)," N·m"]})," (من غير 
+فقد)"]})]}),(0,m.jsx)("p",{className:"lab-note",children:"الترس الأكبر بيبطّأ السرعة ويزوّد العزم، والعكس صحيح. الحساب مثالي ومن غير احتكاك أو فقد."})]})}var b=
+Tt(kt()),l0=["#111111","#7c3f00","#dc2626","#f97316","#facc15","#16a34a","#2563eb","#7c3aed","#9ca3af","#ffffff"];function Ip(t){let e=Math.max(0,Math.floor(Mat
+h.log10(Math.max(1,t)))-1),l=Math.round(t/10**e);return[l0[Math.floor(l/10)%10],l0[l%10],l0[Math.min(9,e)],"#d4a017"]}function a0(){return(0,b.jsxs)("defs",{chi
+ldren:[(0,b.jsxs)("linearGradient",{id:"gMetal",x1:"0",y1:"0",x2:"0",y2:"1",children:[(0,b.jsx)("stop",{offset:"0",stopColor:"#f5f5f4"}),(0,b.jsx)("stop",{offse
+t:"0.45",stopColor:"#a8a29e"}),(0,b.jsx)("stop",{offset:"1",stopColor:"#57534e"})]}),(0,b.jsxs)("linearGradient",{id:"gCopper",x1:"0",y1:"0",x2:"0",y2:"1",child
+ren:[(0,b.jsx)("stop",{offset:"0",stopColor:"#fcd9a8"}),(0,b.jsx)("stop",{offset:"0.5",stopColor:"#d08a3c"}),(0,b.jsx)("stop",{offset:"1",stopColor:"#7c4a14"})]
+}),(0,b.jsxs)("linearGradient",{id:"gBlack",x1:"0",y1:"0",x2:"0",y2:"1",children:[(0,b.jsx)("stop",{offset:"0",stopColor:"#57534e"}),(0,b.jsx)("stop",{offset:"0
+.5",stopColor:"#1c1917"}),(0,b.jsx)("stop",{offset:"1",stopColor:"#0c0a09"})]}),(0,b.jsxs)("linearGradient",{id:"gBeige",x1:"0",y1:"0",x2:"0",y2:"1",children:[(
+0,b.jsx)("stop",{offset:"0",stopColor:"#f7e6c4"}),(0,b.jsx)("stop",{offset:"0.5",stopColor:"#e2c58f"}),(0,b.jsx)("stop",{offset:"1",stopColor:"#b8935a"})]}),(0,
+b.jsxs)("linearGradient",{id:"gBlue",x1:"0",y1:"0",x2:"0",y2:"1",children:[(0,b.jsx)("stop",{offset:"0",stopColor:"#60a5fa"}),(0,b.jsx)("stop",{offset:"1",stopC
+olor:"#1d4ed8"})]}),(0,b.jsxs)("linearGradient",{id:"gPcb",x1:"0",y1:"0",x2:"1",y2:"1",children:[(0,b.jsx)("stop",{offset:"0",stopColor:"#0e7490"}),(0,b.jsx)("s
+top",{offset:"1",stopColor:"#0a4f66"})]}),(0,b.jsxs)("linearGradient",{id:"gGreen",x1:"0",y1:"0",x2:"1",y2:"1",children:[(0,b.jsx)("stop",{offset:"0",stopColor:
+"#15803d"}),(0,b.jsx)("stop",{offset:"1",stopColor:"#14532d"})]}),(0,b.jsxs)("radialGradient",{id:"gGlass",cx:"0.35",cy:"0.3",r:"0.8",children:[(0,b.jsx)("stop"
+,{offset:"0",stopColor:"#ffffff",stopOpacity:"0.95"}),(0,b.jsx)("stop",{offset:"0.5",stopColor:"#e5f3ff",stopOpacity:"0.55"}),(0,b.jsx)("stop",{offset:"1",stopC
+olor:"#bcd7ea",stopOpacity:"0.55"})]}),(0,b.jsxs)("radialGradient",{id:"gRedLed",cx:"0.35",cy:"0.3",r:"0.9",children:[(0,b.jsx)("stop",{offset:"0",stopColor:"#f
+ecaca"}),(0,b.jsx)("stop",{offset:"0.6",stopColor:"#ef4444"}),(0,b.jsx)("stop",{offset:"1",stopColor:"#991b1b"})]}),(0,b.jsxs)("radialGradient",{id:"gDome",cx:"
+0.4",cy:"0.3",r:"0.85",children:[(0,b.jsx)("stop",{offset:"0",stopColor:"#ffffff"}),(0,b.jsx)("stop",{offset:"1",stopColor:"#d6d3d1"})]})]})}var Te={stroke:"#cb
+d5e1",strokeWidth:2.4,strokeLinecap:"round"},et={stroke:"#1c1917",strokeWidth:1.2};function n0({p:t,v:e,i:l,on:a,dead:n,angle:i}){let u=t.type,c=!!n;switch(u){c
+ase"battery":return(0,b.jsxs)("g",{children:[(0,b.jsx)("path",{d:"M-30 0 H-24 M20 0 H30",...Te}),(0,b.jsx)("rect",{x:"-22",y:"-12",width:"42",height:"24",rx:"4"
+,fill:"url(#gBlack)",...et}),(0,b.jsx)("rect",{x:"-22",y:"-12",width:"14",height:"24",rx:"4",fill:"url(#gCopper)",...et}),(0,b.jsx)("rect",{x:"-26",y:"-5",width
+:"5",height:"10",rx:"1.5",fill:"url(#gMetal)",...et}),(0,b.jsx)("rect",{x:"-8",y:"-12",width:"3",height:"24",fill:"#facc15"}),(0,b.jsxs)("text",{x:"6",y:"-1",te
+xtAnchor:"middle",fontSize:"8",fontWeight:"bold",fill:"#facc15",style:{direction:"ltr"},children:[t.v??5,"V"]}),(0,b.jsx)("text",{x:"-15",y:"4",textAnchor:"midd
+le",fontSize:"11",fontWeight:"bold",fill:"#3b1d06",children:"+"}),(0,b.jsx)("rect",{x:"-22",y:"-12",width:"42",height:"7",rx:"3",fill:"#fff",opacity:"0.12"}),c&
+&(0,b.jsx)("rect",{x:"-22",y:"-12",width:"42",height:"24",rx:"4",fill:"#000",opacity:"0.55"})]});case"resistor":{let r=Ip(t.r??220);return(0,b.jsxs)("g",{childr
+en:[(0,b.jsx)("path",{d:"M-30 0 H-20 M20 0 H30",...Te}),(0,b.jsx)("path",{d:"M-17 -6 Q-21 -6 -21 -9 Q-21 -10 -18 -10 H18 Q21 -10 21 -9 Q21 -6 17 -6 V6 Q21 6 21 
+9 Q21 10 18 10 H-18 Q-21 10 -21 9 Q-21 6 -17 6 Z",fill:c?"#44403c":"url(#gBeige)",...et}),!c&&r.map((o,g)=>(0,b.jsx)("rect",{x:-13+g*7.5+(g===3?3:0),y:"-8.2",wi
+dth:"3.4",height:"16.4",fill:o},g)),(0,b.jsx)("rect",{x:"-18",y:"-8",width:"36",height:"4",rx:"2",fill:"#fff",opacity:"0.25"})]})}case"led":{let r=a?Math.min(1,
+Math.abs(l)/.02):0;return(0,b.jsxs)("g",{children:[a&&(0,b.jsx)("circle",{cx:"0",cy:"-10",r:"26",fill:"#ef4444",opacity:.18+.3*r}),(0,b.jsx)("path",{d:"M-30 0 H
+-5 V-4 M30 0 H5 V-4",...Te}),(0,b.jsx)("path",{d:"M-5 -4 V1",...Te}),(0,b.jsx)("path",{d:"M-10 -2 V-10 A10 10 0 0 1 10 -10 V-2 Z",fill:c?"#292524":"url(#gRedLed
+)",fillOpacity:c||a?1:.75,...et}),(0,b.jsx)("rect",{x:"-12",y:"-3",width:"24",height:"4",rx:"1.5",fill:c?"#44403c":"#fca5a5",...et}),!c&&(0,b.jsx)("ellipse",{cx
+:"-4",cy:"-15",rx:"3",ry:"4.5",fill:"#fff",opacity:a?.8:.5}),a&&!c&&(0,b.jsx)("circle",{cx:"0",cy:"-10",r:"7",fill:"#fff",opacity:.5*r}),(0,b.jsx)("path",{d:"M-
+9 -2 V-9",stroke:"#7f1d1d",strokeWidth:"0.8",opacity:"0.5"})]})}case"bulb":{let r=t.v??3,o=c?0:Math.min(1.3,Math.abs(e)/r);return(0,b.jsxs)("g",{children:[o>.25
+&&(0,b.jsx)("circle",{cx:"0",cy:"-6",r:"30",fill:"#facc15",opacity:Math.min(.45,.3*o)}),(0,b.jsx)("path",{d:"M-30 0 H-6 M30 0 H6",...Te}),(0,b.jsx)("path",{d:"M
+-10 -2 L-10 3 H10 V-2 Z",fill:"url(#gMetal)",...et}),(0,b.jsx)("rect",{x:"-10",y:"3",width:"20",height:"9",rx:"1",fill:"url(#gMetal)",...et}),[5,8].map(g=>(0,b.
+jsx)("line",{x1:"-10",x2:"10",y1:g,y2:g,stroke:"#44403c",strokeWidth:"0.8"},g)),(0,b.jsx)("rect",{x:"-3",y:"12",width:"6",height:"3",rx:"1",fill:"#44403c"}),(0,
+b.jsx)("path",{d:"M-10 -2 C-18 -8 -15 -22 0 -22 C15 -22 18 -8 10 -2 Z",fill:o>.1?"#fde68a":"url(#gGlass)",fillOpacity:o>.1?.35+.5*Math.min(1,o):1,...et}),(0,b.j
+sx)("path",{d:"M-4 -3 V-11 M4 -3 V-11",stroke:"#78716c",strokeWidth:"0.9"}),(0,b.jsx)("path",{d:"M-4 -11 Q-2 -15 0 -11 Q2 -15 4 -11",fill:"none",stroke:c?"#1c19
+17":o>.1?"#f97316":"#57534e",strokeWidth:o>.1?1.8:1}),c&&(0,b.jsx)("path",{d:"M-14 -8 C-8 -20 8 -20 14 -8",fill:"#000",opacity:"0.5"})]})}case"motor":{let r=c?0
+:Math.min(1.5,Math.abs(e)/6);return(0,b.jsxs)("g",{children:[(0,b.jsx)("path",{d:"M-30 -4 H-22 M-30 4 H-22",...Te}),(0,b.jsx)("rect",{x:"-22",y:"-12",width:"34"
+,height:"24",rx:"3",fill:c?"#44403c":"url(#gMetal)",...et}),(0,b.jsx)("rect",{x:"-22",y:"-12",width:"6",height:"24",rx:"2",fill:"url(#gBlack)",...et}),(0,b.jsx)
+("rect",{x:"12",y:"-8",width:"5",height:"16",rx:"1.5",fill:"url(#gBlack)",...et}),(0,b.jsx)("rect",{x:"17",y:"-1.6",width:"9",height:"3.2",fill:"url(#gMetal)",.
+..et}),(0,b.jsxs)("g",{transform:"translate(26 0)",children:[r>.1?(0,b.jsxs)("g",{children:[(0,b.jsx)("animateTransform",{attributeName:"transform",type:"rotate
+",from:"0",to:"360",dur:(.5/r).toFixed(2)+"s",repeatCount:"indefinite"}),(0,b.jsx)("ellipse",{cx:"0",cy:"-5",rx:"2.5",ry:"6",fill:"#ef4444",opacity:"0.85"}),(0,
+b.jsx)("ellipse",{cx:"0",cy:"5",rx:"2.5",ry:"6",fill:"#ef4444",opacity:"0.85"})]}):(0,b.jsxs)("g",{children:[(0,b.jsx)("ellipse",{cx:"0",cy:"-5",rx:"2.5",ry:"6"
+,fill:"#ef4444"}),(0,b.jsx)("ellipse",{cx:"0",cy:"5",rx:"2.5",ry:"6",fill:"#ef4444"})]}),(0,b.jsx)("circle",{r:"2",fill:"#1c1917"})]}),(0,b.jsx)("text",{x:"-3",
+y:"4",textAnchor:"middle",fontSize:"9",fontWeight:"bold",fill:"#292524",opacity:"0.7",children:"M"}),(0,b.jsx)("rect",{x:"-16",y:"-12",width:"26",height:"5",rx:
+"2",fill:"#fff",opacity:"0.35"})]})}case"buzzer":{let r=!c&&Math.abs(e)>=2;return(0,b.jsxs)("g",{children:[(0,b.jsx)("path",{d:"M-30 0 H-12 M30 0 H12",...Te}),(
+0,b.jsx)("circle",{cx:"0",cy:"0",r:"15",fill:c?"#44403c":"url(#gBlack)",...et}),(0,b.jsx)("circle",{cx:"0",cy:"0",r:"3",fill:"#0c0a09",stroke:"#57534e"}),(0,b.j
+sx)("circle",{cx:"0",cy:"0",r:"9",fill:"none",stroke:"#44403c",strokeWidth:"0.8"}),(0,b.jsx)("text",{x:"-9",y:"-6",fontSize:"8",fontWeight:"bold",fill:"#e7e5e4"
+,children:"+"}),(0,b.jsx)("path",{d:"M-9 -9 A12 12 0 0 1 4 -12",stroke:"#fff",opacity:"0.18",strokeWidth:"3",fill:"none"}),r&&[0,1].map(o=>(0,b.jsx)("path",{d:`
+M${18+o*6} ${-8-o*3} Q${24+o*6} 0 ${18+o*6} ${8+o*3}`,fill:"none",stroke:"#7c3aed",strokeWidth:"2",strokeLinecap:"round",children:(0,b.jsx)("animate",{attribute
+Name:"opacity",values:"1;0.15;1",dur:"0.4s",repeatCount:"indefinite"})},o))]})}case"switch":return(0,b.jsxs)("g",{children:[(0,b.jsx)("path",{d:"M-30 0 H-16 M30
+ 0 H16",...Te}),(0,b.jsx)("rect",{x:"-18",y:"-9",width:"36",height:"18",rx:"3",fill:"url(#gBlack)",...et}),(0,b.jsx)("rect",{x:"-14",y:"-6",width:"28",height:"1
+2",rx:"2",fill:"#292524"}),(0,b.jsx)("circle",{cx:"-11",cy:"0",r:"2.6",fill:"url(#gCopper)"}),(0,b.jsx)("circle",{cx:"11",cy:"0",r:"2.6",fill:"url(#gCopper)"}),
+(0,b.jsxs)("g",{style:{transition:"all 0.12s"},children:[(0,b.jsx)("line",{x1:"-11",y1:"0",x2:"11",y2:t.closed?0:-13,stroke:"url(#gMetal)",strokeWidth:"3.4",str
+okeLinecap:"round"}),(0,b.jsx)("line",{x1:"-11",y1:"0",x2:"11",y2:t.closed?0:-13,stroke:"#78716c",strokeWidth:"0.8"})]}),(0,b.jsx)("circle",{cx:"13",cy:"-13",r:
+"0"}),(0,b.jsx)("circle",{cx:"0",cy:"7.5",r:"1.8",fill:t.closed?"#22c55e":"#ef4444"})]});case"cap":return(0,b.jsxs)("g",{children:[(0,b.jsx)("path",{d:"M-30 0 H
+-8 M30 0 H8",...Te}),(0,b.jsx)("rect",{x:"-10",y:"-20",width:"20",height:"26",rx:"3",fill:c?"#44403c":"url(#gBlue)",...et}),(0,b.jsx)("rect",{x:"-10",y:"-20",wi
+dth:"20",height:"5",rx:"2",fill:"url(#gMetal)",...et}),(0,b.jsx)("rect",{x:"-10",y:"-15",width:"7",height:"21",fill:"#e5e7eb",opacity:"
